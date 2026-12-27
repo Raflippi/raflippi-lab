@@ -5,6 +5,7 @@ os.chdir(P)
 out=P/'dist'
 out.mkdir(exist_ok=True)
 data=[]
+chronology=json.loads(Path('chronology.json').read_text(encoding='utf8'))
 catalog=json.loads(Path('catalog.json').read_text(encoding='utf8'))
 appendix=Path('charter-note.md').read_text(encoding='utf8').strip()
 for slug,rid,title,typ,status,desc,author,reviewer,nature,time,links,topic in json.loads(Path('records.json').read_text(encoding='utf8')):
@@ -12,16 +13,11 @@ for slug,rid,title,typ,status,desc,author,reviewer,nature,time,links,topic in js
     group='research' if slug in catalog else 'ethics' if slug in ['review','charter'] else 'log'
     extra=catalog.get(slug,{})
     if slug=='charter':
-        extra=dict(appendix=dict(title='헌장에 덧붙이는 글',author='라플',date='2026.12.27',body=appendix))
-    data.append(dict(slug=slug,id=rid,title=title,type=typ,group=group,topic=topic,status=status,desc=desc,author=author,reviewer=reviewer,nature=nature,time=time,links=links,date='2026-12-27',body=body,**extra))
-# Only the included examples use DEMO- IDs. Keep the original rendering for real records.
-demo = bool(data) and all(r['id'].startswith('DEMO-') for r in data)
-if demo:
-    for r in data:
-        if 'appendix' in r:
-            r['appendix']['author'] = '예시 편집자'
+        extra=dict(appendix=dict(title='헌장에 덧붙이는 글',author='예시 기록자',date='2031.03.03',body=appendix))
+    data.append(dict(slug=slug,id=rid,title=title,type=typ,group=group,topic=topic,status=status,desc=desc,author=author,reviewer=reviewer,nature=nature,time=time,links=links,date='2031-06-10',trace=chronology[slug],body=body,**extra))
 slugs={d['slug'] for d in data}
-assert len(slugs)==len(data) and catalog.keys()<=slugs
+assert len(slugs)==len(data) and catalog.keys()<=slugs and slugs==chronology.keys()
+assert all(row['trace']['roles'][0][1]==row['author'] for row in data)
 assert all(set(d['links'])<=slugs for d in data)
 aliases=set()
 for row in data:
@@ -56,17 +52,10 @@ for f in sorted(a.glob('*.woff')):
     n=f.stem[:-3];w=f.stem[-3:]
     fonts.append("@font-face{font-family:'Lab "+n+"';font-weight:"+w+";font-display:swap;src:url(data:font/woff;base64,"+base64.b64encode(f.read_bytes()).decode()+") format('woff')}")
 src=src.replace('/*FONTS*/',''.join(fonts)).replace('__LICENSES__',(a/'NOTICE.txt').read_text(encoding='utf8').replace('</script','<\\/script'))
-if demo:
-    # Identify the example build in every view, keep bookmarks separate, and avoid false attributions.
-    src=src.replace('>비공개</button>', '>예시판</button>')
-    src=src.replace('rlab-v1-', 'rlab-haru-demo-v6-')
-    src=src.replace('라플 · ChatGPT', '예시 대화').replace('라플 대화 기록', '예시 대화 기록')
-    src=src.replace('헌장에 덧붙이는 글 · 라플', '헌장에 덧붙이는 글 · 예시 문서')
-    src=src.replace('<main id="page"', '<p class="wrap" role="note" style="margin-block:1em;color:#913416">HARU 검토용 예시판 · 원고와 주석은 모두 예시입니다. 화면의 수치는 예시판에서 실행한 결과가 아닙니다.</p><main id="page"')
 (out/'index.html').write_text(src,encoding='utf8')
 with zipfile.ZipFile(out/'archive.zip','w',zipfile.ZIP_DEFLATED,compresslevel=8) as z:
-    z.write(out/'index.html','RAFLIPPI-LAB-Private.html')
+    z.write(out/'index.html','RAFLIPPI-LAB-Demo.html')
     z.writestr('index.json',json.dumps(data,ensure_ascii=False,indent=2))
-    for p in [Path('README.md'),Path('build.py'),Path('template.html'),Path('records.json'),Path('catalog.json'),Path('charter-note.md'),*(Path('records')/(d['slug']+'.md') for d in data),*a.glob('*')]:
+    for p in [Path('README.md'),Path('build.py'),Path('template.html'),Path('records.json'),Path('chronology.json'),Path('catalog.json'),Path('charter-note.md'),*(Path('records')/(d['slug']+'.md') for d in data),*(a/f for f in ['style.css', 'NOTICE.txt', 'Grotesk700.woff', 'Mono400.woff', 'Sans400.woff', 'Sans700.woff', 'Serif400.woff', 'app.js'])]:
         if p.is_file():z.write(p)
 print(len(data),'records', len(src.encode()),'bytes')

@@ -2,7 +2,7 @@
 'use strict';
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)], main=$('main'), overlay=$('.overlay'), modal=$('#modal');
 const DB=JSON.parse($('#data').textContent), by=key=>DB.find(r=>r.slug===key);
-const displayTitle=r=>r.slug==='charter'?'독립형 AI 프로젝트 윤리 헌장':r.title;
+const displayTitle=r=>r.slug==='charter'?'가상 서고 윤리 헌장':r.title;
 const glyphs={
 lock:'M6 10h12q2 0 2 2v8q0 2-2 2H6q-2 0-2-2v-8q0-2 2-2ZM7.5 10V7a4.5 4.5 0 0 1 9 0v3M12 15v2',
 search:'M17.5 10.5a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15.6 15.6l5.4 5.4',
@@ -21,8 +21,8 @@ file:'M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h6'
 function icon(name){return `<svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="${glyphs[name]}"/></svg>`}
 function icons(){$$('i[data-icon]:empty').forEach(n=>n.innerHTML=icon(n.dataset.icon))}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function storageGet(k,fallback){try{return JSON.parse(localStorage.getItem('rlab-v1-'+k))??fallback}catch{return fallback}}
-function storageSet(k,value){try{localStorage.setItem('rlab-v1-'+k,JSON.stringify(value));return true}catch{return false}}
+function storageGet(k,fallback){try{return JSON.parse(localStorage.getItem('rlab-haru-demo-v7-'+k))??fallback}catch{return fallback}}
+function storageSet(k,value){try{localStorage.setItem('rlab-haru-demo-v7-'+k,JSON.stringify(value));return true}catch{return false}}
 let bookmarks=storageGet('saved',[]), lastFocus, timer, priorHash='', route='', view='all', query='';
 function note(t){$('#toast').textContent=t;$('#toast').hidden=false;clearTimeout(timer);timer=setTimeout(()=>$('#toast').hidden=true,2800)}
 
@@ -30,13 +30,13 @@ const buckets={all:'전체',talk:'대화 기록',internal:'내부 연구'};
 const classified=DB.filter(r=>r.group==='research');
 const indexPath=k=>k==='all'?'#research':'#research?type='+k;
 const periodLabel=r=>r.series==='talk'?'대화 시기':'연구 시기';
-const eventDate=r=>!r.period?r.date.replaceAll('-','.'):r.period.includes('·')||r.period.includes('~')?r.period.slice(0,7):r.period;
-const collection=r=>r.series==='internal'&&['result','memory','time','night'].includes(r.slug)?'연구 보고와 설계':r.topic;
+const eventDate=r=>r.trace.on.replaceAll('-','.');
+const collection=r=>r.series==='internal'&&['result','memory','time','night','mot-final','mot-review','avoidance','restore-ledger'].includes(r.slug)?'연구 보고와 설계':r.topic;
 let tabKey='all',researchQuery='';
 function charterNote(r){
 const a=r.appendix;
 return `<section class="author-note" id="charter-note" tabindex="-1" aria-labelledby="note-heading">
-<h3 id="note-heading">${esc(a.title)}</h3><div class="note-meta">${esc(a.author)} · ${a.date} · 원문</div>
+<h3 id="note-heading">${esc(a.title)}</h3><div class="note-meta">${esc(a.author)} · ${a.date} · 예시</div>
 ${contents(a.body)}</section>`
 }
 const aliases=new Map();
@@ -52,7 +52,7 @@ function withCitations(r,section){
   const markers=new Map();
   r.notes.forEach(({after,heading},i)=>{
     const n=i+1;
-    const marker=`<sup class="callout"><a id="cite-${n}" href="#${section}/${r.slug}/note-${n}" aria-label="주석 ${n} · ${esc(heading)}" role="doc-noteref">[${n}]</a></sup>`;
+    const marker=`<sup class="callout"><a id="cite-${n}" href="#${section}/${r.slug}/note-${n}${section==='timeline'?timeQuery():''}" aria-label="주석 ${n} · ${esc(heading)}" role="doc-noteref">[${n}]</a></sup>`;
     markers.set(after,(markers.get(after)||'')+marker)
   });
   for(const [text,markersHTML] of markers){
@@ -62,10 +62,10 @@ function withCitations(r,section){
 }
 function footnotes(r,section){
   if(!r.notes?.length)return '';
-  return `<section class="footnotes" aria-labelledby="footnote-heading" role="doc-endnotes"><header class="footnote-title"><h2 id="footnote-heading">주석</h2><span>ChatGPT 정리</span></header>
+  return `<section class="footnotes" aria-labelledby="footnote-heading" role="doc-endnotes"><header class="footnote-title"><h2 id="footnote-heading">주석</h2><span>예시 편집자 정리</span></header>
   <ol>${r.notes.map((note,i)=>{
     const n=i+1;
-    return `<li id="note-${n}" tabindex="-1"><a class="backref" href="#${section}/${r.slug}/cite-${n}" role="doc-backlink" aria-label="본문 주석 ${n} 위치로 돌아가기" title="본문으로 돌아가기">[${n}]</a>
+    return `<li id="note-${n}" tabindex="-1"><a class="backref" href="#${section}/${r.slug}/cite-${n}${section==='timeline'?timeQuery():''}" role="doc-backlink" aria-label="본문 주석 ${n} 위치로 돌아가기" title="본문으로 돌아가기">[${n}]</a>
     <div><b>${esc(note.heading)}</b> ${esc(note.text)}${note.refs.length?`<div class="refs">${note.refs.map(ref=>`<a href="${esc(ref.url)}" title="${esc(ref.title)}" target="_blank" rel="noreferrer noopener">${esc(ref.name)}</a>`).join('')}</div>`:''}</div></li>`
   }).join('')}</ol></section>`
 }
@@ -80,7 +80,7 @@ function annotatedMarkdown(r){
     return `${marker}: ${heading} — ${text}${links?' '+links:''}`
   });
   for(const [phrase,suffix] of markers)body=body.replace(phrase,match=>match+suffix);
-  return body+'\n\n## 주석 · ChatGPT 정리\n\n'+entries.join('\n\n')
+  return body+'\n\n## 주석 · 예시 편집자 정리\n\n'+entries.join('\n\n')
 }
 
 function availablePapers(){
@@ -110,13 +110,148 @@ function fullText(r){
 let additions='';
 if(r.appendix){
 const a=r.appendix;
-additions+=`\n\n---\n\n## ${a.title}\n\n${a.author} · ${a.date} · 원문\n\n${a.body}`
+additions+=`\n\n---\n\n## ${a.title}\n\n${a.author} · ${a.date} · 예시\n\n${a.body}`
 }
 return annotatedMarkdown(r)+additions
 }
 
+// Dates describe source material. The edition date stays independent.
+const eras=[
+  [
+    "2031-01",
+    "2031.01",
+    "서고 열기"
+  ],
+  [
+    "2031-02",
+    "2031.02",
+    "책을 찾는 길"
+  ],
+  [
+    "2031-03",
+    "2031.03",
+    "기록의 약속"
+  ],
+  [
+    "2031-04",
+    "2031.04",
+    "함께 읽기"
+  ],
+  [
+    "2031-05",
+    "2031.05",
+    "읽던 곳 찾기"
+  ],
+  [
+    "2031-06",
+    "2031.06",
+    "달라진 단서"
+  ]
+];
+const epochOf=r=>eras.reduce((p,x,i)=>r.trace.on>=x[0]?i:p,0);
+const subjects=[...new Set(DB.map(r=>r.trace.group))];
+const people=[
+ ['writer','예시 기록자',/^예시 기록자$/],
+ ['editor','예시 편집자',/^예시 편집자$/],
+ ['reviewer','예시 검토자',/^예시 검토자$/],
+ ['planner','예시 설계자',/^예시 설계자$/],
+ ['reader','예시 독자',/^예시 독자$/],
+ ['keeper','예시 사서',/^예시 사서$/],
+ ['observer','예시 관찰자',/^예시 관찰자$/]
+];
+const hasRole=(r,matcher)=>r.trace.roles.some(([label,n])=>!['검토 대상','대화'].includes(label)&&matcher.test(n));
+function timelineStamp(r){
+ const d=r.trace.on,short=d.length===7;
+ const clock=r.trace.clock;
+ return [short?d.replaceAll('-','.')+' · 일자 미상':d.replaceAll('-','.'),clock].filter(Boolean).join(' · ')
+}
+function displayRoles(r){
+ return r.trace.roles.map(([what,who])=>'<span><b>'+esc(what)+'</b> '+esc(who)+'</span>').join('')
+}
+function hubSources(r){
+ if(!r.trace.prs.length)return '';
+ return '<div class="hub-sources"><span>공동 연구 근거</span>'+r.trace.prs.map(n=>'<a href="https://example.invalid/review/'+n+'" target="_blank" rel="noopener noreferrer">PR #'+n+'</a>').join('')+'</div>'
+}
+const orderTime=r=>{
+ let c=r.trace.clock;
+ if(!c)return '99:99';
+ return c.replace('시경',':00').replace('시대',':59')
+};
+const chronological=[...DB].sort((a,b)=>a.trace.on.localeCompare(b.trace.on)||orderTime(a).localeCompare(orderTime(b)));
+let topic='',person='',reverse=false;
+function timelineRows(){
+ const p=people.find(([key])=>key===person);
+ const a=chronological.filter(r=>(!topic||r.trace.group===topic)&&(!p||hasRole(r,p[2])));
+ return reverse?a.reverse():a;
+}
+function timeQuery(){
+ const f=[]; if(topic)f.push('g='+subjects.indexOf(topic));if(person)f.push('p='+person);if(reverse)f.push('new=1');
+ return f.length?'?'+f.join('&'):''
+}
+function timeRoute(r,extra=''){return '#timeline'+(r?'/'+r.slug:'')+extra+timeQuery()}
+function timelineFilters(query){
+ const q=new URLSearchParams(query);
+ topic=q.has('g')?subjects[q.get('g')]||'':'';
+ if(typeof topic!=='string')topic='';
+ person=people.some(([key])=>key===q.get('p'))?q.get('p'):'';
+ reverse=q.get('new')==='1';
+}
+function indexPin(r){return timeRoute(null,'/at/'+r.slug)}
+function articleSequence(r,inside){
+ const records=inside?timelineRows():chronological;
+ const at=records.indexOf(r);
+ if(at<0)return '';
+ const near=(other,dir)=>other?'<a href="'+(inside?timeRoute(other):'#timeline/'+other.slug)+'"><small>'+dir+' · '+esc(other.trace.on.replaceAll('-','.'))+'</small><b>'+esc(displayTitle(other))+'</b></a>':'<span></span>';
+ return '<section class="sequence" aria-label="타임라인 이어 읽기"><a class="seq-center" href="'+(inside?indexPin(r):'#timeline/at/'+r.slug)+'">타임라인에서 보기 · '+(at+1)+' / '+records.length+'</a><div>'+near(records[at-1],'이전 글')+near(records[at+1],'다음 글')+'</div></section>'
+}
+function timeNode(r){
+ const t=r.trace,day=t.on.length===7?Number(t.on.slice(5))+'월 중':t.on.slice(5).replace('-','.');
+ const labels=['기록과 문명','건축과 공간','판단과 윤리','공동 연구','구현과 복원','기억과 지능'];
+ const detail=r.period&&r.period!==t.on.replaceAll('-','.')?r.period:'';
+ return '<li class="time-node t'+labels.indexOf(t.group)+'" id="at-'+r.slug+'" tabindex="-1"><a class="time-link" href="'+timeRoute(r)+'">'+
+ '<time datetime="'+t.on+'">'+day+'<small>'+esc(t.clock||(t.on.length===7?'일자 미상':''))+'</small></time>'+
+ '<span class="time-point" aria-hidden="true"></span><div class="time-text">'+
+ '<div class="time-tag">'+esc(t.group)+'<span>'+esc(r.id)+'</span><em>'+esc(r.status)+'</em></div>'+
+ '<h3>'+esc(displayTitle(r))+'</h3><p>'+esc(t.thread)+'</p>'+
+ '<div class="byline">'+displayRoles(r)+'</div>'+
+ (detail?'<small class="scope-date">기록 시기 · '+esc(detail)+'</small>':'')+
+ '</div><span class="nodeopen" aria-hidden="true">'+icon('plus')+'</span></a></li>'
+}
+function timeline(){
+ const data=timelineRows(),chapters=[...new Set(data.map(epochOf))];
+ const options=(pairs,key)=>pairs.map(([v,s])=>'<option value="'+esc(v)+'" '+(v===key?'selected':'')+'>'+esc(s)+'</option>').join('');
+ const jumpTo=i=>timeRoute(null,'/part/'+i);
+ return '<section class="time-wrap" aria-labelledby="time-title"><div class="time-intro"><div><div class="label">2031.01 — 2031.06 · 가상 연표</div><h1 id="time-title">연구 타임라인</h1></div>'+
+ '<div class="time-lead"><h2>읽던 곳을 어떻게 찾을까?</h2><p>가상의 서고에서 책을 찾는 과정을 따라갑니다. 주제와 참여자를 골라 목록을 좁힐 수 있습니다.</p></div></div>'+
+ '<div class="time-controls"><label>주제<select id="time-topic">'+options([['','모든 주제'],...subjects.map(x=>[x,x])],topic)+'</select></label>'+
+ '<label>참여자<select id="time-person">'+options([['','모든 참여자'],...people],person)+'</select></label>'+
+ '<span role="status" class="time-count">'+data.length+'편</span><button data-do="flip" class="flip" aria-label="'+(reverse?'오래된 순으로 변경':'최신순으로 변경')+'">'+(reverse?'최신순':'오래된 순')+' <svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true"><path d="M2 5h16M2 10h11M2 15h6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>'+
+ (data.length?'<div class="time-grid"><aside class="time-aside"><div class="time-months" aria-label="시기별 이동">'+chapters.map(i=>'<a href="'+jumpTo(i)+'"><b>'+eras[i][1]+'</b><span>'+eras[i][2]+'</span></a>').join('')+'</div><p>가상 날짜를 한국 시간으로 표시합니다. 같은 날의 글은 시각 순으로 읽습니다.</p></aside><div class="time-path">'+
+ chapters.map(i=>'<section class="time-group" id="era-'+i+'" tabindex="-1"><h2><small>'+eras[i][1]+'</small>'+eras[i][2]+'</h2><ol>'+data.filter(r=>epochOf(r)===i).map(timeNode).join('')+'</ol></section>').join('')+'</div></div>':
+ '<div class="empty">이 주제와 참여자가 겹치는 기록이 없습니다.<a href="#timeline">전체 기록 보기</a></div>')+
+ '<a class="time-top" href="'+timeRoute(null)+'" data-do="top">목록 처음으로</a></section>'
+}
+function markEra(){
+ if(route!=='timeline')return;
+ let groups=$$('.time-group'),links=$$('.time-months a');
+ let active=groups.filter(x=>x.getBoundingClientRect().top<=145).length-1;
+ if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-8)active=groups.length-1;
+ links.forEach((l,i)=>i===Math.max(0,active)?l.setAttribute('aria-current','location'):l.removeAttribute('aria-current'))
+}
+window.addEventListener('scroll',markEra,{passive:true});
+function bindTime(){
+ const g=$('#time-topic'),p=$('#time-person');
+ if(!g||!p)return;
+ g.onchange=p.onchange=e=>{topic=g.value;person=p.value;location.hash=timeRoute(null)};
+ markEra()
+}
+
+
 function state(r){const cat=({result:'trial',memory:'design',charter:'draft',night:'record',review:'design',origin:'record',record:'draft'})[r.slug];return `<span class="state ${cat||(r.status==='모의 검증'||r.status==='실기기 확인'?'trial':r.series==='talk'?'design':'')}">${r.status}</span>`}
-function ledger(arr,section='read'){return `<div class="ledger">${arr.map(r=>`<a class="entry" href="#${section}/${r.slug}"><span class="id">${r.id}</span><strong>${displayTitle(r)}</strong><span class="kind">${r.type}</span>${state(r)}<span class="when" title="${periodLabel(r)} · ${r.period||r.date.replaceAll('-','.')}">${eventDate(r)}</span><i class="openmark" data-icon="plus"></i></a>`).join('')||`<div class="empty">일치하는 기록이 없습니다.<button data-do="reset">전체 기록 보기</button></div>`}</div>`}
+function shortCredits(r){
+ return r.trace.roles.filter(([role],i)=>!i||!['대화','검토 대상','발언','질문','명칭','기기 관찰'].includes(role)).map(([role,n])=>'<span>'+esc(role)+' · '+esc(n)+'</span>').join('')
+}
+function ledger(arr,section='read'){return `<div class="ledger">${arr.map(r=>`<a class="entry" href="#${section}/${r.slug}"><span class="id">${r.id}</span><strong>${displayTitle(r)}<small class="row-creator">${shortCredits(r)}</small></strong><span class="kind">${r.type}</span>${state(r)}<span class="when" title="${periodLabel(r)} · ${r.period||r.date.replaceAll('-','.')}">${eventDate(r)}</span><i class="openmark" data-icon="plus"></i></a>`).join('')||`<div class="empty">일치하는 기록이 없습니다.<button data-do="reset">전체 기록 보기</button></div>`}</div>`}
 // One starting point, different histories.
 function paths(){
 return `<svg class="paths" viewBox="0 0 350 136" fill="none" aria-hidden="true" focusable="false">
@@ -143,9 +278,9 @@ return `<section class="hero" aria-labelledby="lab-question">
 </figcaption>
 </figure>
 <div class="approach">
-<p class="aim">각자의 경험을 바탕으로 판단하는 독립형 AI를 만들고 있습니다.</p>
-<p class="method">두 대의 iPad와 노트북이 첫 연구 환경입니다. 기기가 바뀌어도 기억을 이어 갈 수 있는지 합성 자료로 시험했습니다. 지금은 같은 모델에 서로 다른 경험을 주고, 낯선 문제를 푸는 방식이 어떻게 달라지는지 비교할 실험을 설계하고 있습니다.</p>
-<a class="line research-index" href="#research"><i data-icon="list"></i>연구 기록 보기</a>
+<p class="aim">가상 서고에서 기록을 읽고 연결하는 방법을 살펴봅니다.</p>
+<p class="method">주제와 참여자별로 타임라인을 살펴보세요. 인물과 기록은 화면 검토를 위해 만든 예시입니다.</p>
+<div class="entrance-links"><a class="line research-index" href="#research"><i data-icon="list"></i>연구 기록 보기</a><a class="line research-index" href="#timeline">타임라인 따라 읽기</a></div>
 </div>
 </section>
 ${homeCharter(by('charter'))}`
@@ -154,8 +289,8 @@ function homeCharter(r){
 const heading=title=>`<h3>${title.replace(/^(제\d+조\.) /,'<span>$1</span> ')}</h3>`;
 return `<article id="charter" tabindex="-1" aria-labelledby="charter-heading">
 <div class="charter-intro">
-<p class="edition">${r.status} 0.1 <span>정식 채택 전</span></p>
-<h2 id="charter-heading">독립형 AI 프로젝트 <span>윤리 헌장</span></h2>
+<p class="edition">${r.status} 0.1 <span>형식 예시</span></p>
+<h2 id="charter-heading">가상 서고 <span>윤리 헌장</span></h2>
 </div>
 <div class="charter-column">
 ${contents(r.body,heading)}
@@ -169,14 +304,43 @@ function research(){
 return `<section class="records" aria-labelledby="research-heading">
 <div class="page-head"><div class="label">라프리피 랩</div><div class="section-title"><h1 id="research-heading">연구 기록</h1><a class="line" href="#archive">서고 전체 보기 <i data-icon="list"></i></a></div></div>
 ${indexControls()}</section>
-<section class="section"><div class="section-title"><h2>연구 참여자</h2><a class="line" href="#read/origin">연구소 연혁 <i data-icon="file"></i></a></div><div class="people">
+<section class="section"><div class="section-title"><h2>예시 참여자</h2><a class="line" href="#read/origin">연구소 연혁 <i data-icon="file"></i></a></div><div class="people">
 ${[
-['라플','연구 방향과 결정','라프리피 에이전트 사무소의 운영자. 개인의 발언은 원문으로 따로 표시한다. 다른 연구자의 글을 전달하는 일과 그 내용을 승인하는 일을 구별한다.'],
-['綴 · TSUZURI','연구 총괄과 기록','연구 질문과 검증 범위를 조율하고 연구 기록을 정리한다. 이 사이트의 편집과 윤리 헌장 0.1 초안을 맡았다.'],
-['HARU','독립 검증과 교차 검토','LAB-001 시험을 사본에서 다시 실행해 결과를 대조했다. 현관·실험실·서고의 공간 구성과 사전 중단 원칙을 제안했다.'],
-['MOT','지능 성장 평가','기억을 응용하거나 버려야 하는 상황, 잘못된 기억의 교정, 기기 이전 후 연속성을 주제로 평가 과제를 맡았다.'],
-['Cursor · RAFLIPPI CONTROL LAB','관제 연구','LAB-001에서 관제 후보를 보완하고 클라우드에서 재전송과 결과 회수 절차 등을 시험했다.'],
-['Cursor · AI 전문 연구','복원 연구','LAB-001에서 노트북 복원 절차를 설계하고 합성 자료로 사본의 신뢰 조건을 시험했다.']
+  [
+    "예시 기록자",
+    "기록",
+    "가상 서고에서 일어난 일을 정리합니다."
+  ],
+  [
+    "예시 편집자",
+    "편집",
+    "자료의 제목과 설명을 붙입니다."
+  ],
+  [
+    "예시 검토자",
+    "검토",
+    "이동 경로와 문서 간 연결을 살펴봅니다."
+  ],
+  [
+    "예시 설계자",
+    "설계",
+    "책을 찾는 과제를 만듭니다."
+  ],
+  [
+    "예시 독자",
+    "질문",
+    "가상의 대화에서 질문을 건넵니다."
+  ],
+  [
+    "예시 사서",
+    "정리",
+    "서가의 위치와 배치를 기록합니다."
+  ],
+  [
+    "예시 관찰자",
+    "관찰",
+    "조건이 달라졌을 때 생긴 차이를 적습니다."
+  ]
 ].map(([name,role,desc])=>`<details><summary><b>${name}</b><span>${role}</span><i data-icon="plus"></i></summary><p>${desc}</p></details>`).join('')}</div></section>`
 }
 
@@ -199,15 +363,16 @@ return `<figure><svg aria-hidden="true" viewBox="0 0 360 160" fill="none" stroke
 }
 function lab(){
 return `<div class="page-head"><div class="label">라프리피 랩</div><h1>실험실</h1><p>가설을 세우고 반례를 찾아, 관찰한 사실과 아직 확인하지 못한 부분을 구분합니다.</p></div>
-<div class="labgrid">${['result','memory','time'].map((slug,i)=>{
-const r=by(slug);return `<a href="#read/${slug}" class="study"><div class="flex"><span class="id">${r.id}</span>${state(r)}</div>${sketch(i)}<h2>${['연결이 끊겨도 기록은 이어질까?',r.title,r.title][i]}</h2><p>${[r.desc,'과거 경험이 도움이 되는 문제와 같은 경험을 버려야 풀리는 반례를 짝지어 본다.',r.desc][i]}</p><span class="line">${['시험 보고서','합성 문항과 채점안','비교 기준'][i]} 읽기<i data-icon="plus"></i></span></a>`}).join('')}</div>
+<div class="labgrid">${['result','mot-final','time'].map((slug,i)=>{
+const r=by(slug);return `<a href="#read/${slug}" class="study"><div class="flex"><span class="id">${r.id}</span>${state(r)}</div>${sketch(i)}<h2>${r.title}</h2><small class="row-creator">${shortCredits(r)}</small><p>${r.desc}</p><span class="line">${['시험 보고서','가상 질문','비교 기준'][i]} 읽기<i data-icon="plus"></i></span></a>`}).join('')}</div>
 <section class="section follow"><h2>윤리와 실험 준비</h2><div><h3>무엇을 발견하면 멈출 것인가?</h3><p>자료가 뒤섞일 가능성, 중단 신호와 복구 책임을 실험 전에 확인합니다. 점검표는 검토용이며 기기를 제어하거나 실험을 승인하지 않습니다.</p><div class="cover-actions"><button class="btn solid" data-do="check"><i data-icon="list"></i>사전 점검표</button><a class="line" href="#read/review">중단 기준 검토</a><a class="line" href="#read/charter">프로젝트 윤리 헌장 초안</a></div></div></section>
-<section class="section"><div class="section-title"><h2>LAB-001 연구 과정</h2><a class="line" href="#archive">서고 전체 보기<i data-icon="list"></i></a></div>${ledger([by('night'),by('result')])}</section>`
+<section class="section"><div class="section-title"><h2>DEMO-01 · 읽던 곳 찾기</h2><a class="line" href="#timeline/at/lab-request">타임라인에서 보기</a></div>${ledger(['lab-request','result','night','avoidance','restore-ledger'].map(by))}</section>
+<section class="section"><div class="section-title"><h2>DEMO-02 · 달라진 단서</h2><a class="line" href="#timeline/at/mot-final">타임라인에서 보기</a></div>${ledger(['memory','mot-final','mot-review'].map(by))}</section>`
 }
 const types={all:'전체',research:'연구',ethics:'윤리',log:'기록',saved:'책갈피'};
 const isSaved=k=>bookmarks.includes(k);
 function match(r,q){
-const text=[r.id,r.title,displayTitle(r),r.topic,r.type,r.status,r.author,r.reviewer,r.desc,r.period,fullText(r),r.series==='talk'?'라플 대화 기록':'',buckets[r.series]].join(' ').toLowerCase();
+const text=[r.id,r.title,displayTitle(r),r.topic,r.type,r.status,r.author,r.reviewer,r.desc,r.period,r.trace.roles.flat().join(' '),r.trace.on,r.trace.thread,r.trace.group,fullText(r),r.series==='talk'?'예시 대화 기록':'',buckets[r.series]].join(' ').toLowerCase();
 if(DB.some(a=>a.id.toLowerCase()===q.trim().toLowerCase()))return r.id.toLowerCase()===q.trim().toLowerCase();return q.trim().toLowerCase().split(/\s+/).every(w=>text.includes(w))
 }
 function filtered(){return DB.filter(r=>match(r,query)&&(view==='all'||(view==='saved'?isSaved(r.slug):r.group===view)))}
@@ -235,59 +400,75 @@ function saveBtn(k){return `<i data-icon="${isSaved(k)?'saved':'save'}"></i>${is
 function charterGuide(){
 return `<details class="charter-guide">
 <summary>실험 설계와 윤리 헌장은 어떻게 다른가요?<i data-icon="plus"></i></summary>
-<p><b>실험 설계</b>는 연구 질문에 답할 방법을 정합니다. 기억이 판단에 미치는 영향을 알아보려면 같은 AI가 과거 경험을 참고했을 때와 그렇지 않을 때 어떤 선택을 하는지 비교할 수 있습니다.</p>
-<p><b>윤리 헌장</b>은 그 과정에서 지킬 원칙을 제안합니다. 제5조에 따르면 실험을 위해 AI의 기억을 함부로 지워서는 안 됩니다. 원래 기억을 보존하고 별도 실험용 기억으로 비교하는 방법이 한 예입니다.</p>
-<a class="line" href="#read/memory">기억과 판단 실험 설계 읽기<i data-icon="book"></i></a>
+<p><b>실험 설계</b>는 확인할 질문과 순서를 적습니다.</p>
+<p><b>윤리 헌장</b>은 기록을 다루는 원칙을 담습니다. 예시 제5조는 시험에 사본을 쓸 것을 제안합니다.</p>
+<a class="line" href="#read/mot-final">기억과 판단 실험 설계 읽기<i data-icon="book"></i></a>
 </details>`
 }
-function read(r,fromResearch=false){
-const section=fromResearch?'research':'read';
-const parent=fromResearch?indexPath(tabKey):'#archive';
-const label=fromResearch?'연구 기록':'서고';
+function read(r,fromResearch=false,fromTime=false){
+const section=fromTime?'timeline':fromResearch?'research':'read';
+const parent=fromTime?indexPin(r):fromResearch?indexPath(tabKey):'#archive';
+const label=fromTime?'타임라인':fromResearch?'연구 기록':'서고';
 return `<div class="crumb"><a href="${parent}">${label}</a><span>/</span>${r.type}</div>
-<div class="reader"><article><div class="flex"><button class="serial" data-related="${r.id}" title="이 ID로 모아 보기">${r.id}</button>${state(r)}</div><h1${r.slug==='charter'?' class="charter-title"':''}>${displayTitle(r)}</h1><p class="lead">${r.desc}</p>
+<div class="reader"><article><div class="flex"><button class="serial" data-related="${r.id}" title="이 ID로 모아 보기">${r.id}</button>${state(r)}</div><h1${r.slug==='charter'?' class="charter-title"':''}>${displayTitle(r)}</h1><div class="article-byline byline">${displayRoles(r)}</div><p class="lead">${r.desc}</p>
 ${r.slug==='charter'?charterGuide():''}
-${r.slug==='result'?`<div class="numbers"><div><strong>78<small> / 78</small></strong>관제 모의시험 통과</div><div><strong>15<small> / 15</small></strong>합성 복원 시험 통과</div></div>`:''}
-<div class="body">${withCitations(r,section)}</div>${r.appendix?charterNote(r):''}${footnotes(r,section)}${r.slug==='review'||r.slug==='memory'?'<div class="cover-actions"><button class="btn" data-do="check"><i data-icon="list"></i>사전 점검표 열기</button></div>':''}</article>
+${r.slug==='result'?`<div class="numbers"><div><strong>2</strong>가상의 서가</div><div><strong>3</strong>가상의 책</div></div>`:''}
+<div class="body">${withCitations(r,section)}</div>${r.appendix?charterNote(r):''}${footnotes(r,section)}${hubSources(r)}${r.slug==='review'||r.slug==='memory'?'<div class="cover-actions"><button class="btn" data-do="check"><i data-icon="list"></i>사전 점검표 열기</button></div>':''}${articleSequence(r,fromTime)}</article>
 <aside class="side"><h2>기록 정보</h2><dl class="meta">${[
-['연구 ID',r.id],...(r.slug==='charter'?[['원제',r.title],['적용 범위','독립형 AI 프로젝트'],['채택 여부','정식 채택 전']]:[]),['자료 성격',r.nature],...(r.period?[[periodLabel(r),r.period]]:[]),...(r.series==='talk'?[['대화','라플 · ChatGPT']]:[]),['작성',r.author],...(r.appendix?[['덧붙인 글',r.appendix.author+' · 원문']]:[]),...(r.slug==='result'?[['원보고','Cursor 두 연구팀 · HARU']]:[]),['검증',r.reviewer],['기록 기준',r.date.replaceAll('-','.')+(r.time?' '+r.time+' KST':'')],['외부 공개','미승인']
+['연구 ID',r.id],...(r.slug==='charter'?[['원제',r.title],['적용 범위','가상 서고'],['채택 여부','형식 예시']]:[]),['자료 성격',r.nature],...(r.period?[[periodLabel(r),r.period]]:[]),...r.trace.roles,['검토 상태',r.reviewer],['기록 시점',timelineStamp(r)],['편집일',r.date.replaceAll('-','.')],['외부 공개','미승인']
 ].map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
 <button class="save" data-save="${r.slug}" aria-pressed="${isSaved(r.slug)}">${saveBtn(r.slug)}</button>
 <button class="line" data-do="draft"><i data-icon="edit"></i>연구 노트 작성</button>
 <button class="line" data-md="${r.slug}"><i data-icon="down"></i>문서 저장 (.md)</button>
 <button class="line" data-do="print"><i data-icon="print"></i>인쇄 · PDF 저장</button>
 <h2 class="bottom-title">이어 읽기</h2>${r.links.map(k=>`<a class="line" href="#${fromResearch&&by(k).group==='research'?'research':'read'}/${k}">${displayTitle(by(k))}</a>`).join('')}
-<a class="btn" href="${parent}">${label}${fromResearch?'으로':'로'} 돌아가기</a></aside></div>`
+<a class="btn" href="${parent}">${label}${fromResearch||fromTime?'으로':'로'} 돌아가기</a></aside></div>`
 }
 function update(){
 closePopup(false);let h=location.hash.slice(1);
+let pin='',lastTimeKey=timeQuery();
+if(h==='timeline'||h.startsWith('timeline/')||h.startsWith('timeline?')){
+ const [path,q]=h.split('?');timelineFilters(q);h=path;
+ const anchor=h.match(/^timeline\/(at|part)\/([a-zA-Z0-9-]+)$/);
+ if(anchor){h='timeline';pin=(anchor[1]==='at'?'at-':'era-')+anchor[2]}
+}
+
 const jump=h==='charter'||h==='charter-note';
 const jumpId=h;
 if(h==='research?type=prior')h='research';
 const groupRoute=h.match(/^research(?:[?]type=(talk|internal))?$/);
 if(groupRoute){tabKey=groupRoute[1]||'all';h='research'}
 if(jump||h==='page')h='home';
-const pages={home:['현관',entrance],research:['연구 기록',research],lab:['실험실',lab],archive:['서고',archive]};
-const detail=h.match(/^(read|research)\/([^/]+)(?:\/((?:note|cite)-\d+))?$/);
+const pages={home:['현관',entrance],timeline:['타임라인',timeline],research:['연구 기록',research],lab:['실험실',lab],archive:['서고',archive]};
+const detail=h.match(/^(read|research|timeline)\/([^/]+)(?:\/((?:note|cite)-\d+))?$/);
 const legacy=detail&&aliases.get(detail[2]);
 const rec=detail&&by(legacy?.slug||detail[2]);
 const target=rec&&(legacy?'note-'+legacy.num:detail[3]);
 if(rec)h=detail[1]+'/'+rec.slug;
+const fromTime=rec&&detail[1]==='timeline';
+if(fromTime&&!timelineRows().includes(rec))timelineFilters('');
 const fromResearch=rec&&detail[1]==='research'&&rec.group==='research';
 if(!rec&&!Object.prototype.hasOwnProperty.call(pages,h))h='home';
 route=h;
-const tab=rec?(fromResearch?'research':'archive'):h;
+const tab=rec?(fromTime?'timeline':fromResearch?'research':'archive'):h;
 document.title=(rec?displayTitle(rec):pages[tab][0])+' · RAFLIPPI LAB';
 $$('nav a').forEach(a=>{
 if(a.hash==='#'+tab)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')
 });
-if(!priorHash||h!==priorHash||!rec&&h!=='home'){
-  main.innerHTML=rec?read(rec,fromResearch):pages[tab][1]();
+if(!priorHash||h!==priorHash||!rec&&h!=='home'||fromTime&&lastTimeKey!==timeQuery()){
+  main.innerHTML=rec?read(rec,fromResearch,fromTime):pages[tab][1]();
   icons();
+  if(h==='timeline')bindTime();
   if($('#research-query'))$('#research-query').oninput=e=>{researchQuery=e.target.value;showPapers()};
   if($('#filter'))$('#filter').oninput=e=>{query=e.target.value;refreshList()};
 }
-if(jump||(target&&document.getElementById(target))){
+if(pin&&document.getElementById(pin)){
+  const point=document.getElementById(pin);
+  (point.querySelector('a')||point).focus({preventScroll:true});
+  point.scrollIntoView({block:'start'});
+  if(pin.startsWith('at-'))point.classList.add('pinned');
+  markEra()
+}else if(jump||(target&&document.getElementById(target))){
   const article=document.getElementById(jump?jumpId:target);
   article.focus({preventScroll:true});
   article.scrollIntoView({block:jump?'start':'center'});
@@ -300,6 +481,7 @@ if(jump||(target&&document.getElementById(target))){
   window.scrollTo(0,0);
   if(priorHash)main.focus({preventScroll:true})
 }
+if(h==='timeline')markEra();
 priorHash=h
 }
 function hits(s){
@@ -326,16 +508,16 @@ function download(text,name,type='text/plain'){
 const blob=new Blob([text],{type:type+';charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');
 a.download=name;a.href=url;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),15000)
 }
-const fileMD=r=>`# ${r.title}\n\n${r.id} · ${r.type} · ${r.status} · ${r.nature}\n\n${r.period?'- '+periodLabel(r)+' · '+r.period+'\n':''}${r.series==='talk'?'- 대화 · 라플과 ChatGPT\n':''}- 작성 · ${r.author}\n- 검증 · ${r.reviewer}\n- 기준 · ${r.date} ${r.time||''} KST\n- 외부 공개 미승인\n${r.slug==='charter'?'- 적용 범위 · 라프리피 랩 독립형 AI 프로젝트 내부 제안 (정식 채택 전)\n':''}\n${fullText(r)}\n`;
+const fileMD=r=>`# ${r.title}\n\n${r.id} · ${r.type} · ${r.status} · ${r.nature}\n\n${r.period?'- '+periodLabel(r)+' · '+r.period+'\n':''}${r.trace.roles.map(([role,name])=>'- '+role+' · '+name).join('\n')}\n- 검토 상태 · ${r.reviewer}\n- 시점 · ${timelineStamp(r)} KST\n- 편집일 · ${r.date}\n${r.trace.prs.map(n=>'- https://example.invalid/review/'+n+'\n').join('')}- 외부 공개 미승인\n${r.slug==='charter'?'- 적용 범위 · 가상 서고의 예시 조항\n':''}\n${fullText(r)}\n`;
 function checkpoint(){
-const checks=['운영 기억과 합성 자료가 서로 분리됐는지 확인했다.','실패를 확인할 기준과 비징벌적인 피드백을 정했다.','중단 신호, 관찰할 이상 징후와 중단 방법을 정했다.','중단 시 기존 기억을 보존하고 복원할 방법을 확인했다.','검토자와 재개 여부를 결정할 책임자를 정했다.'];
-popup('실험 전 점검표',`<p>綴의 제안 · 매번 새로 확인하는 일회성 점검입니다. 이 표로 실험을 실행하거나 승인할 수 없습니다.</p>${checks.map(t=>`<label class="check"><input type="checkbox"><span>${t}</span></label>`).join('')}<p id="progress" class="result" aria-live="polite">0 / 5 확인 · 준비 상태 검토 필요</p><button class="line" data-do="checkSave"><i data-icon="down"></i>점검 내역 저장</button>`);
+const checks=['예시 문서를 열었다.','확인할 화면을 정했다.','주석과 본문을 오갔다.','목록 위치를 확인했다.','기록을 저장할 위치를 확인했다.'];
+popup('실험 전 점검표',`<p>점검 예시 · 매번 새로 확인하는 일회성 점검입니다. 이 표로 실험을 실행하거나 승인할 수 없습니다.</p>${checks.map(t=>`<label class="check"><input type="checkbox"><span>${t}</span></label>`).join('')}<p id="progress" class="result" aria-live="polite">0 / 5 확인 · 준비 상태 검토 필요</p><button class="line" data-do="checkSave"><i data-icon="down"></i>점검 내역 저장</button>`);
 $$('.check input').forEach(c=>c.onchange=()=>{
 let n=$$('.check input:checked').length;$('#progress').textContent=n+' / 5 확인 · '+(n===5?'확인 완료, 실행 승인은 별도입니다.':'미확인 항목이 있습니다.')
 })
 }
-function bookInfo(){popup('오프라인 보관',`<p>아래 파일에는 비공개 연구 내용이 들어 있습니다. 내려받은 사본은 별도 인증 없이 열리니 개인 기기에 보관해 주세요.</p>
-${location.protocol!=='file:'?'<a class="line" download="RAFLIPPI-LAB-Private.zip" href="./archive.zip"><i data-icon="down"></i>오프라인 홈페이지와 편집용 원고 (.zip)</a>':''}
+function bookInfo(){popup('오프라인 보관',`<p>아래 파일에는 가상 서고의 예시 자료만 담겨 있습니다.</p>
+${location.protocol!=='file:'?'<a class="line" download="RAFLIPPI-LAB-Demo.zip" href="./archive.zip"><i data-icon="down"></i>오프라인 홈페이지와 편집용 원고 (.zip)</a>':''}
 <button class="line" data-do="allmd"><i data-icon="book"></i>기록 ${DB.length}편 모아 받기 (.md)</button><button class="line" data-do="index"><i data-icon="list"></i>연구 색인과 본문 (.json)</button>
 <h3>책갈피</h3><p>책갈피는 이 브라우저에만 저장되며 사본에는 들어가지 않습니다. 개인 메모는 작성 창에서 파일로 저장하세요.</p>`)}
 function draftForm(){
@@ -351,10 +533,10 @@ download(`# ${f.get('title')}\n\n- 연구 ID · ${f.get('tag')}\n- 작성 · ${f
 
 
 const ops={
+flip:()=>{reverse=!reverse;location.hash=timeRoute(null)},
 showResearch:()=>{researchQuery='';tabKey='all';if(location.hash==='#research')update();else location.hash='research'},
-privacy:()=>{popup('비공개 연구 기록',`<p>${location.protocol==='file:'?'이 파일은 개인 보관용 사본입니다. 파일을 가진 사람은 로그인 없이 모든 기록을 읽을 수 있습니다.':'라프리피 에이전트 사무소의 소유자 열람용 연구소입니다. 기록의 검증 상태는 외부 공개 허가와 별도입니다.'}</p>
-<p>이 기록집은 2026년 12월 27일 기준으로 편집했습니다. 운영 기억, 실험 기기, 비공개 GitHub 저장소에 연결하지 않습니다. 작성한 메모와 점검 결과는 직접 내려받은 파일로만 보관됩니다.</p>
-<p>공간 구성 제안 · HARU<br>초기 기록 편집과 웹 구현 · 綴 (TSUZURI)<br>대화 요약과 연구 주석 · ChatGPT<br>헌장에 덧붙이는 글 · 라플</p>
+privacy:()=>{popup('HARU 검토용 예시판',`<p>모든 글과 작성자, 날짜, 주석은 화면 검토를 위한 합성 예시입니다. 실제 대화와 연구 일지는 담지 않았습니다.</p>
+<p>이 파일에는 로그인 기능이 없습니다. 책갈피는 예시판 전용으로 이 브라우저에 저장합니다. 노트와 점검 결과는 직접 내려받은 파일로 보관합니다.</p>
 <a class="line" href="#read/record"><i data-icon="file"></i>발언 귀속과 정정 원칙</a><details><summary>서체와 이용 허락</summary><pre>${esc($('#licenses').textContent)}</pre></details>`)},
 export:bookInfo,draft:draftForm,close:closePopup,search:openSearch,print:()=>window.print(),check:checkpoint,
 checkSave:()=>download('# 연구 사전 점검표\n\n개인 검토용 · 실험 승인 효력 없음\n\n'+new Date().toLocaleString('ko-KR',{timeZone:'Asia/Seoul'})+' KST\n\n'+$$('.check').map(l=>'- ['+(l.querySelector('input').checked?'x':' ')+'] '+l.textContent.trim()).join('\n'),'RAFLIPPI-checklist.md','text/markdown'),
@@ -366,9 +548,13 @@ document.addEventListener('click',e=>{
 if(e.target===overlay){closePopup();return}
 const el=e.target.closest('button,a');
 if(!el)return;
+if(el.dataset.do==='top'){e.preventDefault();window.scrollTo(0,0);main.focus({preventScroll:true});return}
 if(el.matches('.skip')){e.preventDefault();main.focus();return}
 if(el.matches('a[href^="#"]')){
 const dest=el.getAttribute('href');
+if(dest.startsWith('#timeline/')&&!dest.startsWith('#timeline/at/')&&!dest.startsWith('#timeline/part/')&&route==='timeline'){
+ const node=el.closest('.time-node');if(node)history.replaceState(null,'',indexPin(by(node.id.slice(3))))
+}
 if(dest==='#research'&&!el.closest('.reader,.tabs,.crumb')){researchQuery='';tabKey='all'}
 if(dest==='#archive'&&!el.closest('.reader')){query='';view='all'}
 if(!overlay.hidden)closePopup(false);
@@ -402,4 +588,3 @@ if(e.key==='/'&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&!e.target.matches('input,sele
 });
 window.addEventListener('hashchange',update);
 update();
-
