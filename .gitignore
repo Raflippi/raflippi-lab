@@ -1,0 +1,9 @@
+.openai/
+.env
+.env.*
+__pycache__/
+*.pyc
+.DS_Store
+dist/
+assets/chars.txt
+*.zip
