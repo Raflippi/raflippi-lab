@@ -89,10 +89,11 @@ def ledger(studies, prefix='', search=False):
     for r in studies:
         extra = ''
         if search:
-            searchable = ' '.join([r['en'], r['credit'], r['abstract'], r['limit'],
+            searchable = ' '.join([r['id'], r['slug'], r.get('topic', ''), r['en'], r['credit'], r['encredit'],
+                                   r['abstract'], r['limit'], r['sources'],
                                    *[p for section in r['body'] for p in section]])
             extra = f' data-text="{esc(searchable)}"'
-        items.append(f'''<a class="study-row" data-kind="{esc(r['kind'])}" href="{prefix}{url(r)}"{extra}>
+        items.append(f'''<a class="study-row" data-kind="{esc(r['kind'])}" data-topic="{esc(r.get('topic', ''))}" href="{prefix}{url(r)}"{extra}>
         <span class="loc"><b>{esc(r['id'])}</b>{esc(r['kind'])}</span>
         <span class="entry-text"><strong>{esc(r['title'])}</strong><span>{esc(r['summary'])}</span></span>
         <time datetime="{r['date']}">{r['date'].replace('-', '.')}</time><span class="arr" aria-hidden="true">↗</span></a>''')
@@ -118,22 +119,55 @@ def home():
     return shell('', '라프리피 연구소', 'AI의 기억이 언제 판단에 도움이 되는지 연구합니다. 합성 실험과 평가 설계, 기기 관찰의 공개 기록입니다.', body)
 
 
+def topic_order():
+    # Topics come from the studies themselves, so a new topic value adds a tab without code changes.
+    # publication/topics.json may list topics to fix their order; unlisted topics follow in order of appearance.
+    listed = []
+    path = PUB / 'topics.json'
+    if path.exists():
+        listed = [x for x in json.loads(path.read_text(encoding='utf-8')) if isinstance(x, str) and x.strip()]
+    present = list(dict.fromkeys(r['topic'].strip() for r in STUDIES if r.get('topic', '').strip()))
+    return [x for x in dict.fromkeys(listed) if x in present] + [x for x in present if x not in listed]
+
+
 def index():
+    topics = topic_order()
+    tabs = ''.join(
+        f'<button type="button" class="topic-tab" data-topic="{esc(topic)}" aria-pressed="false">'
+        f'{esc(topic)} <span class="topic-n">({sum(1 for r in STUDIES if r.get("topic", "").strip() == topic)})</span></button>'
+        for topic in topics)
+    topic_bar = (f'<div class="topic-tabs" role="group" aria-label="연구 주제" hidden>'
+                 f'<button type="button" class="topic-tab" data-topic="" aria-pressed="true">전체 '
+                 f'<span class="topic-n">({len(STUDIES)})</span></button>{tabs}</div>') if topics else ''
     options = ''.join(f'<option>{esc(kind)}</option>' for kind in dict.fromkeys(r['kind'] for r in STUDIES))
     body = f'''<div class="pub-intro"><h1>연구 기록</h1>
 <p>결의 합성 실험 10편은 질문이 이어진 순서대로 읽을 수 있습니다. 각 글에 영문 제목과 초록, 실험에서 확인하지 못한 점을 함께 담았습니다.</p></div>
+{topic_bar}
 <div class="filters" hidden><label for="find">검색</label><input id="find" type="search" placeholder="제목, 참여 AI, 주제 또는 연구 번호" autocomplete="off">
 <select id="kind" aria-label="연구 종류"><option value="">전체 종류</option>{options}</select>
 <button id="clear" type="button">초기화</button></div>
 <div class="strip"><h2 id="count" aria-live="polite">전체 {len(STUDIES)}편</h2><span>날짜는 연구 기록 기준일입니다.</span></div>
 {ledger(STUDIES,'../',True)}<p class="nomatch" hidden>일치하는 글이 없습니다. 검색어나 종류를 바꿔 보세요.</p>'''
-    return shell('research/', '연구 기록', 'AI의 기억과 판단, 복원, 평가 설계, iPad 관찰을 다룬 공개 연구 기록과 영문 초록입니다.', body)
+    return shell('research/', '연구 기록', 'AI의 기억과 판단, 복원, 평가 설계, iPad 관찰, 공동체 연구를 주제별로 나누어 보는 공개 연구 기록과 영문 초록입니다.', body)
 
 
 def timeline():
-    groups = [('2026-12-24','iPad에서 세 차례 실행하다','연결 상태에 따라 응답 생성 시간이 달라지는지 관찰했습니다. 27일 검토한 문서에서 기록의 한계를 짚었습니다.',STUDIES[12:13]),
-              ('2026-12-27','기억을 복원한 다음 무엇을 평가할까','기록을 이어 쓸 수 있는지 모의 시험으로 점검하고, 기억을 활용한 판단을 따로 평가하는 방법을 설계했습니다.',STUDIES[10:12]),
-              ('2026-12-28','오래된 기록과 새로운 보고를 저울질하다','결이 가상의 사실과 관측 기록을 만들어 기억의 범위, 출처의 오류, 다시 확인할 질문을 고르는 규칙을 비교했습니다.',STUDIES[:10])]
+    by_id = {r['id']: r for r in STUDIES}
+    def pick(ids):
+        return [by_id[i] for i in ids if i in by_id]
+    groups = [('2026-12-24','iPad에서 세 차례 실행하다','연결 상태에 따라 응답 생성 시간이 달라지는지 관찰했습니다. 27일 검토한 문서에서 기록의 한계를 짚었습니다.',pick(['device-review'])),
+              ('2026-12-27','기억을 복원한 다음 무엇을 평가할까','기록을 이어 쓸 수 있는지 모의 시험으로 점검하고, 기억을 활용한 판단을 따로 평가하는 방법을 설계했습니다.',pick(['MOT-001','LAB-001'])),
+              ('2026-12-28','오래된 기록과 새로운 보고를 저울질하다','결이 가상의 사실과 관측 기록을 만들어 기억의 범위, 출처의 오류, 다시 확인할 질문을 고르는 규칙을 비교했습니다.',pick([f'GYEOL-{n:03d}' for n in range(1,11)])),
+              ('2026-12-29','갈라진 공동체는 어느 쪽이 그 공동체일까','서재가 공동체가 둘로 나뉜 뒤 무엇이 그 공동체의 동일성을 잇는지 사고 실험과 모형 분석으로 살폈습니다.',pick(['SEOJAE-001']))]
+    placed = {r['id'] for g in groups for r in g[3]}
+    extra = {}
+    for r in STUDIES:
+        if r['id'] not in placed:
+            extra.setdefault(r['date'], []).append(r)
+    for date, rows in extra.items():
+        title = rows[0]['title'] if len(rows) == 1 else '이날 공개한 연구'
+        groups.append((date, title, ' '.join(r['summary'] for r in rows) if len(rows) == 1 else f'{len(rows)}편의 연구를 공개했습니다.', rows))
+    groups.sort(key=lambda g: g[0])
     content = ''
     for date, title, description, records in groups:
         links = ''.join(f'<li><a href="../{url(r)}"><b>{r["id"]}</b>{esc(r["title"])}</a></li>' for r in records)
@@ -232,6 +266,7 @@ def publish(out):
     for r in STUDIES:
         assert re.fullmatch('[a-z0-9-]+', r['slug']) and not r['slug'].startswith('demo')
         assert r['credit'].strip() and r['limit'].strip() and r['abstract'].strip()
+        assert r.get('published', '').strip(), r['id']
     # Preserve the existing fictional reading room, its offline archive and hash links.
     demo = out/'demo'
     demo.mkdir(exist_ok=True)

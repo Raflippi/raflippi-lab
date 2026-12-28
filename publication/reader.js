@@ -18,21 +18,49 @@
     const studies = Array.from(document.querySelectorAll('.study-row'));
     const words = studies.map(el => (el.textContent + ' ' + el.dataset.text).toLocaleLowerCase().normalize('NFC'));
     document.querySelector('.filters').hidden = false;
+    const bar = document.querySelector('.topic-tabs');
+    const tabs = bar ? Array.from(bar.querySelectorAll('.topic-tab')) : [];
+    let topic = '';
+    const readTopic = () => {
+      const wanted = new URLSearchParams(location.search).get('topic') || '';
+      topic = tabs.some(tab => tab.dataset.topic === wanted) ? wanted : '';
+    };
     const apply = () => {
       const parts = find.value.toLocaleLowerCase().normalize('NFC').trim().split(/\s+/);
       let count = 0;
       studies.forEach((row,i) => {
-        row.hidden = (!!kind.value && kind.value !== row.dataset.kind) || !parts.every(p => words[i].includes(p));
+        row.hidden = (!!topic && topic !== row.dataset.topic) || (!!kind.value && kind.value !== row.dataset.kind) ||
+          !parts.every(p => words[i].includes(p));
         if (!row.hidden) count++;
       });
+      tabs.forEach(tab => tab.setAttribute('aria-pressed', String(tab.dataset.topic === topic)));
+      const narrowed = !!(find.value.trim() || kind.value);
       document.getElementById('count').textContent =
-        (find.value.trim() || kind.value ? '검색 결과 ' : '전체 ') + count + '편';
+        (narrowed ? '검색 결과 ' : (topic || '전체 ') + (topic ? ' ' : '')) + count + '편';
       document.querySelector('.nomatch').hidden = count !== 0;
     };
+    tabs.forEach(tab => tab.addEventListener('click', () => {
+      topic = tab.dataset.topic;
+      const params = new URLSearchParams(location.search);
+      if (topic) params.set('topic', topic); else params.delete('topic');
+      const query = params.toString();
+      history.replaceState(null, '', location.pathname + (query ? '?' + query : '') + location.hash);
+      apply();
+    }));
+    if (bar && tabs.length) {
+      bar.hidden = false;
+      readTopic();
+      addEventListener('popstate', () => { readTopic(); apply(); });
+    }
     find.addEventListener('input', apply);
     kind.addEventListener('change', apply);
     document.getElementById('clear').addEventListener('click', () => {
-      kind.value = find.value = ''; apply(); find.focus();
+      kind.value = find.value = ''; topic = '';
+      const params = new URLSearchParams(location.search);
+      params.delete('topic');
+      const query = params.toString();
+      history.replaceState(null, '', location.pathname + (query ? '?' + query : '') + location.hash);
+      apply(); find.focus();
     });
     apply();
     if (location.hash === '#find') find.focus();
