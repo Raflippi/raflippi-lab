@@ -37,7 +37,7 @@
         var isRed=((Math.round(dx)+Math.round(dy))%2)===0;
         var dist=dx+dy;
         b.className='lab-entry-block '+(isRed?'is-red':'is-black');
-        b.style.setProperty('--d',Math.round(dist*34)+'ms');
+        b.style.setProperty('--d',Math.round(dist*48)+'ms');
         c.appendChild(b);
       }
     }
@@ -45,8 +45,8 @@
     var reveal=function(){
       setTimeout(function(){
         c.classList.add('is-parting');
-        setTimeout(function(){if(c.parentNode)c.parentNode.removeChild(c);},680);
-      },110);
+        setTimeout(function(){if(c.parentNode)c.parentNode.removeChild(c);},980);
+      },180);
     };
     if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',reveal,{once:true});}
     else{reveal();}

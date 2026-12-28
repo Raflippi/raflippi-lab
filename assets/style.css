@@ -317,8 +317,8 @@ footer{border-top:1px solid var(--rule);margin-top:26px}.foot{justify-content:sp
 @media(max-width:370px){.entry .id{font-size:.76rem}.entry .state{font-size:.76rem}}
 
 /* ── Checkerboard seamless entry curtain (?from=office) ── */
-.lab-entry-curtain{position:fixed;inset:0;z-index:9999;display:grid;grid-template-columns:repeat(9,1fr);grid-template-rows:repeat(5,1fr);gap:8px;padding:8px;pointer-events:none;background:#f9f9f6;transition:background .36s ease .14s}
-.lab-entry-block{display:block;width:100%;height:100%;transform:scale(1);opacity:1;will-change:transform,opacity;transition:transform .44s cubic-bezier(.22,1,.36,1) var(--d,0ms),opacity .36s ease var(--d,0ms)}
+.lab-entry-curtain{position:fixed;inset:0;z-index:9999;display:grid;grid-template-columns:repeat(9,1fr);grid-template-rows:repeat(5,1fr);gap:8px;padding:8px;pointer-events:none;background:#f9f9f6;transition:background .48s ease .22s}
+.lab-entry-block{display:block;width:100%;height:100%;transform:scale(1);opacity:1;will-change:transform,opacity;transition:transform .56s cubic-bezier(.22,1,.36,1) var(--d,0ms),opacity .46s ease var(--d,0ms)}
 .lab-entry-block.is-black{background:#161616}
 .lab-entry-block.is-red{background:#ec491d}
 .lab-entry-curtain.is-parting{background:transparent}
