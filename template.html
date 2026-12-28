@@ -13,6 +13,44 @@
 /*STYLE*/</style>
 </head>
 <body>
+<script>
+(function(){
+  try{
+    var p=new URLSearchParams(location.search);
+    if(p.get('from')!=='office')return;
+    var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    p.delete('from');
+    var q=p.toString();
+    if(history.replaceState)history.replaceState(null,'',location.pathname+(q?'?'+q:'')+location.hash);
+    if(rm)return;
+    var c=document.createElement('div');
+    c.id='lab-entry-curtain';
+    c.className='lab-entry-curtain';
+    c.setAttribute('aria-hidden','true');
+    var isMobile=window.innerWidth<=768;
+    var cols=isMobile?3:9,rows=isMobile?9:3;
+    var cx=(cols-1)/2,cy=(rows-1)/2;
+    for(var i=0;i<27;i++){
+      var b=document.createElement('span');
+      var col=i%cols,row=Math.floor(i/cols);
+      var dist=Math.hypot(col-cx,row-cy);
+      var isCore=isMobile?(col===1&&row>=3&&row<=5):(row===1&&col>=3&&col<=5);
+      b.className='lab-entry-block'+(isCore?' is-core':'');
+      b.style.setProperty('--d',Math.round(dist*46)+'ms');
+      c.appendChild(b);
+    }
+    document.body.appendChild(c);
+    var reveal=function(){
+      setTimeout(function(){
+        c.classList.add('is-parting');
+        setTimeout(function(){if(c.parentNode)c.parentNode.removeChild(c);},660);
+      },120);
+    };
+    if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',reveal,{once:true});}
+    else{reveal();}
+  }catch(e){}
+})();
+</script>
 <a href="#page" class="skip">본문으로 이동</a>
 <header><div class="wrap nav">
 <a class="brand" href="#home" aria-label="라프리피 랩 현관">
@@ -25,6 +63,29 @@
 </div></header>
 <aside class="wrap" role="note" style="padding-block:12px;color:#8c351d;border-bottom:1px solid #ded8cf"><strong>HARU 검토용 예시판</strong> · 문서와 주석, 참여자와 날짜는 모두 가상입니다.</aside>
 <main id="page" class="wrap" tabindex="-1"></main>
+<section class="wrap office-return-sec" aria-labelledby="office-return-h">
+  <h2 id="office-return-h" class="office-return-h">사무소</h2>
+  <a class="office-return-row" href="https://raflippi.github.io/%EC%82%AC%EB%AC%B4%EC%86%8C/" aria-label="라프리피 사무소로 이동">
+    <span class="office-return-name">Raf Lippi</span>
+    <span class="office-return-emblem-slot" aria-hidden="true">
+      <span class="office-return-emblem">
+        <svg viewBox="0 0 2400 300" preserveAspectRatio="none" width="2400" height="300" aria-hidden="true">
+          <rect x="0" y="0" width="2400" height="150" fill="#f9c308"/>
+          <rect x="0" y="150" width="2400" height="150" fill="#bebebc"/>
+          <line x1="0" y1="300" x2="1116" y2="160.5" stroke="#121212" stroke-width="18"/>
+          <line x1="1284" y1="139.5" x2="2400" y2="0" stroke="#121212" stroke-width="18"/>
+          <line x1="1182" y1="0" x2="1196" y2="124" stroke="#121212" stroke-width="18"/>
+          <line x1="1204" y1="176" x2="1218" y2="300" stroke="#121212" stroke-width="18"/>
+          <g transform="translate(1200 150) rotate(-7)">
+            <path d="M-22 -64 H-64 V64 H-22" fill="none" stroke="#121212" stroke-width="18" stroke-linecap="square"/>
+            <path d="M22 -64 H64 V64 H22" fill="none" stroke="#121212" stroke-width="18" stroke-linecap="square"/>
+            <line x1="-38" y1="0" x2="38" y2="0" stroke="#121212" stroke-width="18"/>
+          </g>
+        </svg>
+      </span>
+    </span>
+  </a>
+</section>
 <footer><div class="wrap foot"><div><strong>RAFLIPPI LAB</strong><span>라프리피 에이전트 사무소</span></div><div><a href="#read/record">기록 원칙</a><button data-do="export">오프라인 보관</button><button data-do="privacy">열람 안내</button></div></div></footer>
 <div class="overlay" hidden><section class="dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="iconbtn close" data-do="close" aria-label="닫기"><i data-icon="x"></i></button><div id="modal"></div></section></div>
 <div role="status" id="toast" hidden></div>
