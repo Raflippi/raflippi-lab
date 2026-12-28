@@ -18,8 +18,10 @@
   try{
     var p=new URLSearchParams(location.search);
     if(p.get('from')!=='office')return;
+    var shade=parseInt(p.get('shade')||'0',10)||0;
     var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     p.delete('from');
+    p.delete('shade');
     var q=p.toString();
     if(history.replaceState)history.replaceState(null,'',location.pathname+(q?'?'+q:'')+location.hash);
     if(rm)return;
@@ -27,6 +29,8 @@
     c.id='lab-entry-curtain';
     c.className='lab-entry-curtain';
     c.setAttribute('aria-hidden','true');
+    var shades=['#ec491d','#9b2c11','#4d1508','#1f0803','#0a0a0c'];
+    c.style.setProperty('--shade', shades[Math.max(0, Math.min(shade, shades.length-1))]);
     var isMobile=window.innerWidth<=768;
     var cols=isMobile?5:9,rows=isMobile?9:5;
     var cx=(cols-1)/2,cy=(rows-1)/2;
