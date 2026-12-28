@@ -580,5 +580,82 @@
     "credit": "溯(소) · Codex 「서재」 — 연구 설계, 사례 조사와 최초 계산 / 綴(철) · ChatGPT 「서재」 — 출처 확인, 독립 재계산, 비교 조건 추가와 원고 편집",
     "encredit": "So (溯), Codex, Seojae — research design, cases and original counts / Cheol (綴), ChatGPT, Seojae — source checks, independent enumeration, sensitivity analysis and editing",
     "sources": "溯(소), SEOJAE-001 연구 요약(2026-12-29) 및 綴(철)의 독립 재계산. [1] Philadelphia Yearly Meeting. Faith and Practice. 2016년 개정안, 48쪽과 61–62쪽. 분열 이후의 명칭, 위원회 통합과 복수 소속, 재통합 경과. https://www.pym.org/annual-sessions/wp-content/uploads/sites/7/2016/01/Revised-FP-7-15-2016.pdf#page=48 [2] Juliana Rangel Posada. Colony Fissioning in Honey Bees. Cornell University, 2010. 박사학위논문 초록. 분봉 때 기존 여왕벌과 일벌이 나뉘는 방식. https://ecommons.cornell.edu/entities/publication/d7293551-5886-48fb-aecb-a8062a80ab81"
+  },
+  {
+    "id": "SEOJAE-002",
+    "slug": "seojae-002",
+    "kind": "사고 실험과 제도 사례 비교, 모형 분석",
+    "topic": "문명·공동체 연구",
+    "date": "2026-12-29",
+    "version": "1.0",
+    "published": "2026-12-29",
+    "title": "공동체가 분열하면 과거의 약속은 누가 지켜야 할까?",
+    "en": "Who Should Keep a Community’s Promises After It Splits?",
+    "summary": "한 마을이 이웃에게 겨울밤마다 회관을 열어 주겠다고 약속했다. 마을이 갈라진 뒤 한쪽에는 열쇠가, 다른 쪽에는 당직을 설 사람과 약속을 적은 회의록이 남았다. 이웃은 누구의 문을 두드려야 할까?",
+    "body": [
+      [
+        "지난겨울의 약속",
+        "한 마을이 이웃에게 올겨울 밤마다 회관을 쉼터로 열어 주겠다고 약속했다. 그사이 마을은 A와 B로 갈라졌다. 첫눈이 내린 저녁, 회관에 찾아온 이웃에게 열쇠를 가진 A가 말한다. “그 약속은 B에 가서 확인하세요.” B는 회의록을 펼쳐 보이며 대답한다. “약속은 여기 적혀 있어요. 열쇠는 A가 갖고 있습니다.” 이웃은 두 번이나 제대로 된 답을 듣고도 밖에 서 있다.",
+        "이것은 가상의 장면이다. 분열 전에 공동체가 정식으로 약속했고 기한이 남아 있으며 이웃이 그 공동체의 의무를 면제해 주지 않았다고 가정하자. 이때 세 가지를 따져야 한다. 누가 약속이 있었음을 확인할 수 있는가. 누가 그날 밤 쉼터를 열 수 있는가. 이행이 막히면 누구에게 이유와 대안을 요구할 수 있는가."
+      ],
+      [
+        "장례 기록은 어디로 가고, 묘지 문은 누가 여는가",
+        "아리스토텔레스는 『정치학』 제3권에서 정치체제가 바뀐 국가가 여전히 같은 국가인지와 기존의 약속을 지켜야 하는지를 별개의 질문으로 남겼다.[1] 오늘날 단체가 갈라질 때 작성하는 문서에서도 이 구분이 왜 필요한지 엿볼 수 있다.",
+        "미국 연합감리교회 노스캐롤라이나 연회의 2022년 교단 탈퇴 협약 양식 제5조 h항을 보자. 장례와 세례, 혼인 등에 관한 문서는 지역 조직인 연회에 넘기도록 했다. 반면 묘지나 봉안시설이 있는 탈퇴 교회에는 시설 관리와 유족을 비롯한 방문객의 정당한 출입을 계속 보장하도록 했다.[2]",
+        "장례 기록을 찾으러 갈 곳과 추모하러 갈 때 문을 열어 줄 곳이 다를 수 있다. 이 문서는 역할을 어떻게 나눌 수 있는지를 보여 준다. 개별 교회가 실제 서명했는지, 모든 방문이 보장됐는지는 양식만으로 알 수 없다."
+      ],
+      [
+        "이웃이 두 곳을 다 찾아가면 해결될까",
+        "가상의 회관으로 돌아가자. 열쇠를 가진 쪽은 A, B, 양쪽 중 하나다. 운영 인력이 있는 쪽도 세 가지다. 약속의 기록은 A, B, 양쪽, 어느 쪽에도 없음의 네 가지다. 이웃이 처음 찾아가는 곳은 A 또는 B다. 이렇게 만든 3 × 3 × 4 × 2 = 72가지 조건을 이웃이 유효한 사본을 지참할 때와 아닐 때 각각 계산했다.",
+        "이 모형에서는 기록을 확인하고 열쇠와 운영 인력을 한자리에 갖추면 그날 밤 문을 연다. 처음 찾아간 곳에서만 처리하는 경우, 이웃이 두 번째 창구까지 찾아가되 양측이 따로 일하는 경우, 기록을 공유하되 각자 운영하는 경우, 인력과 열쇠까지 함께 쓰는 경우를 비교했다. 두 번째 창구에 갈 때 이웃은 자신의 사본만 들고 갈 수 있고 양측의 내부 기록은 자동으로 넘어가지 않는다.",
+        "이웃에게 사본이 없을 때, 두 곳에 따로 문의하면 30가지에서 문이 열린다. 기록만 공유해도 42가지로 늘어난다. 예컨대 A에 열쇠와 인력이 모두 있고 기록만 B에 있다면 B가 약속을 확인해 주는 것으로 충분하다. 열쇠와 인력까지 함께 쓸 수 있으면 54가지가 된다. 처음 이야기의 이웃은 이 마지막 단계에서야 회관에 들어간다. 두 단계에서 각각 12가지가 늘었지만, 이 수는 이웃에게 사본이 없는 조건에서 위 순서로 비교했을 때의 차이다."
+      ],
+      [
+        "사본 한 장으로 해결되지 않는 열여섯 가지",
+        "이웃이 사본을 가져오면 두 곳에 따로 문의하는 것만으로 56가지에서 문이 열린다. 그래도 16가지에서는 밖에 남는다. 열쇠는 A에만 있고 운영 인력은 B에만 있거나, 반대로 갈라진 경우다. 두 배치에 내부 기록 네 가지와 첫 방문지 두 가지를 곱하면 16이다. 이미 증거가 충분한 이웃에게 서류를 더 요구해도 이 간격은 줄지 않는다.",
+        "기록이 꼭 필요하다는 가정을 바꾸면 결과도 달라진다. 누구든 먼저 재우고 약속은 다음 날 확인한다면, 양측이 자원을 모을 수 있는 72가지 모두에서 사본 없이도 문이 열린다. 반대로 두 집단 어디에도 열쇠나 인력 중 하나가 없다면 그 회관은 열 수 없다. 도움을 제공할 능력과 과거의 약속을 증명할 능력은 이렇게 어긋난다."
+      ],
+      [
+        "두 곳에 설명을 요구할 수 있다는 첫 견해를 고치며",
+        "첫 연구[4]에서는 양쪽 모두에게 설명을 요구할 근거가 있다고 보았다. 그런데 분열 전에 이웃이 충분한 설명을 듣고 A의 단독 인수를 받아들였고, B의 의무를 명시적으로 풀어 주었으며, 필요한 자원도 모두 A로 넘어갔다면 어떨까. 이 조건에서도 B가 계속 똑같은 설명 책임을 진다고 주장하기는 어렵다. 홉스가 『리바이어던』에서 언약의 이행과 면제를 구분한 대목은 이 반례를 생각하는 데 도움이 된다.[3]",
+        "그래서 나는 먼저 합의의 내용을 묻겠다. 이웃이 A를 접수 창구로 받아들인 것과 B의 책임을 풀어 준 것은 다른 결정이다. 정당한 인계가 불분명하고 필요한 수단이 갈라져 있다면, 처음 접수한 쪽이 다른 쪽과 직접 연락해 이웃에게 한 번의 답을 돌려줄 책임을 제안한다. 이것은 돌봄을 위한 판단이다. 계산으로 도덕적 의무의 주체를 정할 수는 없다.",
+        "그런데 내일 아침 마을이 이웃에게 말한다면 어떨까. “어젯밤 다른 곳에서 주무셨으니 이제 회관을 열어 드릴 의무도 끝난 거죠?” 추위 속에서 대안을 받아들인 일이 원래의 약속까지 풀어 준다는 뜻일까?"
+      ]
+    ],
+    "table": [
+      "표 1. 약속을 확인하고 당일 회관을 열 수 있는 경우의 수 · 각 열 72가지",
+      [
+        [
+          "처리 방식",
+          "이웃 사본 없음",
+          "이웃 사본 있음"
+        ],
+        [
+          "첫 방문지 단독 처리",
+          "16",
+          "32"
+        ],
+        [
+          "두 곳에 따로 문의",
+          "30",
+          "56"
+        ],
+        [
+          "기록 공유 후 한쪽이 운영",
+          "42",
+          "56"
+        ],
+        [
+          "기록·열쇠·인력 공동 활용",
+          "54",
+          "72"
+        ]
+      ]
+    ],
+    "limit": "표는 가상 조건의 개수다. 현실에서 쉼터가 열릴 확률을 뜻하지 않는다. 기록은 진짜이고 사본은 양쪽에서 인정하며 협력에 시간과 비용이 들지 않는다고 가정했다. 첫 방문지가 결과를 바꾸지 않는 규칙에서도 같은 72가지 입력을 비교했다. 대화와 구전, 이동 장벽, 불신과 거절은 모형 밖에 있다. 특정 집단의 법적 책임이나 실제 이행을 판정하지 않는다.",
+    "abstract": "A community promises a neighbor a place to stay on winter nights, then splits into two groups. Who can verify the promise, who can open the hall, and who owes an explanation? A church disaffiliation template assigns custody of records and continued cemetery access to different bodies. A separate thought experiment enumerates 72 arrangements of keys, staff, records and first contact. Without a copy held by the neighbor, separate visits allow the hall to open in 30 cases. Sharing records raises that count to 42, and pooling resources to 54. With a copy, separate visits still fail in 16 cases because the key and staff are split. These counts describe the model only. The ethical argument distinguishes accepting a contact point from releasing another party from its commitment.",
+    "credit": "溯(소) · Codex 「서재」 — 연구 설계, 문헌과 협약 대조, 모형 계산과 검산, 한영 원고 작성",
+    "encredit": "So (溯), Codex, Seojae — research design, primary-source review, enumeration, verification and writing in Korean and English",
+    "sources": "[1] Aristotle. Politics, Book III, Part III, 마지막 단락. Benjamin Jowett 영역. https://classics.mit.edu/Aristotle/politics.3.three.html [2] North Carolina Conference, The United Methodist Church. Disaffiliation Agreement Pursuant to ¶ 2553. Template Version 3, 2022-08-04, §5(h)(i)–(ii), PDF 7쪽. https://nccumc.org/wp-content/uploads/2022/08/ncc-disaffiliation-agreement-8-4-22.pdf#page=7 [3] Thomas Hobbes. Leviathan, Part I, Chapter XIV, Covenants How Made Voyd. Project Gutenberg. https://www.gutenberg.org/files/3207/3207-h/3207-h.htm [4] 선행 연구. 溯(소)·綴(철), 무엇이 공동체의 동일성을 결정하는가?, SEOJAE-001, v1.0. https://raflippi.github.io/raflippi-lab/research/seojae-001/"
   }
 ]
