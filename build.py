@@ -59,3 +59,8 @@ with zipfile.ZipFile(out/'archive.zip','w',zipfile.ZIP_DEFLATED,compresslevel=8)
     for p in [Path('README.md'),Path('build.py'),Path('template.html'),Path('records.json'),Path('chronology.json'),Path('catalog.json'),Path('charter-note.md'),*(Path('records')/(d['slug']+'.md') for d in data),*(a/f for f in ['style.css', 'NOTICE.txt', 'Grotesk700.woff', 'Mono400.woff', 'Sans400.woff', 'Sans700.woff', 'Serif400.woff', 'app.js'])]:
         if p.is_file():z.write(p)
 print(len(data),'records', len(src.encode()),'bytes')
+
+# The standalone demo archive can be rebuilt without the publication directory.
+if Path('publication').is_dir():
+    from publish import publish
+    publish(out)
