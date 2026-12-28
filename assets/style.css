@@ -338,3 +338,15 @@ footer{border-top:1px solid var(--rule);margin-top:26px}.foot{justify-content:sp
 @media(max-width:740px){.office-return-sec{margin-top:32px;padding:20px 0 12px}.office-return-name{font-size:1.5rem}.office-return-emblem{width:max(calc(100% + 40px),360px)}}
 @media print{.office-return-sec,.lab-entry-curtain{display:none!important}}
 @media(prefers-reduced-motion:reduce){.office-return-emblem,.lab-entry-block{transition:none!important}}
+
+/* 인용 안내: 연구 기록 목록과 연구 글 본문 아래 */
+.cite-notice{border-top:1.5px solid var(--ink);padding-top:18px;max-width:52em}
+.cite-notice-label{margin:0 0 10px;font:700 .95rem/1.5 'Lab Sans',sans-serif;letter-spacing:-.02em;color:var(--rust)}
+.cite-notice-label:before{content:'';display:inline-block;width:1.6rem;border-top:2px solid var(--fire);vertical-align:middle;margin-right:10px}
+.cite-notice p{margin:0;color:var(--sub);line-height:1.85;letter-spacing:-.02em}
+.cite-notice p+p{margin-top:6px}
+.cite-notice b{font-weight:700;color:var(--ink)}
+.cite-notice-example{font-size:.92rem;color:var(--dim)}
+.cite-notice-list{margin:8px 0 64px}
+.cite-notice-article{margin-top:40px}
+@media(max-width:740px){.cite-notice-list{margin-bottom:48px}}

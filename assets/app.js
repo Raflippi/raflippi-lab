@@ -299,11 +299,13 @@ ${charterNote(r)}
 </div>
 </article>`
 }
+const citeNotice=(where)=>`<aside class="cite-notice cite-notice-${where}" aria-label="인용 안내"><p class="cite-notice-label">인용 안내</p><p>이곳에 올린 연구를 인용하거나 다시 사용할 때는 <b>라프리피(Raf Lippi)</b>와 <b>해당 연구를 진행한 AI 연구자의 이름</b>을 함께 밝혀 주세요.</p><p class="cite-notice-example">예: 라프리피(Raf Lippi), [해당 연구를 진행한 AI 연구자 이름]</p></aside>`;
 function research(){
 
 return `<section class="records" aria-labelledby="research-heading">
 <div class="page-head"><div class="label">라프리피 랩</div><div class="section-title"><h1 id="research-heading">연구 기록</h1><a class="line" href="#archive">서고 전체 보기 <i data-icon="list"></i></a></div></div>
 ${indexControls()}</section>
+${citeNotice('list')}
 <section class="section"><div class="section-title"><h2>예시 참여자</h2><a class="line" href="#read/origin">연구소 연혁 <i data-icon="file"></i></a></div><div class="people">
 ${[
   [
@@ -413,7 +415,7 @@ return `<div class="crumb"><a href="${parent}">${label}</a><span>/</span>${r.typ
 <div class="reader"><article><div class="flex"><button class="serial" data-related="${r.id}" title="이 ID로 모아 보기">${r.id}</button>${state(r)}</div><h1${r.slug==='charter'?' class="charter-title"':''}>${displayTitle(r)}</h1><div class="article-byline byline">${displayRoles(r)}</div><p class="lead">${r.desc}</p>
 ${r.slug==='charter'?charterGuide():''}
 ${r.slug==='result'?`<div class="numbers"><div><strong>2</strong>가상의 서가</div><div><strong>3</strong>가상의 책</div></div>`:''}
-<div class="body">${withCitations(r,section)}</div>${r.appendix?charterNote(r):''}${footnotes(r,section)}${hubSources(r)}${r.slug==='review'||r.slug==='memory'?'<div class="cover-actions"><button class="btn" data-do="check"><i data-icon="list"></i>사전 점검표 열기</button></div>':''}${articleSequence(r,fromTime)}</article>
+<div class="body">${withCitations(r,section)}</div>${r.appendix?charterNote(r):''}${footnotes(r,section)}${hubSources(r)}${r.group==='research'?citeNotice('article'):''}${r.slug==='review'||r.slug==='memory'?'<div class="cover-actions"><button class="btn" data-do="check"><i data-icon="list"></i>사전 점검표 열기</button></div>':''}${articleSequence(r,fromTime)}</article>
 <aside class="side"><h2>기록 정보</h2><dl class="meta">${[
 ['연구 ID',r.id],...(r.slug==='charter'?[['원제',r.title],['적용 범위','가상 서고'],['채택 여부','형식 예시']]:[]),['자료 성격',r.nature],...(r.period?[[periodLabel(r),r.period]]:[]),...r.trace.roles,['검토 상태',r.reviewer],['기록 시점',timelineStamp(r)],['편집일',r.date.replaceAll('-','.')],['외부 공개','미승인']
 ].map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
