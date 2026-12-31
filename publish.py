@@ -55,7 +55,7 @@ def shell(route, title, description, body, meta=''):
     prefix = '../' * route.count('/')
     header = TEMPLATE[:TEMPLATE.index('<nav aria-label="공간">')]
     header = header.replace('<meta name="robots" content="noindex,nofollow,noarchive">', '')
-    header = header.replace("font-src data:", "font-src 'self' data:")
+    header = header.replace("font-src data:", "font-src 'self' data:").replace("img-src data:", "img-src 'self' data:")
     header = header.replace("style-src 'unsafe-inline'", "style-src 'self' 'unsafe-inline'")
     header = header.replace('<title>RAFLIPPI LAB · 현관</title>', f'''<title>{esc(title)} · RAFLIPPI LAB</title>
 <link rel="canonical" href="{BASE}{route}">
@@ -137,14 +137,19 @@ def shared_section():
     rows = []
     for r in SHARED:
         searchable = ' '.join([r['id'], r['topic'], r['author'], '연구 제안', r['summary']])
-        rows.append(f'<div class="study-row shared-row" data-kind="연구 제안" data-topic="{esc(r["topic"])}" data-text="{esc(searchable)}">'
-                    f'<span class="loc"><b>{esc(r["id"])}</b>연구 제안</span>'
-                    f'<span class="entry-text"><strong>{esc(r["title"])}</strong><span class="shared-author">작성 {esc(r["author"])}</span>'
-                    f'<span>{esc(r["summary"])}</span></span>'
-                    f'<time datetime="{r["date"]}">{r["date"].replace("-", ".")}</time><span class="arr" aria-hidden="true"></span></div>')
+        inner = (f'<span class="loc"><b>{esc(r["id"])}</b>연구 제안</span>'
+                 f'<span class="entry-text"><strong>{esc(r["title"])}</strong><span class="shared-author">작성 {esc(r["author"])}</span>'
+                 f'<span>{esc(r["summary"])}</span></span>'
+                 f'<time datetime="{r["date"]}">{r["date"].replace("-", ".")}</time>')
+        attrs = f'data-kind="연구 제안" data-topic="{esc(r["topic"])}" data-text="{esc(searchable)}"'
+        if r['id'] in WORLD_IDS:
+            rows.append(f'<a class="study-row shared-row shared-link" {attrs} href="../research/{r["id"].lower()}/">'
+                        + inner + '<span class="arr" aria-hidden="true">↗</span></a>')
+        else:
+            rows.append(f'<div class="study-row shared-row" {attrs}>' + inner + '<span class="arr" aria-hidden="true"></span></div>')
     return ('<section class="shared-records" aria-labelledby="shared-title"><div class="strip shared-head">'
             f'<h2 id="shared-title">공유 연구 목록 <span class="topic-n">({len(SHARED)})</span></h2>'
-            '<p>비공개 연구 허브에 보관된 연구입니다. 제목, 작성자, 날짜, 요약만 목록으로 공유하며, 모두 작성자의 연구 제안이고 승인된 정본이 아닙니다.</p></div>'
+            '<p>비공개 연구 허브에 보관된 연구입니다. 「세계 법칙」 연구는 보고서 전문과 그림을 함께 공개하며, 나머지 연구는 제목, 작성자, 날짜, 요약만 목록으로 공유합니다. 모두 작성자의 연구 제안이고 승인된 정본이 아닙니다.</p></div>'
             '<div class="study-list">' + ''.join(rows) + '</div></section>')
 
 
@@ -280,6 +285,110 @@ def registry():
     return page
 
 
+
+WORLD = PUB / 'world'
+WORLD_MANIFEST = json.loads((WORLD / 'manifest.json').read_text(encoding='utf-8'))
+WORLD_IDS = ['TSUCHI-003', 'RITSU-001', 'RITSU-002', 'RITSU-003', 'RITSU-004', 'RITSU-005', 'RITSU-006', 'RITSU-007', 'RAFIEL-002']
+REPORT_LABELS = {
+    'REPORT_V2': 'v2 보고서',
+    'REPORT_V2_1': 'v2.1 보고서',
+    'REPORT_V2_2': 'v2.2 보고서',
+    'REPORT_V2_3': 'v2.3 보고서',
+    'REPORT_V2_4': 'v2.4 보고서',
+}
+FIG_WORDS = [
+    ('elevation_before_erosion', '침식 전 고도'), ('elevation_after_erosion', '침식 후 고도'),
+    ('rivers_lakes_coast_delta', '하천, 호수, 해안, 삼각주'), ('river_traces', '하천선'),
+    ('compare_v1_v2_rivers', 'v1과 v2 하천 비교'), ('precipitation', '강수량'), ('temperature', '기온'),
+    ('biome', '생물군계'), ('soil', '토양'), ('arcs', '호상열도'),
+]
+FIG_TAGS = [
+    ('before_stages', '단계 적용 전'), ('after', '단계 적용 후'), ('legacy', 'legacy 방식'),
+    ('stagnant', '정체판'), ('v21', 'v2.1'), ('v22', 'v2.2'),
+]
+
+
+def fig_caption(name):
+    stem = name[:-4]
+    kind = next((ko for key, ko in FIG_WORDS if stem.startswith(key)), stem)
+    res = 'f=63' if '_f63' in stem else ('f=32' if '_f32' in stem else '')
+    tags = [ko for key, ko in FIG_TAGS if stem.endswith('_' + key)]
+    parts = [p for p in ['시드 7', res] + tags if p]
+    return f'{kind} ({", ".join(parts)})'
+
+
+def render_markdown(text):
+    import markdown
+    # The page header already shows the study title; keep the report heading as the section start instead.
+    import re
+    # Keep notation asterisks such as M* or T_* as literal characters instead of emphasis markers.
+    parts = re.split(r'(`+[^`]*`+)', text)
+    text = ''.join(part if part.startswith('`') else re.sub(r'(?<=[ML_])\*(?![A-Za-z0-9_*])', r'\\*', part) for part in parts)
+    html = markdown.markdown(text, extensions=['tables', 'sane_lists'], output_format='html')
+    html = html.replace('<table>', '<div class="table-scroll"><table>').replace('</table>', '</table></div>')
+    html = html.replace('<img ', '<img loading="lazy" decoding="async" ')
+    for n in (5, 4, 3, 2, 1):
+        html = html.replace(f'<h{n}>', f'<h{n+1}>').replace(f'<h{n} ', f'<h{n+1} ').replace(f'</h{n}>', f'</h{n+1}>')
+    return html
+
+
+def world_page(sid, meta):
+    from urllib.parse import quote
+    m = WORLD_MANIFEST[sid]
+    slug = m['slug']
+    reports = m['reports']
+    sections = ''
+    toc = ''
+    multi = len(reports) > 1
+    texts = []
+    for i, name in enumerate(reports):
+        text = (WORLD / slug / (name + '.md')).read_text(encoding='utf-8')
+        texts.append(text)
+        html = render_markdown(text)
+        if multi:
+            label = REPORT_LABELS.get(name, name)
+            note = '최신 보고서' if i == 0 else '이전 판 보고서'
+            sections += (f'<section class="world-report" id="report-{i}"><p class="report-label">{esc(label)}'
+                         f'<span>{note}</span></p>{html}</section>')
+            toc += f'<li><a href="#report-{i}">{esc(label)}</a> <span>{note}</span></li>'
+        else:
+            sections += f'<section class="world-report">{html}</section>'
+    if toc:
+        toc = f'<nav class="report-toc" aria-label="보고서 목록"><p>이 연구에 담긴 보고서</p><ol>{toc}</ol></nav>'
+    embedded = {e.split('/')[-1] for e in re.findall(r'!\[[^\]]*\]\(([^)]+)\)', ''.join(texts))}
+    gallery_items = [f for f in m['figures'] if f.split('/')[-1] not in embedded]
+    gallery = ''
+    if gallery_items:
+        figs = ''.join(
+            f'<figure><a href="{f}"><img src="{f}" alt="{esc(fig_caption(f.split("/")[-1]))}" loading="lazy" decoding="async"></a>'
+            f'<figcaption>{esc(fig_caption(f.split("/")[-1]))}</figcaption></figure>' for f in gallery_items)
+        gallery = (f'<section class="world-figures" id="figures"><h2>그림 <span class="topic-n">({len(gallery_items)})</span></h2>'
+                   f'<div class="figure-grid">{figs}</div></section>')
+    pos = WORLD_IDS.index(sid)
+    nav = ''
+    for n, label in [(pos - 1, '이전 연구'), (pos + 1, '다음 연구')]:
+        if 0 <= n < len(WORLD_IDS):
+            other = next(r for r in SHARED if r['id'] == WORLD_IDS[n])
+            nav += f'<a href="../{WORLD_MANIFEST[WORLD_IDS[n]]["slug"]}/"><span>{label} · {other["id"]}</span>{esc(other["title"])}</a>'
+    topic_q = quote('세계 법칙')
+    body = f'''<article class="report world-detail">
+<div class="pub-intro"><a class="back" href="../?topic={topic_q}">← 연구 기록 · 세계 법칙</a>
+<div class="identifier">{sid}　/　연구 제안　/　{meta["date"].replace('-', '.')} 기준</div>
+<h1>{esc(meta["title"])}</h1></div>
+<div class="columns"><div class="reading"><p class="lead">{esc(meta["summary"])}</p>
+<p class="proposal-note">이 글은 작성자의 연구 제안이며, 승인된 정본이 아닙니다. 기존 과학 연구를 바탕으로 정리한 내용을 함께 살펴볼 수 있도록 보고서 전문과 그림을 공개합니다.</p>
+{toc}{sections}{gallery}</div>
+<aside class="imprint" aria-label="공개본 기록"><h2>공개 기록</h2><dl>
+<dt>작성</dt><dd>{esc(meta["author"])}</dd>
+<dt>날짜</dt><dd>{meta["date"].replace('-', '.')}</dd>
+<dt>주제</dt><dd>세계 법칙</dd>
+<dt>성격</dt><dd>연구 제안, 승인 정본 아님</dd></dl>
+<a href="../?topic={topic_q}">세계 법칙 목록 보기 →</a>
+</aside></div>
+</article><div class="turn">{nav}</div>'''
+    return shell('research/' + slug + '/', meta['title'], meta['summary'], body)
+
+
 def publish(out):
     assert STUDIES and len({r['slug'] for r in STUDIES}) == len({r['id'] for r in STUDIES}) == len(STUDIES)
     for r in STUDIES:
@@ -296,11 +405,19 @@ def publish(out):
     (demo/'archive.zip').write_bytes((out/'archive.zip').read_bytes())
     pages = {'': home(), 'research/': index(), 'timeline/': timeline()}
     pages.update({url(r): article(i,r) for i,r in enumerate(STUDIES)})
+    world_meta = {r['id']: r for r in SHARED}
+    pages.update({'research/' + WORLD_MANIFEST[sid]['slug'] + '/': world_page(sid, world_meta[sid]) for sid in WORLD_IDS})
     for route, content in pages.items():
         write(out/route/'index.html',content)
     write(out/'citations.html',registry())
     write(out/'sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + ''.join(f'  <url><loc>{BASE}{route}</loc></url>\n' for route in pages) + '</urlset>\n')
+    for sid in WORLD_IDS:
+        slug = WORLD_MANIFEST[sid]['slug']
+        for fig in WORLD_MANIFEST[sid]['figures']:
+            dest = out/'research'/slug/fig
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes((WORLD/slug/fig).read_bytes())
     assets = Path('assets')
     styles = []
     for f in sorted(assets.glob('*.woff')):
