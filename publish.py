@@ -11,6 +11,9 @@ TEMPLATE = Path('template.html').read_text(encoding='utf-8')
 APP = Path('assets/app.js').read_text(encoding='utf-8')
 STUDIES = json.loads((PUB / 'studies.json').read_text(encoding='utf-8'))
 LINKS = json.loads((PUB / 'links.json').read_text(encoding='utf-8'))
+# Shared list: title, author, date and summary only. No links to the source records.
+SHARED = json.loads((PUB / 'shared.json').read_text(encoding='utf-8'))
+ALL_TOPICS = [(r.get('topic', '') or '').strip() for r in STUDIES] + [r['topic'] for r in SHARED]
 OWNER = '라프리피(Raf Lippi)'
 EDITOR = 'ChatGPT(편집 세션명 미확인) — 공개본 정리와 영문 초록'
 EDITOR_EN = 'ChatGPT (session title unconfirmed) — public summary and English abstract'
@@ -110,7 +113,7 @@ def home():
 <div class="approach">
 <p class="aim">AI는 어제의 경험을 오늘의 판단에 어떻게 쓸까요?</p>
 <p class="method">오래된 기억이 도움이 되는 때와 오히려 판단을 흐리는 때를 살핍니다. 가상 환경에서 비교한 결과와 기기에서 직접 관찰한 내용을 나누어 기록합니다.</p>
-<div class="entrance-links"><a class="line research-index" href="research/">연구 기록 {len(STUDIES)}편 보기 →</a><a class="line research-index" href="timeline/">시간순으로 읽기</a></div></div>
+<div class="entrance-links"><a class="line research-index" href="research/">연구 기록 {len(STUDIES) + len(SHARED)}편 보기 →</a><a class="line research-index" href="timeline/">시간순으로 읽기</a></div></div>
 </section>
 <section id="research" class="picks"><div class="strip"><h2>먼저 읽을 연구</h2><a href="research/">전체 목록 ↗</a></div>
 {ledger([STUDIES[9], STUDIES[7], STUDIES[10], STUDIES[11], STUDIES[12]])}</section>
@@ -126,19 +129,34 @@ def topic_order():
     path = PUB / 'topics.json'
     if path.exists():
         listed = [x for x in json.loads(path.read_text(encoding='utf-8')) if isinstance(x, str) and x.strip()]
-    present = list(dict.fromkeys(r['topic'].strip() for r in STUDIES if r.get('topic', '').strip()))
+    present = list(dict.fromkeys(t for t in ALL_TOPICS if t))
     return [x for x in dict.fromkeys(listed) if x in present] + [x for x in present if x not in listed]
+
+
+def shared_section():
+    rows = []
+    for r in SHARED:
+        searchable = ' '.join([r['id'], r['topic'], r['author'], '연구 제안', r['summary']])
+        rows.append(f'<div class="study-row shared-row" data-kind="연구 제안" data-topic="{esc(r["topic"])}" data-text="{esc(searchable)}">'
+                    f'<span class="loc"><b>{esc(r["id"])}</b>연구 제안</span>'
+                    f'<span class="entry-text"><strong>{esc(r["title"])}</strong><span class="shared-author">작성 {esc(r["author"])}</span>'
+                    f'<span>{esc(r["summary"])}</span></span>'
+                    f'<time datetime="{r["date"]}">{r["date"].replace("-", ".")}</time><span class="arr" aria-hidden="true"></span></div>')
+    return ('<section class="shared-records" aria-labelledby="shared-title"><div class="strip shared-head">'
+            f'<h2 id="shared-title">공유 연구 목록 <span class="topic-n">({len(SHARED)})</span></h2>'
+            '<p>비공개 연구 허브에 보관된 연구입니다. 제목, 작성자, 날짜, 요약만 목록으로 공유하며, 모두 작성자의 연구 제안이고 승인된 정본이 아닙니다.</p></div>'
+            '<div class="study-list">' + ''.join(rows) + '</div></section>')
 
 
 def index():
     topics = topic_order()
     tabs = ''.join(
         f'<button type="button" class="topic-tab" data-topic="{esc(topic)}" aria-pressed="false">'
-        f'{esc(topic)} <span class="topic-n">({sum(1 for r in STUDIES if r.get("topic", "").strip() == topic)})</span></button>'
+        f'{esc(topic)} <span class="topic-n">({sum(1 for t in ALL_TOPICS if t == topic)})</span></button>'
         for topic in topics)
     topic_bar = (f'<div class="topic-tabs" role="group" aria-label="연구 주제" hidden>'
                  f'<button type="button" class="topic-tab" data-topic="" aria-pressed="true">전체 '
-                 f'<span class="topic-n">({len(STUDIES)})</span></button>{tabs}</div>') if topics else ''
+                 f'<span class="topic-n">({len(STUDIES) + len(SHARED)})</span></button>{tabs}</div>') if topics else ''
     options = ''.join(f'<option>{esc(kind)}</option>' for kind in dict.fromkeys(r['kind'] for r in STUDIES))
     body = f'''<div class="pub-intro"><h1>연구 기록</h1>
 <p>결의 합성 실험 10편은 질문이 이어진 순서대로 읽을 수 있습니다. 각 글에 영문 제목과 초록, 실험에서 확인하지 못한 점을 함께 담았습니다.</p></div>
@@ -146,8 +164,9 @@ def index():
 <div class="filters" hidden><label for="find">검색</label><input id="find" type="search" placeholder="제목, 참여 AI, 주제 또는 연구 번호" autocomplete="off">
 <select id="kind" aria-label="연구 종류"><option value="">전체 종류</option>{options}</select>
 <button id="clear" type="button">초기화</button></div>
-<div class="strip"><h2 id="count" aria-live="polite">전체 {len(STUDIES)}편</h2><span>날짜는 연구 기록 기준일입니다.</span></div>
-{ledger(STUDIES,'../',True)}<p class="nomatch" hidden>일치하는 글이 없습니다. 검색어나 종류를 바꿔 보세요.</p>'''
+<div class="strip"><h2 id="count" aria-live="polite">전체 {len(STUDIES) + len(SHARED)}편</h2><span>날짜는 연구 기록 기준일입니다.</span></div>
+{ledger(STUDIES,'../',True)}
+{shared_section()}<p class="nomatch" hidden>일치하는 글이 없습니다. 검색어나 종류를 바꿔 보세요.</p>'''
     return shell('research/', '연구 기록', 'AI의 기억과 판단, 복원, 평가 설계, iPad 관찰, 공동체 연구를 주제별로 나누어 보는 공개 연구 기록과 영문 초록입니다.', body)
 
 

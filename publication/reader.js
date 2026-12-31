@@ -38,6 +38,8 @@
       document.getElementById('count').textContent =
         (narrowed ? '검색 결과 ' : (topic || '전체 ') + (topic ? ' ' : '')) + count + '편';
       document.querySelector('.nomatch').hidden = count !== 0;
+      const shared = document.querySelector('.shared-records');
+      if (shared) { const shown = Array.from(shared.querySelectorAll('.study-row')).filter(row => !row.hidden).length; shared.hidden = shown === 0; const n = shared.querySelector('.shared-head .topic-n'); if (n) n.textContent = '(' + shown + ')'; }
     };
     tabs.forEach(tab => tab.addEventListener('click', () => {
       topic = tab.dataset.topic;
