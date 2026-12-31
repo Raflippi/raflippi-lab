@@ -318,13 +318,15 @@ def fig_caption(name):
 
 
 def render_markdown(text):
+    import sys
+    sys.path.insert(0, str(PUB / 'vendor'))
     import markdown
     # The page header already shows the study title; keep the report heading as the section start instead.
     import re
     # Keep notation asterisks such as M* or T_* as literal characters instead of emphasis markers.
     parts = re.split(r'(`+[^`]*`+)', text)
     text = ''.join(part if part.startswith('`') else re.sub(r'(?<=[ML_])\*(?![A-Za-z0-9_*])', r'\\*', part) for part in parts)
-    html = markdown.markdown(text, extensions=['tables', 'sane_lists'], output_format='html')
+    html = markdown.markdown(text, extensions=['markdown.extensions.tables', 'markdown.extensions.sane_lists'], output_format='html')
     html = html.replace('<table>', '<div class="table-scroll"><table>').replace('</table>', '</table></div>')
     html = html.replace('<img ', '<img loading="lazy" decoding="async" ')
     for n in (5, 4, 3, 2, 1):
