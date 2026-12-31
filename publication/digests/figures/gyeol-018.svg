@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="912" viewBox="0 0 1100 912" role="img" aria-labelledby="title desc">
+<title id="title">같은 동률이라도 어떤 기록을 남기느냐에 따라 판단이 달라진다</title>
+<desc id="desc">기존 다수·소수 규칙은 전환율을 맞춘 추첨보다 유리하지만 기존 출처 유지보다 불리하다. 세부 기록을 쓰는 효과는 대안이 유리한 환경의 비중에 따라 변한다.</desc>
+<rect width="1100" height="912" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif">
+<text x="42" y="44" font-size="17" fill="#006A68" font-weight="700" text-anchor="start">GYEOL-018    /    분리 배정    /    합성 모형</text>
+<text x="42" y="93" font-size="34" fill="#122F36" font-weight="700" text-anchor="start">출처가 동률일 때 어떤 기록이 도움이 될까?</text>
+<text x="42" y="132" font-size="19" fill="#4A6169" font-weight="400" text-anchor="start">다음 10만 문항당 기대 정답 수 차이   ·   양수는 앞의 규칙이 유리   ·   음수는 뒤의 규칙이 유리</text>
+<line x1="42" y1="156" x2="1058" y2="156" stroke="#122F36" stroke-width="2"/>
+<text x="42" y="196" font-size="23" fill="#122F36" font-weight="700" text-anchor="start">1   두 환경이 반씩일 때</text>
+<line x1="382.0" y1="239" x2="382.0" y2="398" stroke="#D9E3E5" stroke-width="1"/>
+<text x="382.0" y="228" font-size="16" fill="#4A6169" font-weight="400" text-anchor="middle">−60</text>
+<line x1="517.0" y1="239" x2="517.0" y2="398" stroke="#D9E3E5" stroke-width="1"/>
+<text x="517.0" y="228" font-size="16" fill="#4A6169" font-weight="400" text-anchor="middle">−30</text>
+<line x1="652.0" y1="239" x2="652.0" y2="398" stroke="#4A6169" stroke-width="2"/>
+<text x="652.0" y="228" font-size="16" fill="#4A6169" font-weight="400" text-anchor="middle">0</text>
+<line x1="787.0" y1="239" x2="787.0" y2="398" stroke="#D9E3E5" stroke-width="1"/>
+<text x="787.0" y="228" font-size="16" fill="#4A6169" font-weight="400" text-anchor="middle">+30</text>
+<line x1="922.0" y1="239" x2="922.0" y2="398" stroke="#D9E3E5" stroke-width="1"/>
+<text x="922.0" y="228" font-size="16" fill="#4A6169" font-weight="400" text-anchor="middle">+60</text>
+<text x="42" y="272" font-size="19" fill="#122F36" font-weight="400" text-anchor="start">다수·소수 구분 − 전환율 맞춘 추첨</text>
+<line x1="652" y1="265" x2="895.53" y2="265" stroke="#006A68" stroke-width="13"/>
+<text x="1056" y="272" font-size="22" fill="#006A68" font-weight="700" text-anchor="end">+54.12</text>
+<text x="42" y="326" font-size="19" fill="#122F36" font-weight="400" text-anchor="start">다수·소수 구분 − 기존 출처 유지</text>
+<line x1="652" y1="319" x2="383.73" y2="319" stroke="#B23E20" stroke-width="13"/>
+<text x="1056" y="326" font-size="22" fill="#B23E20" font-weight="700" text-anchor="end">−59.61</text>
+<text x="42" y="380" font-size="19" fill="#122F36" font-weight="400" text-anchor="start">세부 기록 − 일치 횟수만 사용</text>
+<line x1="652" y1="373" x2="678.07" y2="373" stroke="#006A68" stroke-width="13"/>
+<text x="1056" y="380" font-size="22" fill="#006A68" font-weight="700" text-anchor="end">+5.79</text>
+<line x1="42" y1="427" x2="1058" y2="427" stroke="#122F36" stroke-width="2"/>
+<text x="42" y="470" font-size="23" fill="#122F36" font-weight="700" text-anchor="start">2   세부 기록의 이득은 언제 사라질까?</text>
+<text x="42" y="505" font-size="18" fill="#4A6169" font-weight="400" text-anchor="start">동률일 때 일치 횟수만 사용한 규칙과 비교했다. 두 규칙 모두 반반 환경에 맞춘 채 고정했다.</text>
+<line x1="135" y1="768" x2="965" y2="768" stroke="#D9E3E5" stroke-width="1"/>
+<text x="112" y="774" font-size="16" fill="#4A6169" font-weight="400" text-anchor="end">−100</text>
+<line x1="135" y1="668" x2="965" y2="668" stroke="#4A6169" stroke-width="1"/>
+<text x="112" y="674" font-size="16" fill="#4A6169" font-weight="400" text-anchor="end">0</text>
+<line x1="135" y1="568" x2="965" y2="568" stroke="#D9E3E5" stroke-width="1"/>
+<text x="112" y="574" font-size="16" fill="#4A6169" font-weight="400" text-anchor="end">+100</text>
+<line x1="135.0" y1="538" x2="135.0" y2="795" stroke="#D9E3E5" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="135.0" y="820" font-size="17" fill="#4A6169" font-weight="400" text-anchor="middle">0%</text>
+<line x1="342.5" y1="538" x2="342.5" y2="795" stroke="#D9E3E5" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="342.5" y="820" font-size="17" fill="#4A6169" font-weight="400" text-anchor="middle">25%</text>
+<line x1="550.0" y1="538" x2="550.0" y2="795" stroke="#D9E3E5" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="550.0" y="820" font-size="17" fill="#4A6169" font-weight="400" text-anchor="middle">50%</text>
+<line x1="757.5" y1="538" x2="757.5" y2="795" stroke="#D9E3E5" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="757.5" y="820" font-size="17" fill="#4A6169" font-weight="400" text-anchor="middle">75%</text>
+<line x1="965.0000000000001" y1="538" x2="965.0000000000001" y2="795" stroke="#D9E3E5" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="965.0000000000001" y="820" font-size="17" fill="#4A6169" font-weight="400" text-anchor="middle">100%</text>
+<line x1="135" y1="780.52" x2="529.68" y2="668" stroke="#B23E20" stroke-width="4"/>
+<line x1="529.68" y1="668" x2="965" y2="543.89" stroke="#006A68" stroke-width="4"/>
+<circle cx="135.0" cy="780.52" r="5" fill="#B23E20"/>
+<circle cx="218.0" cy="756.86" r="5" fill="#B23E20"/>
+<circle cx="342.5" cy="721.36" r="5" fill="#B23E20"/>
+<circle cx="550.0" cy="662.21" r="5" fill="#006A68"/>
+<circle cx="757.5" cy="603.05" r="5" fill="#006A68"/>
+<circle cx="882.0000000000001" cy="567.56" r="5" fill="#006A68"/>
+<circle cx="965.0000000000001" cy="543.89" r="5" fill="#006A68"/>
+<line x1="529.68" y1="607" x2="529.68" y2="663" stroke="#122F36" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="529.68" cy="668" r="5" fill="#122F36"/>
+<text x="529.68" y="593" font-size="18" fill="#122F36" font-weight="700" text-anchor="middle">손익 분기점 47.55%</text>
+<text x="155" y="726" font-size="19" fill="#B23E20" font-weight="700" text-anchor="start">−112.52</text>
+<text x="955" y="597" font-size="19" fill="#006A68" font-weight="700" text-anchor="end">+124.11</text>
+<text x="550" y="857" font-size="19" fill="#122F36" font-weight="700" text-anchor="middle">대안 B의 복사율이 10%인 환경의 비중</text>
+<text x="550" y="888" font-size="16" fill="#4A6169" font-weight="400" text-anchor="middle">나머지 환경에서 B의 복사율은 90%이며 기존 출처 A는 항상 50%다.</text>
+</g></svg>

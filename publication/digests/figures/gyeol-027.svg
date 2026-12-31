@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="900" viewBox="0 0 1120 900" role="img" aria-labelledby="t d">
+<title id="t">둘 중 어느 정답을 확인할지 골라도 적중률은 50.68%</title>
+<desc id="d">첫 기호 전체를 알 때 확인 위치를 선택하면 적중률은 50.68%이다. 첫 불일치만 더 아는 경우와 첫 기호 전체로 둘째 정답을 확인하는 경우는 50.43%로 같다.</desc>
+<rect width="1120" height="900" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–027    /    01     ·     기록 기회 한 번    /    환경 유지 확률 98%</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">둘 중 어느 정답을 확인할지 골라도 적중률은 50.68%</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">두 모형 중 하나를 맞힐 확률  ·  합성 정답은 최대 한 번 확인  ·  확인하지 못하면 무작위로 추측</text>
+<line x1="355.00" y1="228.00" x2="355.00" y2="686.00" stroke="#476070" stroke-width="2" stroke-dasharray="none"/>
+<text x="355.00" y="211.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">50.0%</text>
+<line x1="523.00" y1="228.00" x2="523.00" y2="686.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="523.00" y="211.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">50.2%</text>
+<line x1="691.00" y1="228.00" x2="691.00" y2="686.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="691.00" y="211.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">50.4%</text>
+<line x1="859.00" y1="228.00" x2="859.00" y2="686.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="859.00" y="211.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">50.6%</text>
+<line x1="1027.00" y1="228.00" x2="1027.00" y2="686.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="1027.00" y="211.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">50.8%</text>
+<text x="44.00" y="271.00" font-size="19" fill="#122D3D" font-weight="400" text-anchor="start">과거와 무관한 한 문항</text>
+<circle cx="355.00" cy="264.00" r="7" fill="#325879"/>
+<text x="371.00" y="271.00" font-size="18" fill="#325879" font-weight="700" text-anchor="start">50.0000%</text>
+<text x="44.00" y="326.00" font-size="19" fill="#122D3D" font-weight="400" text-anchor="start">첫 이력 없이 둘째만</text>
+<rect x="355.00" y="306.00" width="4.82" height="26.00" fill="#325879"/>
+<text x="375.82" y="326.00" font-size="18" fill="#325879" font-weight="700" text-anchor="start">50.0057%</text>
+<text x="44.00" y="381.00" font-size="19" fill="#122D3D" font-weight="400" text-anchor="start">둘째 시점까지 보존</text>
+<rect x="355.00" y="361.00" width="138.90" height="26.00" fill="#325879"/>
+<text x="509.90" y="381.00" font-size="18" fill="#325879" font-weight="700" text-anchor="start">50.1654%</text>
+<text x="44.00" y="436.00" font-size="19" fill="#122D3D" font-weight="400" text-anchor="start">행동 비트 M 추가</text>
+<rect x="355.00" y="416.00" width="234.84" height="26.00" fill="#325879"/>
+<text x="605.84" y="436.00" font-size="18" fill="#325879" font-weight="700" text-anchor="start">50.2796%</text>
+<text x="44.00" y="491.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">실제 불일치 D도 추가</text>
+<rect x="355.00" y="471.00" width="357.58" height="26.00" fill="#006B60"/>
+<text x="728.58" y="491.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">50.4257%</text>
+<text x="44.00" y="546.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">첫 기호 전체로 둘째 확인</text>
+<rect x="355.00" y="526.00" width="357.58" height="26.00" fill="#006B60"/>
+<text x="728.58" y="546.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">50.4257%</text>
+<text x="44.00" y="601.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">첫 기호 전체로 첫째 확인</text>
+<rect x="355.00" y="581.00" width="352.11" height="26.00" fill="#325879"/>
+<text x="723.11" y="601.00" font-size="18" fill="#325879" font-weight="700" text-anchor="start">50.4192%</text>
+<text x="44.00" y="656.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">확인할 위치까지 선택</text>
+<rect x="355.00" y="636.00" width="568.36" height="26.00" fill="#006B60"/>
+<text x="939.36" y="656.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">50.6766%</text>
+<line x1="44.00" y1="724.00" x2="1076.00" y2="724.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="780.00" font-size="24" fill="#122D3D" font-weight="700" text-anchor="start">기회가 한 번이면 불일치 한 비트와 첫 기호 전체가 동률이다.</text>
+<text x="44.00" y="829.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">행동 비트 M은 질문을 미룰지 정할 때 쓴 기록이다. D는 실제로 두 출처의 답이 달랐는지다.</text>
+<text x="44.00" y="867.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">가로축은 우연히 맞힐 확률 50%부터 시작한다. 막대는 기대 적중률에서 50%를 넘는 부분이다.</text>
+</g></svg>

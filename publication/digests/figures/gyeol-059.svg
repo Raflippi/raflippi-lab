@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="627" viewBox="0 0 1120 627" role="img" aria-labelledby="t d">
+<title id="t">처음 보는 이름을 써도 같은 구조라면 구별되지 않는다</title>
+<desc id="d">훈련 네 구조에서는 모두 일치한다. AA와 AB, AB와 AC에서는 반대 답이 나온다.</desc>
+<rect width="1120" height="627" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–059    /    01     ·     두 개의 설명</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">처음 보는 이름을 써도 같은 구조라면 구별되지 않는다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">R은 두 쌍의 일치 여부를 비교한다. C는 이름이 세 종류일 때만 0을 낸다.</text>
+<text x="126.00" y="201.00" font-size="18" fill="#476070" font-weight="600" text-anchor="middle">입력 구분</text>
+<text x="322.00" y="201.00" font-size="18" fill="#476070" font-weight="600" text-anchor="middle">첫 쌍</text>
+<text x="489.00" y="201.00" font-size="18" fill="#476070" font-weight="600" text-anchor="middle">둘째 쌍</text>
+<text x="667.00" y="201.00" font-size="18" fill="#476070" font-weight="600" text-anchor="middle">이름 종류</text>
+<text x="832.00" y="201.00" font-size="18" fill="#476070" font-weight="600" text-anchor="middle">관계 R</text>
+<text x="991.00" y="201.00" font-size="18" fill="#476070" font-weight="600" text-anchor="middle">개수 C</text>
+<rect x="44.00" y="217.00" width="1032.00" height="48.00" fill="#EDF4F6"/>
+<text x="126.00" y="249.00" font-size="20" fill="#122D3D" font-weight="600" text-anchor="middle">훈련 구조</text>
+<rect x="276.00" y="222.00" width="44.00" height="38.00" fill="#006B60"/>
+<text x="298.00" y="249.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">A</text>
+<rect x="325.00" y="222.00" width="44.00" height="38.00" fill="#006B60"/>
+<text x="347.00" y="249.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">A</text>
+<rect x="443.00" y="222.00" width="44.00" height="38.00" fill="#325879"/>
+<text x="465.00" y="249.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">B</text>
+<rect x="492.00" y="222.00" width="44.00" height="38.00" fill="#325879"/>
+<text x="514.00" y="249.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">B</text>
+<text x="667.00" y="250.00" font-size="23" fill="#122D3D" font-weight="700" text-anchor="middle">2</text>
+<text x="832.00" y="250.00" font-size="23" fill="#122D3D" font-weight="700" text-anchor="middle">1</text>
+<text x="991.00" y="250.00" font-size="23" fill="#122D3D" font-weight="700" text-anchor="middle">1</text>
+<rect x="44.00" y="271.00" width="1032.00" height="48.00" fill="#EDF4F6"/>
+<text x="126.00" y="303.00" font-size="20" fill="#122D3D" font-weight="600" text-anchor="middle">훈련 구조</text>
+<rect x="276.00" y="276.00" width="44.00" height="38.00" fill="#006B60"/>
+<text x="298.00" y="303.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">A</text>
+<rect x="325.00" y="276.00" width="44.00" height="38.00" fill="#006B60"/>
+<text x="347.00" y="303.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">A</text>
+<rect x="443.00" y="276.00" width="44.00" height="38.00" fill="#325879"/>
+<text x="465.00" y="303.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">B</text>
+<rect x="492.00" y="276.00" width="44.00" height="38.00" fill="#AB3F1B"/>
+<text x="514.00" y="303.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">C</text>
+<text x="667.00" y="304.00" font-size="23" fill="#122D3D" font-weight="700" text-anchor="middle">3</text>
+<text x="832.00" y="304.00" font-size="23" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<text x="991.00" y="304.00" font-size="23" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<rect x="44.00" y="325.00" width="1032.00" height="48.00" fill="#EDF4F6"/>
+<text x="126.00" y="357.00" font-size="20" fill="#122D3D" font-weight="600" text-anchor="middle">훈련 구조</text>
+<rect x="276.00" y="330.00" width="44.00" height="38.00" fill="#006B60"/>
+<text x="298.00" y="357.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">A</text>
+<rect x="325.00" y="330.00" width="44.00" height="38.00" fill="#325879"/>
+<text x="347.00" y="357.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">B</text>
+<rect x="443.00" y="330.00" width="44.00" height="38.00" fill="#AB3F1B"/>
+<text x="465.00" y="357.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">C</text>
+<rect x="492.00" y="330.00" width="44.00" height="38.00" fill="#AB3F1B"/>
+<text x="514.00" y="357.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">C</text>
+<text x="667.00" y="358.00" font-size="23" fill="#122D3D" font-weight="700" text-anchor="middle">3</text>
+<text x="832.00" y="358.00" font-size="23" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<text x="991.00" y="358.00" font-size="23" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<rect x="44.00" y="379.00" width="1032.00" height="48.00" fill="#EDF4F6"/>
+<text x="126.00" y="411.00" font-size="20" fill="#122D3D" font-weight="600" text-anchor="middle">훈련 구조</text>
+<rect x="276.00" y="384.00" width="44.00" height="38.00" fill="#006B60"/>
+<text x="298.00" y="411.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">A</text>
+<rect x="325.00" y="384.00" width="44.00" height="38.00" fill="#325879"/>
+<text x="347.00" y="411.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">B</text>
+<rect x="443.00" y="384.00" width="44.00" height="38.00" fill="#AB3F1B"/>
+<text x="465.00" y="411.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">C</text>
+<rect x="492.00" y="384.00" width="44.00" height="38.00" fill="#74558A"/>
+<text x="514.00" y="411.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">D</text>
+<text x="667.00" y="412.00" font-size="23" fill="#122D3D" font-weight="700" text-anchor="middle">4</text>
+<text x="832.00" y="412.00" font-size="23" fill="#122D3D" font-weight="700" text-anchor="middle">1</text>
+<text x="991.00" y="412.00" font-size="23" fill="#122D3D" font-weight="700" text-anchor="middle">1</text>
+<rect x="44.00" y="433.00" width="1032.00" height="48.00" fill="#FEF1DD"/>
+<text x="126.00" y="465.00" font-size="20" fill="#122D3D" font-weight="600" text-anchor="middle">구별 사례</text>
+<rect x="276.00" y="438.00" width="44.00" height="38.00" fill="#006B60"/>
+<text x="298.00" y="465.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">A</text>
+<rect x="325.00" y="438.00" width="44.00" height="38.00" fill="#006B60"/>
+<text x="347.00" y="465.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">A</text>
+<rect x="443.00" y="438.00" width="44.00" height="38.00" fill="#006B60"/>
+<text x="465.00" y="465.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">A</text>
+<rect x="492.00" y="438.00" width="44.00" height="38.00" fill="#325879"/>
+<text x="514.00" y="465.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">B</text>
+<text x="667.00" y="466.00" font-size="23" fill="#122D3D" font-weight="700" text-anchor="middle">2</text>
+<text x="832.00" y="466.00" font-size="23" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<text x="991.00" y="466.00" font-size="23" fill="#AB3F1B" font-weight="700" text-anchor="middle">1</text>
+<rect x="44.00" y="487.00" width="1032.00" height="48.00" fill="#FEF1DD"/>
+<text x="126.00" y="519.00" font-size="20" fill="#122D3D" font-weight="600" text-anchor="middle">구별 사례</text>
+<rect x="276.00" y="492.00" width="44.00" height="38.00" fill="#006B60"/>
+<text x="298.00" y="519.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">A</text>
+<rect x="325.00" y="492.00" width="44.00" height="38.00" fill="#325879"/>
+<text x="347.00" y="519.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">B</text>
+<rect x="443.00" y="492.00" width="44.00" height="38.00" fill="#006B60"/>
+<text x="465.00" y="519.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">A</text>
+<rect x="492.00" y="492.00" width="44.00" height="38.00" fill="#AB3F1B"/>
+<text x="514.00" y="519.00" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">C</text>
+<text x="667.00" y="520.00" font-size="23" fill="#122D3D" font-weight="700" text-anchor="middle">3</text>
+<text x="832.00" y="520.00" font-size="23" fill="#122D3D" font-weight="700" text-anchor="middle">1</text>
+<text x="991.00" y="520.00" font-size="23" fill="#AB3F1B" font-weight="700" text-anchor="middle">0</text>
+<line x1="44.00" y1="554.00" x2="1076.00" y2="554.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="594.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">같은 글자는 같은 이름이다. 훈련 84개에서는 두 규칙의 답이 같다. 아래 두 예에서는 이름 하나가 두 쌍에 걸쳐 있다.</text>
+</g></svg>

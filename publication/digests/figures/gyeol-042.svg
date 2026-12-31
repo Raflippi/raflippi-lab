@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="682" viewBox="0 0 1120 682" role="img" aria-labelledby="t d">
+<title id="t">무엇을 연습할지 고르는 결정을 뒤로 미룬 효과</title>
+<desc id="d">속성을 먼저 고르면 최적 탐색 75.61%, 나중에 고르면 83.58%다. 미사용 버튼 우선은 83.23%에 도달한다.</desc>
+<rect width="1120" height="682" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–042    /    07     ·     선택 시점</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">무엇을 연습할지 고르는 결정을 뒤로 미룬 효과</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">사전 탐색 여덟 번 후 상태 0에서 여덟 번 평가 · 정답표 미제공 · 가로축은 평균 적중률(%)</text>
+<line x1="342.00" y1="221.00" x2="342.00" y2="503.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="342.00" y="203.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">72</text>
+<line x1="422.00" y1="221.00" x2="422.00" y2="503.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="422.00" y="203.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">74</text>
+<line x1="502.00" y1="221.00" x2="502.00" y2="503.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="502.00" y="203.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">76</text>
+<line x1="582.00" y1="221.00" x2="582.00" y2="503.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="582.00" y="203.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">78</text>
+<line x1="662.00" y1="221.00" x2="662.00" y2="503.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="662.00" y="203.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">80</text>
+<line x1="742.00" y1="221.00" x2="742.00" y2="503.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="742.00" y="203.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">82</text>
+<line x1="822.00" y1="221.00" x2="822.00" y2="503.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="822.00" y="203.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">84</text>
+<line x1="902.00" y1="221.00" x2="902.00" y2="503.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="902.00" y="203.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">86</text>
+<text x="44.00" y="254.00" font-size="19" fill="#476070" font-weight="700" text-anchor="start">먼저 고름  ·  무작위 탐색</text>
+<line x1="342.00" y1="247.00" x2="902.00" y2="247.00" stroke="#D4E0E5" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="447.49" cy="247.00" r="7" fill="#476070"/>
+<text x="1076.00" y="254.00" font-size="22" fill="#476070" font-weight="700" text-anchor="end">74.637%</text>
+<text x="44.00" y="311.00" font-size="19" fill="#AB3F1B" font-weight="700" text-anchor="start">먼저 고름  ·  최적 탐색</text>
+<line x1="342.00" y1="304.00" x2="902.00" y2="304.00" stroke="#D4E0E5" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="486.47" cy="304.00" r="7" fill="#AB3F1B"/>
+<text x="1076.00" y="311.00" font-size="22" fill="#AB3F1B" font-weight="700" text-anchor="end">75.612%</text>
+<text x="44.00" y="368.00" font-size="19" fill="#476070" font-weight="700" text-anchor="start">나중에 고름  ·  무작위 탐색</text>
+<line x1="342.00" y1="361.00" x2="902.00" y2="361.00" stroke="#D4E0E5" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="697.15" cy="361.00" r="7" fill="#476070"/>
+<text x="1076.00" y="368.00" font-size="22" fill="#476070" font-weight="700" text-anchor="end">80.879%</text>
+<text x="44.00" y="425.00" font-size="19" fill="#325879" font-weight="700" text-anchor="start">나중에 고름  ·  미사용 우선</text>
+<line x1="342.00" y1="418.00" x2="902.00" y2="418.00" stroke="#D4E0E5" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="791.35" cy="418.00" r="7" fill="#325879"/>
+<text x="1076.00" y="425.00" font-size="22" fill="#325879" font-weight="700" text-anchor="end">83.234%</text>
+<text x="44.00" y="482.00" font-size="19" fill="#006B60" font-weight="700" text-anchor="start">나중에 고름  ·  최적 탐색</text>
+<line x1="342.00" y1="475.00" x2="902.00" y2="475.00" stroke="#D4E0E5" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="805.26" cy="475.00" r="7" fill="#006B60"/>
+<text x="1076.00" y="482.00" font-size="22" fill="#006B60" font-weight="700" text-anchor="end">83.581%</text>
+<line x1="44.00" y1="525.00" x2="1076.00" y2="525.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="575.00" font-size="22" fill="#122D3D" font-weight="700" text-anchor="start">양쪽 모두 탐색을 최적화해도 뒤에 고르는 쪽이 7.97%p 높았다.</text>
+<text x="44.00" y="617.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">미사용 우선은 지금 있는 상태에서 누르지 않은 버튼부터 누른다. 후보가 같으면 반반으로 고른다.</text>
+<text x="44.00" y="652.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">간단한 규칙을 쓴 부분은 사전 탐색이다. 속성 결정과 평가는 가능한 정보를 활용해 최적화했다.</text>
+</g></svg>

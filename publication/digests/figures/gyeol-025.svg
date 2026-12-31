@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="804" viewBox="0 0 1120 804" role="img" aria-labelledby="t d">
+<title id="t">기억 정확도가 80%로 같아도 손익이 갈린다</title>
+<desc id="d">불리한 배정과 유리한 배정의 보류율은 같다. 100만 문항당 약 0.067개 손해에서 0.064개 이득까지다.</desc>
+<rect width="1120" height="804" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–025    /    01     ·     사전 비교    /    환경 유지 확률 98%</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">기억 정확도가 80%로 같아도 손익이 갈린다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">기록을 쓰지 않는 배정 대비 정답 변화  ·  100만 문항당 환산  ·  세 방식 모두 누락 10%, 오경보 10%</text>
+<line x1="299.00" y1="220.00" x2="299.00" y2="480.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="299.00" y="203.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">−0.08</text>
+<line x1="469.00" y1="220.00" x2="469.00" y2="480.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="469.00" y="203.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">−0.04</text>
+<line x1="639.00" y1="220.00" x2="639.00" y2="480.00" stroke="#476070" stroke-width="2" stroke-dasharray="none"/>
+<text x="639.00" y="203.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">0개</text>
+<line x1="809.00" y1="220.00" x2="809.00" y2="480.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="809.00" y="203.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">+0.04</text>
+<line x1="979.00" y1="220.00" x2="979.00" y2="480.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="979.00" y="203.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">+0.08</text>
+<text x="44.00" y="273.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">가장 불리한 배정</text>
+<rect x="353.39" y="248.00" width="285.61" height="36.00" fill="#AB3F1B"/>
+<rect x="259.39" y="248.00" width="90.00" height="36.00" fill="#FFFFFF"/>
+<text x="343.39" y="273.00" font-size="19" fill="#AB3F1B" font-weight="700" text-anchor="end">−0.0672</text>
+<text x="44.00" y="357.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">오류별 균일 배정</text>
+<rect x="608.55" y="332.00" width="30.45" height="36.00" fill="#AB3F1B"/>
+<rect x="514.55" y="332.00" width="90.00" height="36.00" fill="#FFFFFF"/>
+<text x="598.55" y="357.00" font-size="19" fill="#AB3F1B" font-weight="700" text-anchor="end">−0.0072</text>
+<text x="44.00" y="441.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">가장 유리한 배정</text>
+<rect x="639.00" y="416.00" width="272.89" height="36.00" fill="#006B60"/>
+<rect x="915.89" y="416.00" width="90.00" height="36.00" fill="#FFFFFF"/>
+<text x="921.89" y="441.00" font-size="19" fill="#006B60" font-weight="700" text-anchor="start">+0.0642</text>
+<line x1="44.00" y1="512.00" x2="1076.00" y2="512.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="566.00" font-size="24" fill="#122D3D" font-weight="700" text-anchor="start">무엇을 같게 맞췄나</text>
+<rect x="44.00" y="591.00" width="1032.00" height="106.00" fill="#EDF4F6"/>
+<text x="73.00" y="627.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">1을 기록한 비율</text>
+<text x="73.00" y="670.00" font-size="27" fill="#122D3D" font-weight="700" text-anchor="start">68.82%</text>
+<text x="418.00" y="627.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">실제로 보류한 비율</text>
+<text x="418.00" y="670.00" font-size="27" fill="#122D3D" font-weight="700" text-anchor="start">23.39%</text>
+<text x="763.00" y="627.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">예상 추가 호출</text>
+<text x="763.00" y="670.00" font-size="27" fill="#122D3D" font-weight="700" text-anchor="start">38.4655회</text>
+<text x="44.00" y="742.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">오류 비율의 분모는 첫 묶음에 공통 질문이 있었던 경우다. 실제 보류율의 분모는 전체 세계다.</text>
+<text x="44.00" y="774.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">한 세계는 합성 312문항이다. 100만 문항 기준의 수치는 확률 계산을 환산한 기대값이다.</text>
+</g></svg>

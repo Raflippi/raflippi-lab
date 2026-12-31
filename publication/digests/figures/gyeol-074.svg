@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="535" viewBox="0 0 1120 535" role="img" aria-labelledby="t d">
+<title id="t">8번째에만 맞힐 때와 9번째도 허용할 때</title>
+<desc id="d">8번째에는 짝수 시도가, 8~9와 8~10에서는 두 단계 방식이 앞선다.</desc>
+<rect width="1120" height="535" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–074    /    01     ·     목표의 폭</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">8번째에만 맞힐 때와 9번째도 허용할 때</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">위치 표시 없이 두 상태로 기다린다. 각 줄에서 전환 확률을 새로 맞춘 두 규칙의 최고 적중률이다.</text>
+<text x="385.00" y="204.00" font-size="20" fill="#325879" font-weight="600" text-anchor="middle">짝수에만 시도</text>
+<text x="872.00" y="204.00" font-size="20" fill="#006B60" font-weight="600" text-anchor="middle">두 단계 통과</text>
+<text x="47.00" y="268.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">8</text>
+<rect x="176.00" y="247.00" width="290.00" height="28.00" fill="#EDF4F6"/>
+<rect x="176.00" y="247.00" width="122.34" height="28.00" fill="#325879"/>
+<text x="590.00" y="268.00" font-size="22" fill="#325879" font-weight="600" text-anchor="end">10.55%</text>
+<rect x="661.00" y="247.00" width="290.00" height="28.00" fill="#EDF4F6"/>
+<rect x="661.00" y="247.00" width="90.32" height="28.00" fill="#006B60"/>
+<text x="1075.00" y="268.00" font-size="22" fill="#006B60" font-weight="600" text-anchor="end">7.79%</text>
+<text x="47.00" y="340.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">8, 9</text>
+<rect x="176.00" y="319.00" width="290.00" height="28.00" fill="#EDF4F6"/>
+<rect x="176.00" y="319.00" width="122.34" height="28.00" fill="#325879"/>
+<text x="590.00" y="340.00" font-size="22" fill="#325879" font-weight="600" text-anchor="end">10.55%</text>
+<rect x="661.00" y="319.00" width="290.00" height="28.00" fill="#EDF4F6"/>
+<rect x="661.00" y="319.00" width="168.47" height="28.00" fill="#006B60"/>
+<text x="1075.00" y="340.00" font-size="22" fill="#006B60" font-weight="600" text-anchor="end">14.52%</text>
+<text x="47.00" y="412.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">8, 9, 10</text>
+<rect x="176.00" y="391.00" width="290.00" height="28.00" fill="#EDF4F6"/>
+<rect x="176.00" y="391.00" width="215.65" height="28.00" fill="#325879"/>
+<text x="590.00" y="412.00" font-size="22" fill="#325879" font-weight="600" text-anchor="end">18.59%</text>
+<rect x="661.00" y="391.00" width="290.00" height="28.00" fill="#EDF4F6"/>
+<rect x="661.00" y="391.00" width="236.75" height="28.00" fill="#006B60"/>
+<text x="1075.00" y="412.00" font-size="22" fill="#006B60" font-weight="600" text-anchor="end">20.41%</text>
+<line x1="44.00" y1="468.00" x2="1076.00" y2="468.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="508.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">각 막대의 범위는 0~25%다. 여러 기회를 허용할 때도 첫 행동이 허용 구간을 벗어나면 실패한다.</text>
+</g></svg>

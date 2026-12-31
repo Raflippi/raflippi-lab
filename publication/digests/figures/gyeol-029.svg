@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="766" viewBox="0 0 1120 766" role="img" aria-labelledby="t d">
+<title id="t">같은 16번이라도 순서에 따라 최저 성적이 달랐다</title>
+<desc id="d">고정 속도에 맞춘 첫 배열은 처음 보는 위상열에서 최저 51.86%, 동점 80개를 섞으면 77.50%였다.</desc>
+<rect width="1120" height="766" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–029    /    01     ·     설계에 쓰지 않은 시간 변화 60가지</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">같은 16번이라도 순서에 따라 최저 성적이 달랐다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">반응 확률 75%  ·  검증 세계 8,192개  ·  각 시계에서 세계를 평균한 뒤 최저와 평균을 비교</text>
+<text x="44.00" y="216.00" font-size="19" fill="#476070" font-weight="700" text-anchor="start">버튼 순서 선택</text>
+<text x="934.00" y="216.00" font-size="18" fill="#AB3F1B" font-weight="700" text-anchor="end">최저</text>
+<text x="1060.00" y="216.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="end">평균</text>
+<text x="357.00" y="216.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">50%</text>
+<line x1="357.00" y1="231.00" x2="357.00" y2="559.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="505.33" y="216.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">60%</text>
+<line x1="505.33" y1="231.00" x2="505.33" y2="559.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="653.67" y="216.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">70%</text>
+<line x1="653.67" y1="231.00" x2="653.67" y2="559.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="802.00" y="216.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">80%</text>
+<line x1="802.00" y1="231.00" x2="802.00" y2="559.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="268.00" font-size="19" fill="#122D3D" font-weight="400" text-anchor="start">처음 순서 반복</text>
+<line x1="707.31" y1="260.00" x2="781.39" y2="260.00" stroke="#325879" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="707.31" cy="260.00" r="7" fill="#AB3F1B"/>
+<circle cx="781.39" cy="260.00" r="7" fill="#006B60"/>
+<text x="934.00" y="268.00" font-size="18" fill="#AB3F1B" font-weight="700" text-anchor="end">73.62%</text>
+<text x="1060.00" y="268.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="end">78.61%</text>
+<text x="44.00" y="321.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">고정 속도용 첫 배열</text>
+<line x1="384.61" y1="313.00" x2="779.17" y2="313.00" stroke="#325879" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="384.61" cy="313.00" r="7" fill="#AB3F1B"/>
+<circle cx="779.17" cy="313.00" r="7" fill="#006B60"/>
+<text x="934.00" y="321.00" font-size="18" fill="#AB3F1B" font-weight="700" text-anchor="end">51.86%</text>
+<text x="1060.00" y="321.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="end">78.46%</text>
+<text x="44.00" y="374.00" font-size="19" fill="#122D3D" font-weight="400" text-anchor="start">동점 80개 중 뽑기</text>
+<line x1="764.96" y1="366.00" x2="790.27" y2="366.00" stroke="#325879" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="764.96" cy="366.00" r="7" fill="#AB3F1B"/>
+<circle cx="790.27" cy="366.00" r="7" fill="#006B60"/>
+<text x="934.00" y="374.00" font-size="18" fill="#AB3F1B" font-weight="700" text-anchor="end">77.50%</text>
+<text x="1060.00" y="374.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="end">79.21%</text>
+<text x="44.00" y="427.00" font-size="19" fill="#122D3D" font-weight="400" text-anchor="start">가능한 순서 전부 섞기</text>
+<rect x="780.98" y="408.00" width="22.00" height="22.00" fill="#AB3F1B"/>
+<circle cx="791.98" cy="419.00" r="7" fill="#006B60"/>
+<text x="934.00" y="427.00" font-size="18" fill="#AB3F1B" font-weight="700" text-anchor="end">79.32%</text>
+<text x="1060.00" y="427.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="end">79.32%</text>
+<text x="44.00" y="480.00" font-size="19" fill="#122D3D" font-weight="400" text-anchor="start">64개 시계용 기본 배열</text>
+<line x1="773.85" y1="472.00" x2="798.52" y2="472.00" stroke="#325879" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="773.85" cy="472.00" r="7" fill="#AB3F1B"/>
+<circle cx="798.52" cy="472.00" r="7" fill="#006B60"/>
+<text x="934.00" y="480.00" font-size="18" fill="#AB3F1B" font-weight="700" text-anchor="end">78.10%</text>
+<text x="1060.00" y="480.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="end">79.77%</text>
+<text x="44.00" y="533.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">기본 배열을 무작위 이동</text>
+<rect x="787.16" y="514.00" width="22.00" height="22.00" fill="#AB3F1B"/>
+<circle cx="798.16" cy="525.00" r="7" fill="#006B60"/>
+<text x="934.00" y="533.00" font-size="18" fill="#AB3F1B" font-weight="700" text-anchor="end">79.74%</text>
+<text x="1060.00" y="533.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="end">79.74%</text>
+<line x1="44.00" y1="570.00" x2="1076.00" y2="570.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="616.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">윗 네 방식은 이 60가지 시계의 성과를 보고 정하지 않았다.</text>
+<text x="44.00" y="660.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">마지막 두 방식은 64가지 시계를 모두 알고 설계했다. 세계만 새로 뽑았다.</text>
+<text x="44.00" y="697.00" font-size="17" fill="#476070" font-weight="400" text-anchor="start">가로축은 50~80%다. 두 값이 같으면 네모와 점이 겹친다. 반복과 한 칸 회전의 집계가 같아 반복만 표시했다.</text>
+<text x="44.00" y="731.00" font-size="17" fill="#476070" font-weight="400" text-anchor="start">최저는 가장 어려운 시계에서의 평균이다. 개인별 최저나 통계적 신뢰 하한과 구분한다.</text>
+</g></svg>

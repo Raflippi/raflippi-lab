@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="986" viewBox="0 0 1120 986" role="img" aria-labelledby="t d">
+<title id="t">응답 분포가 같아도 출처 전환의 손익은 엇갈렸다</title>
+<desc id="d">응답 분포가 같은 두 환경에서, 앞선 연구의 전환 규칙은 전체 10만 문항당 R에서 92.09건을 얻고 S에서 114.19건을 잃었다.</desc>
+<rect width="1120" height="986" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<text x="48.00" y="43.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL-021    /    01     합성 실험    ·    2026.12.29</text>
+<text x="48.00" y="99.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">응답 분포가 같아도 출처 전환의 손익은 엇갈렸다</text>
+<text x="48.00" y="142.00" font-size="21" fill="#476070" font-weight="400" text-anchor="start">최초 세 표가 주어지면 가능한 답 8종의 확률은 모든 512개 표 순서에서 일치했다.</text>
+<line x1="48.00" y1="174.00" x2="1072.00" y2="174.00" stroke="#122D3D" stroke-width="2" stroke-dasharray="none"/>
+<text x="50.00" y="213.00" font-size="19" fill="#476070" font-weight="600" text-anchor="start">한 묶음의 관측 또는 결정</text>
+<text x="757.00" y="213.00" font-size="21" fill="#006B60" font-weight="700" text-anchor="end">R   정답에 연결</text>
+<text x="1057.00" y="213.00" font-size="21" fill="#AB3F1B" font-weight="700" text-anchor="end">S   세 표에서 재추출</text>
+<text x="50.00" y="260.00" font-size="20" fill="#122D3D" font-weight="400" text-anchor="start">새 값이 한 번이라도 나올 확률 X</text>
+<text x="757.00" y="260.00" font-size="22" fill="#122D3D" font-weight="700" text-anchor="end">39.81%</text>
+<text x="1057.00" y="260.00" font-size="22" fill="#122D3D" font-weight="700" text-anchor="end">39.81%</text>
+<text x="50.00" y="309.00" font-size="20" fill="#122D3D" font-weight="400" text-anchor="start">추가로 출처를 바꿀 기회 E의 확률</text>
+<text x="757.00" y="309.00" font-size="22" fill="#122D3D" font-weight="700" text-anchor="end">4.90%</text>
+<text x="1057.00" y="309.00" font-size="22" fill="#122D3D" font-weight="700" text-anchor="end">4.90%</text>
+<text x="50.00" y="358.00" font-size="20" fill="#122D3D" font-weight="400" text-anchor="start">E에서 B로 전환하는 비율</text>
+<text x="757.00" y="358.00" font-size="22" fill="#122D3D" font-weight="700" text-anchor="end">89.16%</text>
+<text x="1057.00" y="358.00" font-size="22" fill="#122D3D" font-weight="700" text-anchor="end">89.16%</text>
+<rect x="38.00" y="376.00" width="1044.00" height="47.00" fill="#EDF3F6"/>
+<text x="50.00" y="407.00" font-size="20" fill="#122D3D" font-weight="400" text-anchor="start">재확인한 네 문항에서 B 자체의 정답률</text>
+<text x="757.00" y="407.00" font-size="22" fill="#006B60" font-weight="700" text-anchor="end">68.96%</text>
+<text x="1057.00" y="407.00" font-size="22" fill="#AB3F1B" font-weight="700" text-anchor="end">36.31%</text>
+<text x="50.00" y="464.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">앞의 세 비율은 정답 없이도 볼 수 있다. 마지막 행은 숨겨 둔 정답으로 채점했다.</text>
+<line x1="48.00" y1="495.00" x2="1072.00" y2="495.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="48.00" y="548.00" font-size="28" fill="#122D3D" font-weight="700" text-anchor="start">020의 기억 규칙을 그대로 쓰면</text>
+<text x="48.00" y="586.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">E에서 A를 유지할 때와 비교한 전체 10만 문항당 기대 정답 차이</text>
+<line x1="299.00" y1="622.00" x2="299.00" y2="846.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="299.00" y="878.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">−120</text>
+<line x1="467.00" y1="622.00" x2="467.00" y2="846.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="467.00" y="878.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">−60</text>
+<line x1="635.00" y1="622.00" x2="635.00" y2="846.00" stroke="#122D3D" stroke-width="2" stroke-dasharray="none"/>
+<text x="635.00" y="878.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">0</text>
+<line x1="803.00" y1="622.00" x2="803.00" y2="846.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="803.00" y="878.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">+60</text>
+<line x1="971.00" y1="622.00" x2="971.00" y2="846.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="971.00" y="878.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">+120</text>
+<rect x="635.00" y="638.00" width="257.85" height="34.00" fill="#006B60"/>
+<text x="50.00" y="662.00" font-size="20" fill="#006B60" font-weight="700" text-anchor="start">R   정답에 연결</text>
+<text x="879.85" y="662.00" font-size="19" fill="#FFFFFF" font-weight="700" text-anchor="end">+92.09</text>
+<rect x="315.27" y="716.00" width="319.73" height="34.00" fill="#AB3F1B"/>
+<text x="50.00" y="740.00" font-size="20" fill="#AB3F1B" font-weight="700" text-anchor="start">S   세 표에서 재추출</text>
+<text x="328.27" y="740.00" font-size="19" fill="#FFFFFF" font-weight="700" text-anchor="start">−114.19</text>
+<rect x="604.06" y="794.00" width="30.94" height="34.00" fill="#325879"/>
+<text x="50.00" y="818.00" font-size="20" fill="#325879" font-weight="700" text-anchor="start">두 환경 반반</text>
+<text x="592.06" y="818.00" font-size="20" fill="#325879" font-weight="700" text-anchor="end">−11.05</text>
+<rect x="38.00" y="915.00" width="1044.00" height="46.00" fill="#EEF4F6"/>
+<text x="53.00" y="945.00" font-size="18" fill="#122D3D" font-weight="400" text-anchor="start">과거 8묶음 중 두 묶음 이상에서 X가 관측되면 현재 E에서 다음 출처를 A에서 B로 바꾼다.</text>
+</g></svg>

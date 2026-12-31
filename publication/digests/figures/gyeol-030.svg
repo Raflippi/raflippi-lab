@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="795" viewBox="0 0 1120 795" role="img" aria-labelledby="t d">
+<title id="t">네 비트로 줄였을 때 가장 큰 손실은 0.014%p였다</title>
+<desc id="d">6비트의 달성률에서 가장 불리한 시계의 달성률을 뺐다. 3비트까지 문턱을 넘고 4비트부터 0.10%p 이하였다.</desc>
+<rect width="1120" height="795" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–030    /    01     ·     선택 비트와 최악의 손실</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">네 비트로 줄였을 때 가장 큰 손실은 0.014%p였다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">세 묶음을 각각 얼마나 움직일지 정하는 난수  ·  검증 8,192개 세계  ·  반응 확률 75%  ·  목표 달성률 기준</text>
+<text x="46.00" y="214.00" font-size="18" fill="#476070" font-weight="700" text-anchor="start">비트</text>
+<text x="222.00" y="214.00" font-size="18" fill="#476070" font-weight="700" text-anchor="end">선택지</text>
+<text x="268.00" y="214.00" font-size="18" fill="#476070" font-weight="700" text-anchor="start">기준에서 하락한 폭  ·  %p</text>
+<text x="1064.00" y="214.00" font-size="18" fill="#476070" font-weight="700" text-anchor="end">최저 달성률</text>
+<line x1="44.00" y1="231.00" x2="1076.00" y2="231.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="67.00" y="274.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="start">0</text>
+<text x="222.00" y="274.00" font-size="19" fill="#476070" font-weight="400" text-anchor="end">1개</text>
+<rect x="268.00" y="258.00" width="527.00" height="16.00" fill="#EDF4F6"/>
+<rect x="268.00" y="258.00" width="503.43" height="16.00" fill="#AB3F1B"/>
+<text x="902.00" y="274.00" font-size="19" fill="#AB3F1B" font-weight="700" text-anchor="end">1.719</text>
+<text x="1064.00" y="274.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="end">77.966%</text>
+<text x="67.00" y="327.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="start">1</text>
+<text x="222.00" y="327.00" font-size="19" fill="#476070" font-weight="400" text-anchor="end">2개</text>
+<rect x="268.00" y="311.00" width="527.00" height="16.00" fill="#EDF4F6"/>
+<rect x="268.00" y="311.00" width="226.48" height="16.00" fill="#AB3F1B"/>
+<text x="902.00" y="327.00" font-size="19" fill="#AB3F1B" font-weight="700" text-anchor="end">0.774</text>
+<text x="1064.00" y="327.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="end">78.912%</text>
+<text x="67.00" y="380.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="start">2</text>
+<text x="222.00" y="380.00" font-size="19" fill="#476070" font-weight="400" text-anchor="end">4개</text>
+<rect x="268.00" y="364.00" width="527.00" height="16.00" fill="#EDF4F6"/>
+<rect x="268.00" y="364.00" width="88.00" height="16.00" fill="#AB3F1B"/>
+<text x="902.00" y="380.00" font-size="19" fill="#AB3F1B" font-weight="700" text-anchor="end">0.301</text>
+<text x="1064.00" y="380.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="end">79.385%</text>
+<text x="67.00" y="433.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="start">3</text>
+<text x="222.00" y="433.00" font-size="19" fill="#476070" font-weight="400" text-anchor="end">8개</text>
+<rect x="268.00" y="417.00" width="527.00" height="16.00" fill="#EDF4F6"/>
+<rect x="268.00" y="417.00" width="35.88" height="16.00" fill="#AB3F1B"/>
+<text x="902.00" y="433.00" font-size="19" fill="#AB3F1B" font-weight="700" text-anchor="end">0.123</text>
+<text x="1064.00" y="433.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="end">79.563%</text>
+<rect x="42.00" y="453.00" width="1036.00" height="47.00" fill="#E4F5EF"/>
+<text x="67.00" y="486.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="start">4</text>
+<text x="222.00" y="486.00" font-size="19" fill="#476070" font-weight="400" text-anchor="end">16개</text>
+<rect x="268.00" y="470.00" width="527.00" height="16.00" fill="#EDF4F6"/>
+<rect x="268.00" y="470.00" width="4.08" height="16.00" fill="#006B60"/>
+<text x="902.00" y="486.00" font-size="19" fill="#006B60" font-weight="700" text-anchor="end">0.014</text>
+<text x="1064.00" y="486.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="end">79.672%</text>
+<text x="67.00" y="539.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="start">5</text>
+<text x="222.00" y="539.00" font-size="19" fill="#476070" font-weight="400" text-anchor="end">32개</text>
+<rect x="268.00" y="523.00" width="527.00" height="16.00" fill="#EDF4F6"/>
+<rect x="268.00" y="523.00" width="1.46" height="16.00" fill="#006B60"/>
+<text x="902.00" y="539.00" font-size="19" fill="#006B60" font-weight="700" text-anchor="end">0.005</text>
+<text x="1064.00" y="539.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="end">79.681%</text>
+<text x="67.00" y="592.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="start">6</text>
+<text x="222.00" y="592.00" font-size="19" fill="#476070" font-weight="400" text-anchor="end">64개</text>
+<rect x="268.00" y="576.00" width="527.00" height="16.00" fill="#EDF4F6"/>
+<rect x="268.00" y="576.00" width="0.00" height="16.00" fill="#006B60"/>
+<text x="902.00" y="592.00" font-size="19" fill="#006B60" font-weight="700" text-anchor="end">0.000</text>
+<text x="1064.00" y="592.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="end">79.686%</text>
+<line x1="297.28" y1="242.00" x2="297.28" y2="609.00" stroke="#AB3F1B" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="44.00" y1="630.00" x2="1076.00" y2="630.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="675.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">세로선은 사전에 정한 허용 손실 0.10%p다.</text>
+<text x="44.00" y="716.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">6비트 기준의 목표 달성률은 모든 시계에서 약 79.686%였다. 막대는 0~1.8%p의 하락 폭이다.</text>
+<text x="44.00" y="751.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">보정 자료로 미리 고른 목록만 그렸다. 3~5비트에서는 규칙의 범위를 제한했다.</text>
+</g></svg>

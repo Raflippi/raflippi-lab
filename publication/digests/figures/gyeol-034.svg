@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="808" viewBox="0 0 1120 808" role="img" aria-labelledby="t d">
+<title id="t">일곱 개가 같은 버튼을 권할 때 실패 한 번이 남긴 것</title>
+<desc id="d">실패하면 혼자 다른 버튼을 권한 표시기가 정답이다. 실패 사례를 한 번도 얻지 못하면 여덟 후보로 시험을 본다.</desc>
+<rect width="1120" height="808" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–034    /    01     ·     한 사례의 가치</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">일곱 개가 같은 버튼을 권할 때 실패 한 번이 남긴 것</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">항상 다수 쪽을 따라 네 번 연습했다. 정답 표시기는 여덟 개 중 하나다. 연습에는 버튼 두 개가 등장한다.</text>
+<rect x="44.00" y="178.00" width="1032.00" height="176.00" fill="#EDF4F6"/>
+<text x="71.00" y="238.00" font-size="24" fill="#006B60" font-weight="700" text-anchor="start">성공</text>
+<rect x="177.00" y="209.00" width="50.00" height="43.00" fill="#006B60"/>
+<text x="202.00" y="237.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">A</text>
+<rect x="238.00" y="209.00" width="50.00" height="43.00" fill="#006B60"/>
+<text x="263.00" y="237.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">A</text>
+<rect x="299.00" y="209.00" width="50.00" height="43.00" fill="#006B60"/>
+<text x="324.00" y="237.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">A</text>
+<rect x="360.00" y="209.00" width="50.00" height="43.00" fill="#006B60"/>
+<text x="385.00" y="237.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">A</text>
+<rect x="421.00" y="209.00" width="50.00" height="43.00" fill="#006B60"/>
+<text x="446.00" y="237.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">A</text>
+<rect x="482.00" y="209.00" width="50.00" height="43.00" fill="#006B60"/>
+<text x="507.00" y="237.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">A</text>
+<rect x="543.00" y="209.00" width="50.00" height="43.00" fill="#006B60"/>
+<text x="568.00" y="237.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">A</text>
+<rect x="604.00" y="209.00" width="50.00" height="43.00" fill="#FFFFFF"/>
+<text x="629.00" y="237.00" font-size="20" fill="#476070" font-weight="700" text-anchor="middle">B</text>
+<text x="693.00" y="238.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">후보 일곱 개가 남는다</text>
+<text x="71.00" y="316.00" font-size="24" fill="#AB3F1B" font-weight="700" text-anchor="start">실패</text>
+<rect x="177.00" y="287.00" width="50.00" height="43.00" fill="#FFFFFF"/>
+<text x="202.00" y="315.00" font-size="20" fill="#476070" font-weight="700" text-anchor="middle">A</text>
+<rect x="238.00" y="287.00" width="50.00" height="43.00" fill="#FFFFFF"/>
+<text x="263.00" y="315.00" font-size="20" fill="#476070" font-weight="700" text-anchor="middle">A</text>
+<rect x="299.00" y="287.00" width="50.00" height="43.00" fill="#FFFFFF"/>
+<text x="324.00" y="315.00" font-size="20" fill="#476070" font-weight="700" text-anchor="middle">A</text>
+<rect x="360.00" y="287.00" width="50.00" height="43.00" fill="#FFFFFF"/>
+<text x="385.00" y="315.00" font-size="20" fill="#476070" font-weight="700" text-anchor="middle">A</text>
+<rect x="421.00" y="287.00" width="50.00" height="43.00" fill="#FFFFFF"/>
+<text x="446.00" y="315.00" font-size="20" fill="#476070" font-weight="700" text-anchor="middle">A</text>
+<rect x="482.00" y="287.00" width="50.00" height="43.00" fill="#FFFFFF"/>
+<text x="507.00" y="315.00" font-size="20" fill="#476070" font-weight="700" text-anchor="middle">A</text>
+<rect x="543.00" y="287.00" width="50.00" height="43.00" fill="#FFFFFF"/>
+<text x="568.00" y="315.00" font-size="20" fill="#476070" font-weight="700" text-anchor="middle">A</text>
+<rect x="604.00" y="287.00" width="50.00" height="43.00" fill="#AB3F1B"/>
+<text x="629.00" y="315.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">B</text>
+<text x="693.00" y="316.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">후보 하나로 좁혀진다</text>
+<text x="44.00" y="406.00" font-size="18" fill="#476070" font-weight="700" text-anchor="start">전달 내용</text>
+<text x="423.00" y="406.00" font-size="18" fill="#476070" font-weight="700" text-anchor="end">확보 확률</text>
+<text x="493.00" y="406.00" font-size="18" fill="#476070" font-weight="700" text-anchor="start">새 시험의 성공률</text>
+<line x1="44.00" y1="424.00" x2="1076.00" y2="424.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="459.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">첫 성공 한 건</text>
+<text x="423.00" y="459.00" font-size="19" fill="#476070" font-weight="400" text-anchor="end">99.976%</text>
+<rect x="493.00" y="437.00" width="458.00" height="29.00" fill="#EDF4F6"/>
+<rect x="493.00" y="437.00" width="130.85" height="29.00" fill="#325879"/>
+<text x="1070.00" y="459.00" font-size="21" fill="#325879" font-weight="700" text-anchor="end">28.57%</text>
+<line x1="44.00" y1="490.00" x2="1076.00" y2="490.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="525.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">첫 실패 한 건</text>
+<text x="423.00" y="525.00" font-size="19" fill="#476070" font-weight="400" text-anchor="end">41.382%</text>
+<rect x="493.00" y="503.00" width="458.00" height="29.00" fill="#EDF4F6"/>
+<rect x="493.00" y="503.00" width="256.65" height="29.00" fill="#006B60"/>
+<text x="1070.00" y="525.00" font-size="21" fill="#006B60" font-weight="700" text-anchor="end">56.04%</text>
+<line x1="44.00" y1="556.00" x2="1076.00" y2="556.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="591.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">후보가 가장 적은 한 건</text>
+<text x="423.00" y="591.00" font-size="19" fill="#476070" font-weight="400" text-anchor="end">100.000%</text>
+<rect x="493.00" y="569.00" width="458.00" height="29.00" fill="#EDF4F6"/>
+<rect x="493.00" y="569.00" width="266.23" height="29.00" fill="#325879"/>
+<text x="1070.00" y="591.00" font-size="21" fill="#325879" font-weight="700" text-anchor="end">58.13%</text>
+<line x1="44.00" y1="622.00" x2="1076.00" y2="622.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="657.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">전부 모아 교집합</text>
+<text x="423.00" y="657.00" font-size="19" fill="#476070" font-weight="400" text-anchor="end">100.000%</text>
+<rect x="493.00" y="635.00" width="458.00" height="29.00" fill="#EDF4F6"/>
+<rect x="493.00" y="635.00" width="298.66" height="29.00" fill="#006B60"/>
+<text x="1070.00" y="657.00" font-size="21" fill="#006B60" font-weight="700" text-anchor="end">65.21%</text>
+<text x="44.00" y="730.00" font-size="19" fill="#122D3D" font-weight="400" text-anchor="start">시험에는 버튼 네 개가 등장한다. 기록이 없어도 시험에 포함하며 이때의 성공률은 25%다.</text>
+<text x="44.00" y="772.00" font-size="17" fill="#476070" font-weight="400" text-anchor="start">그림 위의 색은 한 시도에서 결과를 알게 된 뒤 남길 수 있는 후보를 뜻한다.</text>
+</g></svg>

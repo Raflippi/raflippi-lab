@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="688" viewBox="0 0 1120 688" role="img" aria-labelledby="t d">
+<title id="t">같은 두 비트라도 무엇을 전하는지가 중요했다</title>
+<desc id="d">앞 두 행동을 보내면 52개, 단계 사이 관계를 보내면 88개를 맞혔다. 위치를 이미 알면 두 비트로 모두 맞혔다.</desc>
+<rect width="1120" height="688" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–047    /    01     ·     한 건의 전달  /  96조건</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">같은 두 비트라도 무엇을 전하는지가 중요했다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">청록은 후보가 유일한 경우, 연한 파랑은 후보가 여러 개일 때 한 답을 골라 더 맞힌 경우다.</text>
+<text x="44.00" y="207.00" font-size="19" fill="#476070" font-weight="700" text-anchor="start">전달한 정보</text>
+<text x="380.00" y="207.00" font-size="19" fill="#476070" font-weight="700" text-anchor="start">맞은 조건 수</text>
+<text x="909.00" y="207.00" font-size="18" fill="#476070" font-weight="700" text-anchor="end">확실한 답</text>
+<text x="1070.00" y="207.00" font-size="18" fill="#476070" font-weight="700" text-anchor="end">전체 정답</text>
+<line x1="44.00" y1="224.00" x2="1076.00" y2="224.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="45.00" y="269.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="start">추가 정보 없음</text>
+<text x="325.00" y="269.00" font-size="18" fill="#476070" font-weight="400" text-anchor="end">0비트</text>
+<rect x="380.00" y="248.00" width="432.00" height="22.00" fill="#EDF4F6"/>
+<rect x="380.00" y="248.00" width="108.00" height="22.00" fill="#93B8D6"/>
+<text x="907.00" y="269.00" font-size="22" fill="#006B60" font-weight="700" text-anchor="end">0</text>
+<text x="1068.00" y="269.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="end">24 / 96</text>
+<text x="45.00" y="325.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="start">앞의 두 행동</text>
+<text x="325.00" y="325.00" font-size="18" fill="#476070" font-weight="400" text-anchor="end">2비트</text>
+<rect x="380.00" y="304.00" width="432.00" height="22.00" fill="#EDF4F6"/>
+<rect x="380.00" y="304.00" width="234.00" height="22.00" fill="#93B8D6"/>
+<rect x="380.00" y="304.00" width="72.00" height="22.00" fill="#006B60"/>
+<text x="907.00" y="325.00" font-size="22" fill="#006B60" font-weight="700" text-anchor="end">16</text>
+<text x="1068.00" y="325.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="end">52 / 96</text>
+<text x="45.00" y="381.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="start">두 가지 관계</text>
+<text x="325.00" y="381.00" font-size="18" fill="#476070" font-weight="400" text-anchor="end">2비트</text>
+<rect x="380.00" y="360.00" width="432.00" height="22.00" fill="#EDF4F6"/>
+<rect x="380.00" y="360.00" width="396.00" height="22.00" fill="#93B8D6"/>
+<rect x="380.00" y="360.00" width="360.00" height="22.00" fill="#006B60"/>
+<text x="907.00" y="381.00" font-size="22" fill="#006B60" font-weight="700" text-anchor="end">80</text>
+<text x="1068.00" y="381.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="end">88 / 96</text>
+<text x="45.00" y="437.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="start">아는 위치를 미리 제공</text>
+<text x="325.00" y="437.00" font-size="18" fill="#476070" font-weight="400" text-anchor="end">2비트</text>
+<rect x="380.00" y="416.00" width="432.00" height="22.00" fill="#EDF4F6"/>
+<rect x="380.00" y="416.00" width="432.00" height="22.00" fill="#006B60"/>
+<text x="907.00" y="437.00" font-size="22" fill="#006B60" font-weight="700" text-anchor="end">96</text>
+<text x="1068.00" y="437.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="end">96 / 96</text>
+<text x="45.00" y="493.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="start">앞의 세 행동</text>
+<text x="325.00" y="493.00" font-size="18" fill="#476070" font-weight="400" text-anchor="end">3비트</text>
+<rect x="380.00" y="472.00" width="432.00" height="22.00" fill="#EDF4F6"/>
+<rect x="380.00" y="472.00" width="324.00" height="22.00" fill="#93B8D6"/>
+<rect x="380.00" y="472.00" width="216.00" height="22.00" fill="#006B60"/>
+<text x="907.00" y="493.00" font-size="22" fill="#006B60" font-weight="700" text-anchor="end">48</text>
+<text x="1068.00" y="493.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="end">72 / 96</text>
+<text x="45.00" y="549.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="start">세 가지 관계</text>
+<text x="325.00" y="549.00" font-size="18" fill="#476070" font-weight="400" text-anchor="end">3비트</text>
+<rect x="380.00" y="528.00" width="432.00" height="22.00" fill="#EDF4F6"/>
+<rect x="380.00" y="528.00" width="432.00" height="22.00" fill="#006B60"/>
+<text x="907.00" y="549.00" font-size="22" fill="#006B60" font-weight="700" text-anchor="end">96</text>
+<text x="1068.00" y="549.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="end">96 / 96</text>
+<rect x="44.00" y="597.00" width="1032.00" height="58.00" fill="#FEF1DD"/>
+<text x="62.00" y="634.00" font-size="19" fill="#AB3F1B" font-weight="700" text-anchor="start">네 번째 행은 어느 두 단계를 아는지 전달자에게 미리 알려 준 대조다. 위치를 묻는 비용은 빠졌다.</text>
+</g></svg>

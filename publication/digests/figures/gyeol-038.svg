@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="710" viewBox="0 0 1120 710" role="img" aria-labelledby="t d">
+<title id="t">연습을 늘렸는데 덜 유용한 동작을 기억했다</title>
+<desc id="d">24회 연습 뒤에 제자리 경험을 포함하면 평균 0.023회, 제외하면 0.189회 절약했다.</desc>
+<rect width="1120" height="710" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–038    /    01     ·     기술 선택   /   연습 1~24회</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">연습을 늘렸는데 덜 유용한 동작을 기억했다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">세로축은 목표 하나당 줄어든 선택 횟수다. 431개 지도에서 독립적으로 뽑은 두 동작을 한 번의 연습으로 센다.</text>
+<rect x="44.00" y="184.00" width="22.00" height="16.00" fill="#006B60"/>
+<text x="79.00" y="199.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">돌아온 경험을 빼고 셈</text>
+<rect x="387.00" y="184.00" width="22.00" height="16.00" fill="#AB3F1B"/>
+<text x="422.00" y="199.00" font-size="18" fill="#AB3F1B" font-weight="700" text-anchor="start">모든 경험을 셈</text>
+<text x="1076.00" y="198.00" font-size="17" fill="#476070" font-weight="700" text-anchor="end">목표당 절약한 선택 수</text>
+<line x1="104.00" y1="550.00" x2="969.00" y2="550.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="84.00" y="556.00" font-size="17" fill="#476070" font-weight="400" text-anchor="end">0.00</text>
+<line x1="104.00" y1="480.00" x2="969.00" y2="480.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="84.00" y="486.00" font-size="17" fill="#476070" font-weight="400" text-anchor="end">0.05</text>
+<line x1="104.00" y1="410.00" x2="969.00" y2="410.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="84.00" y="416.00" font-size="17" fill="#476070" font-weight="400" text-anchor="end">0.10</text>
+<line x1="104.00" y1="340.00" x2="969.00" y2="340.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="84.00" y="346.00" font-size="17" fill="#476070" font-weight="400" text-anchor="end">0.15</text>
+<line x1="104.00" y1="270.00" x2="969.00" y2="270.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="84.00" y="276.00" font-size="17" fill="#476070" font-weight="400" text-anchor="end">0.20</text>
+<text x="128.00" y="585.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">1</text>
+<text x="236.00" y="585.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">4</text>
+<text x="380.00" y="585.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">8</text>
+<text x="524.00" y="585.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">12</text>
+<text x="668.00" y="585.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">16</text>
+<text x="812.00" y="585.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">20</text>
+<text x="956.00" y="585.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">24</text>
+<text x="1076.00" y="585.00" font-size="17" fill="#476070" font-weight="400" text-anchor="end">연습 횟수</text>
+<line x1="128.00" y1="432.04" x2="164.00" y2="432.04" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="164.00" y1="432.04" x2="200.00" y2="437.47" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="200.00" y1="437.47" x2="236.00" y2="445.95" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="236.00" y1="445.95" x2="272.00" y2="454.96" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="272.00" y1="454.96" x2="308.00" y2="462.81" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="308.00" y1="462.81" x2="344.00" y2="469.01" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="344.00" y1="469.01" x2="380.00" y2="473.90" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="380.00" y1="473.90" x2="416.00" y2="478.07" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="416.00" y1="478.07" x2="452.00" y2="481.98" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="452.00" y1="481.98" x2="488.00" y2="485.81" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="488.00" y1="485.81" x2="524.00" y2="489.54" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="524.00" y1="489.54" x2="560.00" y2="493.08" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="560.00" y1="493.08" x2="596.00" y2="496.35" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="596.00" y1="496.35" x2="632.00" y2="499.33" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="632.00" y1="499.33" x2="668.00" y2="502.04" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="668.00" y1="502.04" x2="704.00" y2="504.53" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="704.00" y1="504.53" x2="740.00" y2="506.84" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="740.00" y1="506.84" x2="776.00" y2="509.01" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="776.00" y1="509.01" x2="812.00" y2="511.05" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="812.00" y1="511.05" x2="848.00" y2="512.98" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="848.00" y1="512.98" x2="884.00" y2="514.81" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="884.00" y1="514.81" x2="920.00" y2="516.52" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="920.00" y1="516.52" x2="956.00" y2="518.13" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="128.00" cy="432.04" r="7" fill="#AB3F1B"/>
+<circle cx="236.00" cy="445.95" r="7" fill="#AB3F1B"/>
+<circle cx="380.00" cy="473.90" r="7" fill="#AB3F1B"/>
+<circle cx="524.00" cy="489.54" r="7" fill="#AB3F1B"/>
+<circle cx="668.00" cy="502.04" r="7" fill="#AB3F1B"/>
+<circle cx="812.00" cy="511.05" r="7" fill="#AB3F1B"/>
+<circle cx="956.00" cy="518.13" r="7" fill="#AB3F1B"/>
+<text x="1075.00" y="525.13" font-size="24" fill="#AB3F1B" font-weight="700" text-anchor="end">0.023</text>
+<line x1="128.00" y1="432.04" x2="164.00" y2="370.89" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="164.00" y1="370.89" x2="200.00" y2="338.77" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="200.00" y1="338.77" x2="236.00" y2="321.53" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="236.00" y1="321.53" x2="272.00" y2="311.96" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="272.00" y1="311.96" x2="308.00" y2="306.33" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="308.00" y1="306.33" x2="344.00" y2="302.76" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="344.00" y1="302.76" x2="380.00" y2="300.27" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="380.00" y1="300.27" x2="416.00" y2="298.36" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="416.00" y1="298.36" x2="452.00" y2="296.80" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="452.00" y1="296.80" x2="488.00" y2="295.45" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="488.00" y1="295.45" x2="524.00" y2="294.25" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="524.00" y1="294.25" x2="560.00" y2="293.17" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="560.00" y1="293.17" x2="596.00" y2="292.18" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="596.00" y1="292.18" x2="632.00" y2="291.27" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="632.00" y1="291.27" x2="668.00" y2="290.43" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="668.00" y1="290.43" x2="704.00" y2="289.64" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="704.00" y1="289.64" x2="740.00" y2="288.90" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="740.00" y1="288.90" x2="776.00" y2="288.20" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="776.00" y1="288.20" x2="812.00" y2="287.53" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="812.00" y1="287.53" x2="848.00" y2="286.88" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="848.00" y1="286.88" x2="884.00" y2="286.26" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="884.00" y1="286.26" x2="920.00" y2="285.66" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="920.00" y1="285.66" x2="956.00" y2="285.08" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="128.00" cy="432.04" r="7" fill="#006B60"/>
+<circle cx="236.00" cy="321.53" r="7" fill="#006B60"/>
+<circle cx="380.00" cy="300.27" r="7" fill="#006B60"/>
+<circle cx="524.00" cy="294.25" r="7" fill="#006B60"/>
+<circle cx="668.00" cy="290.43" r="7" fill="#006B60"/>
+<circle cx="812.00" cy="287.53" r="7" fill="#006B60"/>
+<circle cx="956.00" cy="285.08" r="7" fill="#006B60"/>
+<text x="1075.00" y="292.08" font-size="24" fill="#006B60" font-weight="700" text-anchor="end">0.189</text>
+<text x="135.00" y="473.00" font-size="17" fill="#122D3D" font-weight="700" text-anchor="start">첫 경험   0.084</text>
+<line x1="44.00" y1="613.00" x2="1076.00" y2="613.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="655.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="start">모든 경험을 세면 24회 뒤에는 87.87%가 출발 방으로 돌아가는 기술을 고른다.</text>
+<text x="44.00" y="688.00" font-size="17" fill="#476070" font-weight="400" text-anchor="start">한 번에 저장하는 기술은 하나다. 기술 선택 뒤에 각 지도에서 출발과 목적지가 다른 72쌍을 모두 시험했다.</text>
+</g></svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="648" viewBox="0 0 1120 648" role="img" aria-labelledby="t d">
+<title id="t">각자 정답률 50%여도 둘의 한계는 다르다</title>
+<desc id="d">A형은 두 행동이 다를 때 1을 내면 전부 맞힐 수 있다. B형은 네 칸에서 반드시 틀린다.</desc>
+<rect width="1120" height="648" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–044    /    01     ·     문제의 두 구조</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">각자 정답률 50%여도 둘의 한계는 다르다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">행과 열마다 1이 두 개다. 왼쪽 개체는 행만, 오른쪽 개체는 열만 본다.</text>
+<rect x="44.00" y="176.00" width="502.00" height="363.00" fill="#EDF4F6"/>
+<rect x="568.00" y="176.00" width="508.00" height="363.00" fill="#EDF4F6"/>
+<text x="68.00" y="218.00" font-size="25" fill="#122D3D" font-weight="700" text-anchor="start">A형    ·    18개</text>
+<text x="517.00" y="218.00" font-size="24" fill="#006B60" font-weight="700" text-anchor="end">최대 16 / 16</text>
+<rect x="68.00" y="253.00" width="61.00" height="61.00" fill="#FFFFFF"/>
+<text x="98.00" y="293.00" font-size="25" fill="#476070" font-weight="700" text-anchor="middle">0</text>
+<rect x="133.00" y="253.00" width="61.00" height="61.00" fill="#FFFFFF"/>
+<text x="163.00" y="293.00" font-size="25" fill="#476070" font-weight="700" text-anchor="middle">0</text>
+<rect x="198.00" y="253.00" width="61.00" height="61.00" fill="#006B60"/>
+<text x="228.00" y="293.00" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="263.00" y="253.00" width="61.00" height="61.00" fill="#006B60"/>
+<text x="293.00" y="293.00" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="68.00" y="318.00" width="61.00" height="61.00" fill="#FFFFFF"/>
+<text x="98.00" y="358.00" font-size="25" fill="#476070" font-weight="700" text-anchor="middle">0</text>
+<rect x="133.00" y="318.00" width="61.00" height="61.00" fill="#FFFFFF"/>
+<text x="163.00" y="358.00" font-size="25" fill="#476070" font-weight="700" text-anchor="middle">0</text>
+<rect x="198.00" y="318.00" width="61.00" height="61.00" fill="#006B60"/>
+<text x="228.00" y="358.00" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="263.00" y="318.00" width="61.00" height="61.00" fill="#006B60"/>
+<text x="293.00" y="358.00" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="68.00" y="383.00" width="61.00" height="61.00" fill="#006B60"/>
+<text x="98.00" y="423.00" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="133.00" y="383.00" width="61.00" height="61.00" fill="#006B60"/>
+<text x="163.00" y="423.00" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="198.00" y="383.00" width="61.00" height="61.00" fill="#FFFFFF"/>
+<text x="228.00" y="423.00" font-size="25" fill="#476070" font-weight="700" text-anchor="middle">0</text>
+<rect x="263.00" y="383.00" width="61.00" height="61.00" fill="#FFFFFF"/>
+<text x="293.00" y="423.00" font-size="25" fill="#476070" font-weight="700" text-anchor="middle">0</text>
+<rect x="68.00" y="448.00" width="61.00" height="61.00" fill="#006B60"/>
+<text x="98.00" y="488.00" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="133.00" y="448.00" width="61.00" height="61.00" fill="#006B60"/>
+<text x="163.00" y="488.00" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="198.00" y="448.00" width="61.00" height="61.00" fill="#FFFFFF"/>
+<text x="228.00" y="488.00" font-size="25" fill="#476070" font-weight="700" text-anchor="middle">0</text>
+<rect x="263.00" y="448.00" width="61.00" height="61.00" fill="#FFFFFF"/>
+<text x="293.00" y="488.00" font-size="25" fill="#476070" font-weight="700" text-anchor="middle">0</text>
+<text x="357.00" y="284.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">한 가지 최적해</text>
+<text x="357.00" y="341.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">행의 출력</text>
+<text x="357.00" y="377.00" font-size="24" fill="#122D3D" font-weight="700" text-anchor="start">1  1  0  0</text>
+<text x="357.00" y="436.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">열의 출력</text>
+<text x="357.00" y="472.00" font-size="24" fill="#122D3D" font-weight="700" text-anchor="start">1  1  0  0</text>
+<text x="592.00" y="218.00" font-size="25" fill="#122D3D" font-weight="700" text-anchor="start">B형    ·    72개</text>
+<text x="1041.00" y="218.00" font-size="24" fill="#006B60" font-weight="700" text-anchor="end">최대 12 / 16</text>
+<rect x="592.00" y="253.00" width="61.00" height="61.00" fill="#FFFFFF"/>
+<text x="622.00" y="293.00" font-size="25" fill="#476070" font-weight="700" text-anchor="middle">0</text>
+<rect x="657.00" y="253.00" width="61.00" height="61.00" fill="#AB3F1B"/>
+<text x="687.00" y="293.00" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle">0</text>
+<rect x="722.00" y="253.00" width="61.00" height="61.00" fill="#006B60"/>
+<text x="752.00" y="293.00" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="787.00" y="253.00" width="61.00" height="61.00" fill="#006B60"/>
+<text x="817.00" y="293.00" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="592.00" y="318.00" width="61.00" height="61.00" fill="#FFFFFF"/>
+<text x="622.00" y="358.00" font-size="25" fill="#476070" font-weight="700" text-anchor="middle">0</text>
+<rect x="657.00" y="318.00" width="61.00" height="61.00" fill="#006B60"/>
+<text x="687.00" y="358.00" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="722.00" y="318.00" width="61.00" height="61.00" fill="#AB3F1B"/>
+<text x="752.00" y="358.00" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle">0</text>
+<rect x="787.00" y="318.00" width="61.00" height="61.00" fill="#006B60"/>
+<text x="817.00" y="358.00" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="592.00" y="383.00" width="61.00" height="61.00" fill="#006B60"/>
+<text x="622.00" y="423.00" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="657.00" y="383.00" width="61.00" height="61.00" fill="#FFFFFF"/>
+<text x="687.00" y="423.00" font-size="25" fill="#476070" font-weight="700" text-anchor="middle">0</text>
+<rect x="722.00" y="383.00" width="61.00" height="61.00" fill="#AB3F1B"/>
+<text x="752.00" y="423.00" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="787.00" y="383.00" width="61.00" height="61.00" fill="#FFFFFF"/>
+<text x="817.00" y="423.00" font-size="25" fill="#476070" font-weight="700" text-anchor="middle">0</text>
+<rect x="592.00" y="448.00" width="61.00" height="61.00" fill="#006B60"/>
+<text x="622.00" y="488.00" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="657.00" y="448.00" width="61.00" height="61.00" fill="#AB3F1B"/>
+<text x="687.00" y="488.00" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="722.00" y="448.00" width="61.00" height="61.00" fill="#FFFFFF"/>
+<text x="752.00" y="488.00" font-size="25" fill="#476070" font-weight="700" text-anchor="middle">0</text>
+<rect x="787.00" y="448.00" width="61.00" height="61.00" fill="#FFFFFF"/>
+<text x="817.00" y="488.00" font-size="25" fill="#476070" font-weight="700" text-anchor="middle">0</text>
+<text x="881.00" y="284.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">한 가지 최적해</text>
+<text x="881.00" y="341.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">행의 출력</text>
+<text x="881.00" y="377.00" font-size="24" fill="#122D3D" font-weight="700" text-anchor="start">1  1  0  0</text>
+<text x="881.00" y="436.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">열의 출력</text>
+<text x="881.00" y="472.00" font-size="24" fill="#122D3D" font-weight="700" text-anchor="start">1  0  0  0</text>
+<line x1="44.00" y1="573.00" x2="1076.00" y2="573.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="613.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">숫자는 정답이다. 주황은 이 해가 틀린 칸이다. B형에서 해를 바꾸면 틀리는 위치도 달라진다.</text>
+</g></svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="617" viewBox="0 0 1120 617" role="img" aria-labelledby="t d">
+<title id="t">오래된 복사본과 새 발생은 다르게 처리해야 한다</title>
+<desc id="d">철회 직후 표시를 지우면 세 번째에 되살아난다. 영구 차단하면 네 번째 발생을 놓친다.</desc>
+<rect width="1120" height="617" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–077    /    01     ·     늦은 사본</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">오래된 복사본과 새 발생은 다르게 처리해야 한다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">한 항목이 발생하고 철회됐다. 세 번째로 온 기록은 처음 사본, 네 번째는 새로 생긴 경험이다.</text>
+<text x="348.00" y="209.00" font-size="21" fill="#325879" font-weight="600" text-anchor="middle">첫 발생</text>
+<text x="348.00" y="243.00" font-size="18" fill="#476070" font-weight="500" text-anchor="middle">순번 1</text>
+<text x="551.00" y="209.00" font-size="21" fill="#325879" font-weight="600" text-anchor="middle">철회</text>
+<text x="551.00" y="243.00" font-size="18" fill="#476070" font-weight="500" text-anchor="middle">순번 2</text>
+<text x="754.00" y="209.00" font-size="21" fill="#325879" font-weight="600" text-anchor="middle">옛 사본</text>
+<text x="754.00" y="243.00" font-size="18" fill="#476070" font-weight="500" text-anchor="middle">순번 1</text>
+<text x="957.00" y="209.00" font-size="21" fill="#325879" font-weight="600" text-anchor="middle">새 발생</text>
+<text x="957.00" y="243.00" font-size="18" fill="#476070" font-weight="500" text-anchor="middle">순번 3</text>
+<line x1="46.00" y1="265.00" x2="1060.00" y2="265.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="45.00" y="313.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">도착 순서</text>
+<rect x="259.00" y="284.00" width="178.00" height="44.00" fill="#EDF4F6"/>
+<text x="348.00" y="313.00" font-size="19" fill="#006B60" font-weight="600" text-anchor="middle">활성</text>
+<rect x="462.00" y="284.00" width="178.00" height="44.00" fill="#EDF4F6"/>
+<text x="551.00" y="313.00" font-size="19" fill="#006B60" font-weight="600" text-anchor="middle">비활성</text>
+<rect x="665.00" y="284.00" width="178.00" height="44.00" fill="#AB3F1B"/>
+<text x="754.00" y="313.00" font-size="19" fill="#FFFFFF" font-weight="600" text-anchor="middle">거짓 복원</text>
+<rect x="868.00" y="284.00" width="178.00" height="44.00" fill="#EDF4F6"/>
+<text x="957.00" y="313.00" font-size="19" fill="#006B60" font-weight="600" text-anchor="middle">활성</text>
+<text x="45.00" y="373.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">철회 표시 지움</text>
+<rect x="259.00" y="344.00" width="178.00" height="44.00" fill="#EDF4F6"/>
+<text x="348.00" y="373.00" font-size="19" fill="#006B60" font-weight="600" text-anchor="middle">활성</text>
+<rect x="462.00" y="344.00" width="178.00" height="44.00" fill="#EDF4F6"/>
+<text x="551.00" y="373.00" font-size="19" fill="#006B60" font-weight="600" text-anchor="middle">비활성</text>
+<rect x="665.00" y="344.00" width="178.00" height="44.00" fill="#AB3F1B"/>
+<text x="754.00" y="373.00" font-size="19" fill="#FFFFFF" font-weight="600" text-anchor="middle">거짓 복원</text>
+<rect x="868.00" y="344.00" width="178.00" height="44.00" fill="#EDF4F6"/>
+<text x="957.00" y="373.00" font-size="19" fill="#006B60" font-weight="600" text-anchor="middle">활성</text>
+<text x="45.00" y="433.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">영구 차단</text>
+<rect x="259.00" y="404.00" width="178.00" height="44.00" fill="#EDF4F6"/>
+<text x="348.00" y="433.00" font-size="19" fill="#006B60" font-weight="600" text-anchor="middle">활성</text>
+<rect x="462.00" y="404.00" width="178.00" height="44.00" fill="#EDF4F6"/>
+<text x="551.00" y="433.00" font-size="19" fill="#006B60" font-weight="600" text-anchor="middle">비활성</text>
+<rect x="665.00" y="404.00" width="178.00" height="44.00" fill="#EDF4F6"/>
+<text x="754.00" y="433.00" font-size="19" fill="#006B60" font-weight="600" text-anchor="middle">비활성</text>
+<rect x="868.00" y="404.00" width="178.00" height="44.00" fill="#AB3F1B"/>
+<text x="957.00" y="433.00" font-size="19" fill="#FFFFFF" font-weight="600" text-anchor="middle">새 발생 누락</text>
+<text x="45.00" y="493.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">발행 순번 보존</text>
+<rect x="259.00" y="464.00" width="178.00" height="44.00" fill="#EDF4F6"/>
+<text x="348.00" y="493.00" font-size="19" fill="#006B60" font-weight="600" text-anchor="middle">활성</text>
+<rect x="462.00" y="464.00" width="178.00" height="44.00" fill="#EDF4F6"/>
+<text x="551.00" y="493.00" font-size="19" fill="#006B60" font-weight="600" text-anchor="middle">비활성</text>
+<rect x="665.00" y="464.00" width="178.00" height="44.00" fill="#EDF4F6"/>
+<text x="754.00" y="493.00" font-size="19" fill="#006B60" font-weight="600" text-anchor="middle">비활성</text>
+<rect x="868.00" y="464.00" width="178.00" height="44.00" fill="#EDF4F6"/>
+<text x="957.00" y="493.00" font-size="19" fill="#006B60" font-weight="600" text-anchor="middle">활성</text>
+<line x1="44.00" y1="541.00" x2="1076.00" y2="541.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="581.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">원래 사본은 철회 이후에도 같은 순번을 갖는다. 발행 순번을 보존하면 가장 큰 순번의 상태를 읽을 수 있다.</text>
+</g></svg>

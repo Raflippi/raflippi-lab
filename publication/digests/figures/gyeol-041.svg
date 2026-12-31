@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="747" viewBox="0 0 1120 747" role="img" aria-labelledby="t d">
+<title id="t">발견한 곳에서는 모두 성공했지만 세 곳에서는 달랐다</title>
+<desc id="d">원래 절차는 세 곳에서 29.16%, 순환을 지운 뒤에는 17.89%가 모두 통과했다.</desc>
+<rect width="1120" height="747" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–041    /    01     ·     첫 성공 이후   /   같은 동작 순서로 다시 시작</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">발견한 곳에서는 모두 성공했지만 세 곳에서는 달랐다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">출발점 0에서 여덟 번 안에 목표 2를 처음 찾은 131,526건을 분석했다. 동작을 끝낸 뒤 목표에 있으면 통과다.</text>
+<rect x="44.00" y="190.00" width="23.00" height="16.00" fill="#006B60"/>
+<text x="80.00" y="205.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">원래 동작</text>
+<rect x="344.00" y="190.00" width="23.00" height="16.00" fill="#AB3F1B"/>
+<text x="380.00" y="205.00" font-size="18" fill="#AB3F1B" font-weight="700" text-anchor="start">순환을 지운 동작</text>
+<text x="1076.00" y="205.00" font-size="17" fill="#476070" font-weight="400" text-anchor="end">첫 성공 전체에서 차지하는 비율</text>
+<text x="44.00" y="274.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">발견한 곳에서 재현</text>
+<rect x="279.00" y="245.00" width="653.00" height="17.00" fill="#E1E9ED"/>
+<rect x="279.00" y="245.00" width="653.00" height="17.00" fill="#006B60"/>
+<text x="1076.00" y="261.00" font-size="19" fill="#006B60" font-weight="700" text-anchor="end">100.00%</text>
+<rect x="279.00" y="271.00" width="653.00" height="17.00" fill="#E1E9ED"/>
+<rect x="279.00" y="271.00" width="653.00" height="17.00" fill="#AB3F1B"/>
+<text x="1076.00" y="287.00" font-size="19" fill="#AB3F1B" font-weight="700" text-anchor="end">100.00%</text>
+<text x="44.00" y="354.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">1에서 도중에 목표 방문</text>
+<rect x="279.00" y="325.00" width="653.00" height="17.00" fill="#E1E9ED"/>
+<rect x="279.00" y="325.00" width="401.70" height="17.00" fill="#006B60"/>
+<text x="1076.00" y="341.00" font-size="19" fill="#006B60" font-weight="700" text-anchor="end">61.52%</text>
+<rect x="279.00" y="351.00" width="653.00" height="17.00" fill="#E1E9ED"/>
+<rect x="279.00" y="351.00" width="319.75" height="17.00" fill="#AB3F1B"/>
+<text x="1076.00" y="367.00" font-size="19" fill="#AB3F1B" font-weight="700" text-anchor="end">48.97%</text>
+<text x="44.00" y="434.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">1에서 끝까지 실행</text>
+<rect x="279.00" y="405.00" width="653.00" height="17.00" fill="#E1E9ED"/>
+<rect x="279.00" y="405.00" width="297.54" height="17.00" fill="#006B60"/>
+<text x="1076.00" y="421.00" font-size="19" fill="#006B60" font-weight="700" text-anchor="end">45.57%</text>
+<rect x="279.00" y="431.00" width="653.00" height="17.00" fill="#E1E9ED"/>
+<rect x="279.00" y="431.00" width="235.33" height="17.00" fill="#AB3F1B"/>
+<text x="1076.00" y="447.00" font-size="19" fill="#AB3F1B" font-weight="700" text-anchor="end">36.04%</text>
+<text x="44.00" y="514.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">2에서 끝까지 실행</text>
+<rect x="279.00" y="485.00" width="653.00" height="17.00" fill="#E1E9ED"/>
+<rect x="279.00" y="485.00" width="327.34" height="17.00" fill="#006B60"/>
+<text x="1076.00" y="501.00" font-size="19" fill="#006B60" font-weight="700" text-anchor="end">50.13%</text>
+<rect x="279.00" y="511.00" width="653.00" height="17.00" fill="#E1E9ED"/>
+<rect x="279.00" y="511.00" width="272.04" height="17.00" fill="#AB3F1B"/>
+<text x="1076.00" y="527.00" font-size="19" fill="#AB3F1B" font-weight="700" text-anchor="end">41.66%</text>
+<rect x="28.00" y="552.00" width="1064.00" height="70.00" fill="#EDF4F6"/>
+<text x="44.00" y="594.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">세 곳에서 모두 통과</text>
+<rect x="279.00" y="565.00" width="653.00" height="17.00" fill="#E1E9ED"/>
+<rect x="279.00" y="565.00" width="190.42" height="17.00" fill="#006B60"/>
+<text x="1076.00" y="581.00" font-size="19" fill="#006B60" font-weight="700" text-anchor="end">29.16%</text>
+<rect x="279.00" y="591.00" width="653.00" height="17.00" fill="#E1E9ED"/>
+<rect x="279.00" y="591.00" width="116.82" height="17.00" fill="#AB3F1B"/>
+<text x="1076.00" y="607.00" font-size="19" fill="#AB3F1B" font-weight="700" text-anchor="end">17.89%</text>
+<line x1="44.00" y1="645.00" x2="1076.00" y2="645.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="686.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">출발점 1에서 목표를 거친 80,910건 중 20,980건은 동작이 끝나자 목표를 벗어나 있었다.</text>
+<text x="44.00" y="723.00" font-size="17" fill="#476070" font-weight="400" text-anchor="start">목표 2에서 시작해도 같은 동작을 끝까지 실행했다. 중간에 목표에 닿으면 자동으로 멈추는 조건은 별도로 표시했다.</text>
+</g></svg>

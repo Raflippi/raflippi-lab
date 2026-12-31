@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="654" viewBox="0 0 1120 654" role="img" aria-labelledby="t d">
+<title id="t">시범 네 번으로 어떤 변환에도 대응할 수 있는 표</title>
+<desc id="d">자유 순차 97.81%, 자유 고정 75.31%, 연속 순차 84.45%, 연속 고정 69.09%다.</desc>
+<rect width="1120" height="654" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–040    /    01     ·     옛 행동표 19,683개   /   새 이름 변환 36가지</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">시범 네 번으로 어떤 변환에도 대응할 수 있는 표</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">각 행동표에 가장 유리한 방법을 골랐다. 막대는 바뀐 이름을 몰라도 네 번 이내에 행동을 확정하는 표의 비율이다.</text>
+<text x="44.00" y="210.00" font-size="18" fill="#476070" font-weight="700" text-anchor="start">시범 선택 방식</text>
+<text x="934.00" y="210.00" font-size="18" fill="#476070" font-weight="700" text-anchor="end">표 수</text>
+<text x="1076.00" y="210.00" font-size="18" fill="#476070" font-weight="700" text-anchor="end">비율</text>
+<text x="44.00" y="266.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">자유 · 순차</text>
+<rect x="226.00" y="243.00" width="568.00" height="28.00" fill="#EDF4F6"/>
+<rect x="226.00" y="243.00" width="555.53" height="28.00" fill="#006B60"/>
+<text x="934.00" y="266.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="end">19,251</text>
+<text x="1076.00" y="266.00" font-size="21" fill="#006B60" font-weight="700" text-anchor="end">97.81%</text>
+<text x="44.00" y="333.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">자유 · 고정</text>
+<rect x="226.00" y="310.00" width="568.00" height="28.00" fill="#EDF4F6"/>
+<rect x="226.00" y="310.00" width="427.75" height="28.00" fill="#325879"/>
+<text x="934.00" y="333.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="end">14,823</text>
+<text x="1076.00" y="333.00" font-size="21" fill="#325879" font-weight="700" text-anchor="end">75.31%</text>
+<text x="44.00" y="400.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">연속 · 순차</text>
+<rect x="226.00" y="377.00" width="568.00" height="28.00" fill="#EDF4F6"/>
+<rect x="226.00" y="377.00" width="479.70" height="28.00" fill="#006B60"/>
+<text x="934.00" y="400.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="end">16,623</text>
+<text x="1076.00" y="400.00" font-size="21" fill="#006B60" font-weight="700" text-anchor="end">84.45%</text>
+<text x="44.00" y="467.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">연속 · 고정</text>
+<rect x="226.00" y="444.00" width="568.00" height="28.00" fill="#EDF4F6"/>
+<rect x="226.00" y="444.00" width="392.43" height="28.00" fill="#325879"/>
+<text x="934.00" y="467.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="end">13,599</text>
+<text x="1076.00" y="467.00" font-size="21" fill="#325879" font-weight="700" text-anchor="end">69.09%</text>
+<line x1="44.00" y1="510.00" x2="1076.00" y2="510.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="552.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="start">순차는 앞서 본 답에 맞춰 다음 시범을 고른다. 고정은 시작 전에 전부 정한다.</text>
+<text x="44.00" y="594.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">연속이면 앞 시범의 끝 신호로 다음 시범을 시작한다. 자유 조건에서는 매번 새로 고를 수 있다.</text>
+<text x="44.00" y="627.00" font-size="17" fill="#476070" font-weight="400" text-anchor="start">합성 장치에서 아홉 칸의 행동을 모두 확정하는 기준이다. 신호와 버튼의 이름까지 맞힐 필요는 없다.</text>
+</g></svg>

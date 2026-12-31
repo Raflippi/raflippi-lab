@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="713" viewBox="0 0 1120 713" role="img" aria-labelledby="t d">
+<title id="t">어디를 더 자주 눌렀고, 무엇을 더 잘하게 됐나</title>
+<desc id="d">증거 차이를 좇은 규칙은 불완전 장치에서 97.90%의 방향을 맞혔다. 실제 세 장치 성공률은 74.65%였다.</desc>
+<rect width="1120" height="713" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–054    /    01     ·     목표 없는 연습</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">어디를 더 자주 눌렀고, 무엇을 더 잘하게 됐나</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">장치마다 한 번씩 연습한 뒤 추가 12회를 배정했다. 한 번에 두 버튼을 한 번씩 누른다.</text>
+<text x="44.00" y="204.00" font-size="19" fill="#476070" font-weight="700" text-anchor="start">선택 기준</text>
+<rect x="220.00" y="188.00" width="18.00" height="18.00" fill="#325879"/>
+<text x="246.00" y="204.00" font-size="18" fill="#325879" font-weight="700" text-anchor="start">확실한 D</text>
+<rect x="374.00" y="188.00" width="18.00" height="18.00" fill="#006B60"/>
+<text x="400.00" y="204.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">불완전한 W</text>
+<rect x="528.00" y="188.00" width="18.00" height="18.00" fill="#AB3F1B"/>
+<text x="554.00" y="204.00" font-size="18" fill="#AB3F1B" font-weight="700" text-anchor="start">무작위 N</text>
+<text x="759.00" y="204.00" font-size="19" fill="#476070" font-weight="700" text-anchor="end">W 연습 수</text>
+<text x="912.00" y="204.00" font-size="19" fill="#476070" font-weight="700" text-anchor="end">W 방향</text>
+<text x="1072.00" y="204.00" font-size="19" fill="#476070" font-weight="700" text-anchor="end">전체 성공</text>
+<text x="46.00" y="252.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">무작위</text>
+<rect x="220.00" y="229.00" width="140.00" height="27.00" fill="#325879"/>
+<rect x="360.00" y="229.00" width="140.00" height="27.00" fill="#006B60"/>
+<rect x="500.00" y="229.00" width="140.00" height="27.00" fill="#AB3F1B"/>
+<text x="759.00" y="252.00" font-size="21" fill="#122D3D" font-weight="400" text-anchor="end">4.00회</text>
+<text x="912.00" y="252.00" font-size="22" fill="#006B60" font-weight="700" text-anchor="end">94.08%</text>
+<text x="1072.00" y="252.00" font-size="22" fill="#122D3D" font-weight="700" text-anchor="end">74.01%</text>
+<text x="46.00" y="311.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">균등 연습</text>
+<rect x="220.00" y="288.00" width="140.00" height="27.00" fill="#325879"/>
+<rect x="360.00" y="288.00" width="140.00" height="27.00" fill="#006B60"/>
+<rect x="500.00" y="288.00" width="140.00" height="27.00" fill="#AB3F1B"/>
+<text x="759.00" y="311.00" font-size="21" fill="#122D3D" font-weight="400" text-anchor="end">4.00회</text>
+<text x="912.00" y="311.00" font-size="22" fill="#006B60" font-weight="700" text-anchor="end">95.11%</text>
+<text x="1072.00" y="311.00" font-size="22" fill="#122D3D" font-weight="700" text-anchor="end">74.18%</text>
+<text x="46.00" y="370.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">예측 불확실성</text>
+<rect x="220.00" y="347.00" width="12.08" height="27.00" fill="#325879"/>
+<rect x="232.08" y="347.00" width="124.46" height="27.00" fill="#006B60"/>
+<rect x="356.54" y="347.00" width="283.46" height="27.00" fill="#AB3F1B"/>
+<text x="759.00" y="370.00" font-size="21" fill="#122D3D" font-weight="400" text-anchor="end">3.56회</text>
+<text x="912.00" y="370.00" font-size="22" fill="#006B60" font-weight="700" text-anchor="end">95.00%</text>
+<text x="1072.00" y="370.00" font-size="22" fill="#122D3D" font-weight="700" text-anchor="end">74.17%</text>
+<text x="46.00" y="429.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">행동 효과</text>
+<rect x="220.00" y="406.00" width="364.88" height="27.00" fill="#325879"/>
+<rect x="584.88" y="406.00" width="42.19" height="27.00" fill="#006B60"/>
+<rect x="627.07" y="406.00" width="12.93" height="27.00" fill="#AB3F1B"/>
+<text x="759.00" y="429.00" font-size="21" fill="#122D3D" font-weight="400" text-anchor="end">1.21회</text>
+<text x="912.00" y="429.00" font-size="22" fill="#006B60" font-weight="700" text-anchor="end">75.00%</text>
+<text x="1072.00" y="429.00" font-size="22" fill="#122D3D" font-weight="700" text-anchor="end">70.83%</text>
+<rect x="38.00" y="455.00" width="1044.00" height="48.00" fill="#FEF1DD"/>
+<text x="46.00" y="488.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">두 점수의 곱</text>
+<rect x="220.00" y="465.00" width="235.38" height="27.00" fill="#325879"/>
+<rect x="455.38" y="465.00" width="131.04" height="27.00" fill="#006B60"/>
+<rect x="586.42" y="465.00" width="53.58" height="27.00" fill="#AB3F1B"/>
+<text x="759.00" y="488.00" font-size="21" fill="#122D3D" font-weight="400" text-anchor="end">3.74회</text>
+<text x="912.00" y="488.00" font-size="22" fill="#006B60" font-weight="700" text-anchor="end">75.00%</text>
+<text x="1072.00" y="488.00" font-size="22" fill="#122D3D" font-weight="700" text-anchor="end">70.83%</text>
+<rect x="38.00" y="514.00" width="1044.00" height="48.00" fill="#EDF4F6"/>
+<text x="46.00" y="547.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">증거 차이</text>
+<rect x="220.00" y="524.00" width="62.46" height="27.00" fill="#325879"/>
+<rect x="282.46" y="524.00" width="128.47" height="27.00" fill="#006B60"/>
+<rect x="410.93" y="524.00" width="229.07" height="27.00" fill="#AB3F1B"/>
+<text x="759.00" y="547.00" font-size="21" fill="#122D3D" font-weight="400" text-anchor="end">3.67회</text>
+<text x="912.00" y="547.00" font-size="22" fill="#006B60" font-weight="700" text-anchor="end">97.90%</text>
+<text x="1072.00" y="547.00" font-size="22" fill="#122D3D" font-weight="700" text-anchor="end">74.65%</text>
+<text x="44.00" y="610.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">W에서 올바른 버튼을 골라도 목표 달성은 75% 확률이다. D는 항상 성공하고 N은 절반만 성공한다.</text>
+<line x1="44.00" y1="641.00" x2="1076.00" y2="641.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="681.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">막대는 추가 12회의 평균 배분이다. 성공률은 연습 이후 한 번으로 새 목표를 달성할 확률이다.</text>
+</g></svg>

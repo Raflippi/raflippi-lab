@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="635" viewBox="0 0 1120 635" role="img" aria-labelledby="t d">
+<title id="t">두 후보씩 묻고 전원을 확인한 뒤에도 1,920개를 놓쳤다</title>
+<desc id="d">쌍 검사와 전원 검사를 통과한 1,944개 중 24개만 모든 집합에서 고정된 순위를 따랐다.</desc>
+<rect width="1120" height="635" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–070    /    01     ·     일관성 검사</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">두 후보씩 묻고 전원을 확인한 뒤에도 1,920개를 놓쳤다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">후보 4개  ·  가능한 선택표 20,736개  ·  막대는 바로 앞 단계를 통과한 표 중 이번에도 통과한 비율</text>
+<text x="45.00" y="249.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">쌍 6개가 일관됨</text>
+<rect x="325.00" y="229.50" width="546.00" height="27.00" fill="#EDF4F6"/>
+<rect x="325.00" y="229.50" width="204.75" height="27.00" fill="#325879"/>
+<text x="1064.00" y="250.00" font-size="23" fill="#325879" font-weight="600" text-anchor="end">37.50%</text>
+<text x="325.00" y="291.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">7,776 / 20,736</text>
+<text x="45.00" y="361.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">전원 선택도 맞음</text>
+<rect x="325.00" y="341.50" width="546.00" height="27.00" fill="#EDF4F6"/>
+<rect x="325.00" y="341.50" width="136.50" height="27.00" fill="#325879"/>
+<text x="1064.00" y="362.00" font-size="23" fill="#325879" font-weight="600" text-anchor="end">25.00%</text>
+<text x="325.00" y="403.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">1,944 / 7,776</text>
+<text x="45.00" y="473.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">세 후보 선택도 맞음</text>
+<rect x="325.00" y="453.50" width="546.00" height="27.00" fill="#EDF4F6"/>
+<rect x="325.00" y="453.50" width="6.74" height="27.00" fill="#006B60"/>
+<text x="1064.00" y="474.00" font-size="23" fill="#006B60" font-weight="600" text-anchor="end">1.23%</text>
+<text x="325.00" y="515.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">24 / 1,944</text>
+<line x1="44.00" y1="556.00" x2="1076.00" y2="556.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="596.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">단계마다 분모가 바뀐다. 마지막의 1.23%는 쌍과 전원 선택을 모두 맞힌 표에서의 비율이다.</text>
+</g></svg>

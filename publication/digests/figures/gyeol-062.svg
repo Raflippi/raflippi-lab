@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="601" viewBox="0 0 1120 601" role="img" aria-labelledby="t d">
+<title id="t">12회 시험, 어디서 확인해야 거짓 인정을 줄일까</title>
+<desc id="d">새 환경에서 절반만 성공하는 후보의 거짓 인정률이 64.94%에서 1.93%까지 달라진다.</desc>
+<rect width="1120" height="601" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–062    /    01     ·     탐색과 확인</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">12회 시험, 어디서 확인해야 거짓 인정을 줄일까</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">후보 16개 중 한 개 선택  ·  환경별 성공률 25% 또는 75%  ·  12회 중 10회 이상이면 통과</text>
+<text x="45.00" y="222.00" font-size="21" fill="#122D3D" font-weight="600" text-anchor="start">탐색 4회 포함  ·  같은 곳 +8회</text>
+<rect x="373.00" y="205.00" width="570.00" height="20.00" fill="#EDF4F6"/>
+<rect x="373.00" y="205.00" width="528.80" height="20.00" fill="#AB3F1B"/>
+<text x="1072.00" y="222.00" font-size="22" fill="#AB3F1B" font-weight="700" text-anchor="end">64.94%</text>
+<text x="45.00" y="275.00" font-size="21" fill="#122D3D" font-weight="600" text-anchor="start">새 기록  ·  발견한 곳에서 12회</text>
+<rect x="373.00" y="258.00" width="570.00" height="20.00" fill="#EDF4F6"/>
+<rect x="373.00" y="258.00" width="312.49" height="20.00" fill="#AB3F1B"/>
+<text x="1072.00" y="275.00" font-size="22" fill="#AB3F1B" font-weight="700" text-anchor="end">38.38%</text>
+<text x="45.00" y="328.00" font-size="21" fill="#122D3D" font-weight="600" text-anchor="start">새 환경 한 곳에서 12회</text>
+<rect x="373.00" y="311.00" width="570.00" height="20.00" fill="#EDF4F6"/>
+<rect x="373.00" y="311.00" width="159.08" height="20.00" fill="#325879"/>
+<text x="1072.00" y="328.00" font-size="22" fill="#325879" font-weight="700" text-anchor="end">19.54%</text>
+<text x="45.00" y="381.00" font-size="21" fill="#122D3D" font-weight="600" text-anchor="start">새 환경 세 곳에서 각 4회</text>
+<rect x="373.00" y="364.00" width="570.00" height="20.00" fill="#EDF4F6"/>
+<rect x="373.00" y="364.00" width="52.74" height="20.00" fill="#325879"/>
+<text x="1072.00" y="381.00" font-size="22" fill="#325879" font-weight="700" text-anchor="end">6.48%</text>
+<text x="45.00" y="434.00" font-size="21" fill="#122D3D" font-weight="600" text-anchor="start">새 환경 네 곳에서 각 3회</text>
+<rect x="373.00" y="417.00" width="570.00" height="20.00" fill="#EDF4F6"/>
+<rect x="373.00" y="417.00" width="39.54" height="20.00" fill="#006B60"/>
+<text x="1072.00" y="434.00" font-size="22" fill="#006B60" font-weight="700" text-anchor="end">4.86%</text>
+<text x="45.00" y="487.00" font-size="21" fill="#122D3D" font-weight="600" text-anchor="start">새 환경 열두 곳에서 각 1회</text>
+<rect x="373.00" y="470.00" width="570.00" height="20.00" fill="#EDF4F6"/>
+<rect x="373.00" y="470.00" width="15.71" height="20.00" fill="#006B60"/>
+<text x="1072.00" y="487.00" font-size="22" fill="#006B60" font-weight="700" text-anchor="end">1.93%</text>
+<line x1="413.71" y1="186.00" x2="413.71" y2="510.00" stroke="#122D3D" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="413.71" y="181.00" font-size="17" fill="#122D3D" font-weight="600" text-anchor="middle">5%</text>
+<text x="1072.00" y="181.00" font-size="17" fill="#476070" font-weight="600" text-anchor="end">거짓 인정률</text>
+<line x1="44.00" y1="529.00" x2="1076.00" y2="529.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="569.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">모든 후보의 새 환경 평균은 50%다. 탐색은 후보마다 한 곳에서 4회씩 했다. 막대의 범위는 0∼70%다.</text>
+</g></svg>

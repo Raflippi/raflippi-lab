@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="905" viewBox="0 0 1120 905" role="img" aria-labelledby="t d">
+<title id="t">지금 있는 방과 처음 있던 방을 얼마나 잘 맞혔나</title>
+<desc id="d">표지 전체로 현재는 82.38%, 출발은 59.68%를 맞혔다. 이동 여부도 알면 두 값이 모두 89.33%다.</desc>
+<rect width="1120" height="905" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–039    /    01     ·     관측 조건</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">지금 있는 방과 처음 있던 방을 얼마나 잘 맞혔나</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">모든 조건에서 네 번의 명령을 안다. 이동 여부는 실제로 한 칸 갔는지, 벽에 막혀 머물렀는지를 뜻한다.</text>
+<rect x="44.00" y="183.00" width="22.00" height="16.00" fill="#006B60"/>
+<text x="79.00" y="198.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">현재 위치 정답률</text>
+<rect x="340.00" y="183.00" width="22.00" height="16.00" fill="#325879"/>
+<text x="375.00" y="198.00" font-size="18" fill="#325879" font-weight="700" text-anchor="start">출발 위치 정답률</text>
+<text x="1075.00" y="198.00" font-size="17" fill="#476070" font-weight="400" text-anchor="end">0~100%   ·   네 번의 명령</text>
+<text x="44.00" y="259.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">명령만</text>
+<rect x="289.00" y="230.00" width="673.00" height="16.00" fill="#EDF4F6"/>
+<rect x="289.00" y="230.00" width="306.00" height="16.00" fill="#006B60"/>
+<text x="1075.00" y="245.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="end">45.47%</text>
+<rect x="289.00" y="254.00" width="673.00" height="16.00" fill="#EDF4F6"/>
+<rect x="289.00" y="254.00" width="74.78" height="16.00" fill="#325879"/>
+<text x="1075.00" y="269.00" font-size="18" fill="#325879" font-weight="700" text-anchor="end">11.11%</text>
+<text x="44.00" y="331.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">현재 표지</text>
+<rect x="289.00" y="302.00" width="673.00" height="16.00" fill="#EDF4F6"/>
+<rect x="289.00" y="302.00" width="434.85" height="16.00" fill="#006B60"/>
+<text x="1075.00" y="317.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="end">64.61%</text>
+<rect x="289.00" y="326.00" width="673.00" height="16.00" fill="#EDF4F6"/>
+<rect x="289.00" y="326.00" width="135.65" height="16.00" fill="#325879"/>
+<text x="1075.00" y="341.00" font-size="18" fill="#325879" font-weight="700" text-anchor="end">20.16%</text>
+<text x="44.00" y="403.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">직전과 현재</text>
+<rect x="289.00" y="374.00" width="673.00" height="16.00" fill="#EDF4F6"/>
+<rect x="289.00" y="374.00" width="494.11" height="16.00" fill="#006B60"/>
+<text x="1075.00" y="389.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="end">73.42%</text>
+<rect x="289.00" y="398.00" width="673.00" height="16.00" fill="#EDF4F6"/>
+<rect x="289.00" y="398.00" width="185.90" height="16.00" fill="#325879"/>
+<text x="1075.00" y="413.00" font-size="18" fill="#325879" font-weight="700" text-anchor="end">27.62%</text>
+<text x="44.00" y="475.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">처음과 현재</text>
+<rect x="289.00" y="446.00" width="673.00" height="16.00" fill="#EDF4F6"/>
+<rect x="289.00" y="446.00" width="466.21" height="16.00" fill="#006B60"/>
+<text x="1075.00" y="461.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="end">69.27%</text>
+<rect x="289.00" y="470.00" width="673.00" height="16.00" fill="#EDF4F6"/>
+<rect x="289.00" y="470.00" width="242.13" height="16.00" fill="#325879"/>
+<text x="1075.00" y="485.00" font-size="18" fill="#325879" font-weight="700" text-anchor="end">35.98%</text>
+<text x="44.00" y="547.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">표지 전체</text>
+<rect x="289.00" y="518.00" width="673.00" height="16.00" fill="#EDF4F6"/>
+<rect x="289.00" y="518.00" width="554.43" height="16.00" fill="#006B60"/>
+<text x="1075.00" y="533.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="end">82.38%</text>
+<rect x="289.00" y="542.00" width="673.00" height="16.00" fill="#EDF4F6"/>
+<rect x="289.00" y="542.00" width="401.65" height="16.00" fill="#325879"/>
+<text x="1075.00" y="557.00" font-size="18" fill="#325879" font-weight="700" text-anchor="end">59.68%</text>
+<text x="44.00" y="619.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">이동 여부만</text>
+<rect x="289.00" y="590.00" width="673.00" height="16.00" fill="#EDF4F6"/>
+<rect x="289.00" y="590.00" width="440.51" height="16.00" fill="#006B60"/>
+<text x="1075.00" y="605.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="end">65.45%</text>
+<rect x="289.00" y="614.00" width="673.00" height="16.00" fill="#EDF4F6"/>
+<rect x="289.00" y="614.00" width="440.51" height="16.00" fill="#325879"/>
+<text x="1075.00" y="629.00" font-size="18" fill="#325879" font-weight="700" text-anchor="end">65.45%</text>
+<text x="44.00" y="691.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">표지 전체와 이동 여부</text>
+<rect x="289.00" y="662.00" width="673.00" height="16.00" fill="#EDF4F6"/>
+<rect x="289.00" y="662.00" width="601.20" height="16.00" fill="#006B60"/>
+<text x="1075.00" y="677.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="end">89.33%</text>
+<rect x="289.00" y="686.00" width="673.00" height="16.00" fill="#EDF4F6"/>
+<rect x="289.00" y="686.00" width="601.20" height="16.00" fill="#325879"/>
+<text x="1075.00" y="701.00" font-size="18" fill="#325879" font-weight="700" text-anchor="end">89.33%</text>
+<line x1="44.00" y1="782.00" x2="1076.00" y2="782.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="829.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="start">두 표지만 남긴다면 현재 위치에는 직전 표지, 출발 위치에는 첫 표지가 더 유용했다.</text>
+<text x="44.00" y="869.00" font-size="17" fill="#476070" font-weight="400" text-anchor="start">연결 지도 431개, 표지 배정 512개와 이동 명령열 256개, 출발 방 9개를 균등하게 계산했다.</text>
+</g></svg>

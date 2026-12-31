@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="653" viewBox="0 0 1120 653" role="img" aria-labelledby="t d">
+<title id="t">예측이 전부 맞은 뒤에도 36.40%가 길을 놓쳤다</title>
+<desc id="d">한 버튼을 골랐을 때는 약 36%, 동점을 전부 시험했을 때는 약 6%가 최단거리를 잘못 판단했다.</desc>
+<rect width="1120" height="653" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–052    /    01     ·     선택된 경험</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">예측이 전부 맞은 뒤에도 36.40%가 길을 놓쳤다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">장소 세 곳에서 스스로 고른 행동의 결과를 확인했다. 모든 쌍을 같은 가중치로 셌다.</text>
+<text x="44.00" y="208.00" font-size="19" fill="#476070" font-weight="700" text-anchor="start">확인 규칙과 교정 경험</text>
+<text x="348.00" y="208.00" font-size="19" fill="#476070" font-weight="700" text-anchor="start">놓친 기회가 있는 쌍의 비율</text>
+<text x="1072.00" y="208.00" font-size="19" fill="#476070" font-weight="700" text-anchor="end">해당 쌍 / 전체 쌍</text>
+<text x="44.00" y="258.00" font-size="21" fill="#AB3F1B" font-weight="700" text-anchor="start">한 버튼씩</text>
+<rect x="348.00" y="240.00" width="342.00" height="19.00" fill="#EDF4F6"/>
+<rect x="348.00" y="240.00" width="248.94" height="19.00" fill="#AB3F1B"/>
+<text x="609.94" y="258.00" font-size="19" fill="#AB3F1B" font-weight="700" text-anchor="start">36.40%</text>
+<text x="1072.00" y="258.00" font-size="19" fill="#122D3D" font-weight="400" text-anchor="end">6,106,104 / 16,777,216</text>
+<text x="44.00" y="308.00" font-size="21" fill="#325879" font-weight="400" text-anchor="start">　처음부터 일치</text>
+<rect x="348.00" y="290.00" width="342.00" height="19.00" fill="#EDF4F6"/>
+<rect x="348.00" y="290.00" width="312.57" height="19.00" fill="#325879"/>
+<text x="673.57" y="308.00" font-size="19" fill="#325879" font-weight="700" text-anchor="start">45.70%</text>
+<text x="1072.00" y="308.00" font-size="19" fill="#122D3D" font-weight="400" text-anchor="end">119,793 / 262,144</text>
+<text x="44.00" y="358.00" font-size="21" fill="#325879" font-weight="400" text-anchor="start">　교정한 적 있음</text>
+<rect x="348.00" y="340.00" width="342.00" height="19.00" fill="#EDF4F6"/>
+<rect x="348.00" y="340.00" width="247.93" height="19.00" fill="#325879"/>
+<text x="608.93" y="358.00" font-size="19" fill="#325879" font-weight="700" text-anchor="start">36.25%</text>
+<text x="1072.00" y="358.00" font-size="19" fill="#122D3D" font-weight="400" text-anchor="end">5,986,311 / 16,515,072</text>
+<text x="44.00" y="430.00" font-size="21" fill="#006B60" font-weight="700" text-anchor="start">동점 전부</text>
+<rect x="348.00" y="412.00" width="342.00" height="19.00" fill="#EDF4F6"/>
+<rect x="348.00" y="412.00" width="38.37" height="19.00" fill="#006B60"/>
+<text x="399.37" y="430.00" font-size="19" fill="#006B60" font-weight="700" text-anchor="start">5.61%</text>
+<text x="1072.00" y="430.00" font-size="19" fill="#122D3D" font-weight="400" text-anchor="end">941,052 / 16,777,216</text>
+<text x="44.00" y="480.00" font-size="21" fill="#325879" font-weight="400" text-anchor="start">　처음부터 일치</text>
+<rect x="348.00" y="462.00" width="342.00" height="19.00" fill="#EDF4F6"/>
+<rect x="348.00" y="462.00" width="199.08" height="19.00" fill="#325879"/>
+<text x="560.08" y="480.00" font-size="19" fill="#325879" font-weight="700" text-anchor="start">29.11%</text>
+<text x="1072.00" y="480.00" font-size="19" fill="#122D3D" font-weight="400" text-anchor="end">30,300 / 104,104</text>
+<text x="44.00" y="530.00" font-size="21" fill="#325879" font-weight="400" text-anchor="start">　교정한 적 있음</text>
+<rect x="348.00" y="512.00" width="342.00" height="19.00" fill="#EDF4F6"/>
+<rect x="348.00" y="512.00" width="37.36" height="19.00" fill="#325879"/>
+<text x="398.36" y="530.00" font-size="19" fill="#325879" font-weight="700" text-anchor="start">5.46%</text>
+<text x="1072.00" y="530.00" font-size="19" fill="#122D3D" font-weight="400" text-anchor="end">910,752 / 16,673,112</text>
+<text x="348.00" y="571.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">0%</text>
+<text x="519.00" y="571.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">25%</text>
+<text x="690.00" y="571.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">50%</text>
+<line x1="44.00" y1="584.00" x2="1076.00" y2="584.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="624.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">한 출발지에서라도 실제로 더 짧은 길이 있으면 1건이다. 교정 경험으로 나눈 집단은 무작위 배정하지 않았다.</text>
+</g></svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1008" viewBox="0 0 1120 1008" role="img" aria-labelledby="title desc">
+<title id="title">다수와 두 번 일치한 대안으로 바꿀 때의 손익</title>
+<desc id="desc">반반 환경의 손익은 새 응답 정확도 약 73.44%에서 바뀐다. 전환 조건 발생률이 4.8971%로 같아도 한 환경에서는 정답이 늘고 다른 환경에서는 줄어든다.</desc>
+<rect width="1120" height="1008" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif">
+<text x="46.0" y="43.0" font-size="17" fill="#006D68" font-weight="700" text-anchor="start">GYEOL-019     /     합성 모형의 기대 정답 수</text>
+<text x="46.0" y="94.0" font-size="34" fill="#132E3A" font-weight="700" text-anchor="start">두 번 다수와 일치하면 출처를 바꿔도 될까?</text>
+<text x="46.0" y="133.0" font-size="18" fill="#435E69" font-weight="400" text-anchor="start">추가 전환 규칙 − 일치 횟수 규칙     ·     다음 10만 문항당 기대 정답 수 차이     ·     양수면 전환이 유리</text>
+<line x1="46.0" y1="156.0" x2="1074.0" y2="156.0" stroke="#132E3A" stroke-width="2"/>
+<text x="46.0" y="197.0" font-size="22" fill="#132E3A" font-weight="700" text-anchor="start">1   대안 B의 복사율이 10%와 90%인 두 환경을 반씩 섞으면</text>
+<line x1="130.0" y1="523.0" x2="1000.0" y2="523.0" stroke="#CCD9DE" stroke-width="1"/>
+<text x="105.0" y="529.0" font-size="17" fill="#435E69" font-weight="400" text-anchor="end">−40</text>
+<line x1="130.0" y1="475.0" x2="1000.0" y2="475.0" stroke="#CCD9DE" stroke-width="1"/>
+<text x="105.0" y="481.0" font-size="17" fill="#435E69" font-weight="400" text-anchor="end">−20</text>
+<line x1="130.0" y1="427.0" x2="1000.0" y2="427.0" stroke="#435E69" stroke-width="2"/>
+<text x="105.0" y="433.0" font-size="17" fill="#435E69" font-weight="400" text-anchor="end">0</text>
+<line x1="130.0" y1="379.0" x2="1000.0" y2="379.0" stroke="#CCD9DE" stroke-width="1"/>
+<text x="105.0" y="385.0" font-size="17" fill="#435E69" font-weight="400" text-anchor="end">+20</text>
+<line x1="130.0" y1="331.0" x2="1000.0" y2="331.0" stroke="#CCD9DE" stroke-width="1"/>
+<text x="105.0" y="337.0" font-size="17" fill="#435E69" font-weight="400" text-anchor="end">+40</text>
+<line x1="130.0" y1="283.0" x2="1000.0" y2="283.0" stroke="#CCD9DE" stroke-width="1"/>
+<text x="105.0" y="289.0" font-size="17" fill="#435E69" font-weight="400" text-anchor="end">+60</text>
+<line x1="130.0" y1="235.0" x2="1000.0" y2="235.0" stroke="#CCD9DE" stroke-width="1"/>
+<text x="105.0" y="241.0" font-size="17" fill="#435E69" font-weight="400" text-anchor="end">+80</text>
+<line x1="130.0" y1="225.0" x2="130.0" y2="533.0" stroke="#CCD9DE" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="130.0" y="560.0" font-size="17" fill="#435E69" font-weight="400" text-anchor="middle">60%</text>
+<line x1="275.0" y1="225.0" x2="275.0" y2="533.0" stroke="#CCD9DE" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="275.0" y="560.0" font-size="17" fill="#435E69" font-weight="400" text-anchor="middle">65%</text>
+<line x1="420.0" y1="225.0" x2="420.0" y2="533.0" stroke="#CCD9DE" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="420.0" y="560.0" font-size="17" fill="#435E69" font-weight="400" text-anchor="middle">70%</text>
+<line x1="565.0" y1="225.0" x2="565.0" y2="533.0" stroke="#CCD9DE" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="565.0" y="560.0" font-size="17" fill="#435E69" font-weight="400" text-anchor="middle">75%</text>
+<line x1="710.0" y1="225.0" x2="710.0" y2="533.0" stroke="#CCD9DE" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="710.0" y="560.0" font-size="17" fill="#435E69" font-weight="400" text-anchor="middle">80%</text>
+<line x1="855.0" y1="225.0" x2="855.0" y2="533.0" stroke="#CCD9DE" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="855.0" y="560.0" font-size="17" fill="#435E69" font-weight="400" text-anchor="middle">85%</text>
+<line x1="1000.0" y1="225.0" x2="1000.0" y2="533.0" stroke="#CCD9DE" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="1000.0" y="560.0" font-size="17" fill="#435E69" font-weight="400" text-anchor="middle">90%</text>
+<polyline points="130.0,518.78 134.87,517.92 139.74,517.05 144.62,516.17 149.49,515.29 154.36,514.4 159.23,513.51 164.1,512.6 168.98,511.69 173.85,510.78 178.72,509.85 183.59,508.92 188.47,507.99 193.34,507.04 198.21,506.09 203.08,505.14 207.95,504.17 212.83,503.2 217.7,502.22 222.57,501.24 227.44,500.24 232.31,499.24 237.19,498.24 242.06,497.22 246.93,496.2 251.8,495.18 256.68,494.14 261.55,493.1 266.42,492.05 271.29,490.99 276.16,489.93 281.04,488.86 285.91,487.78 290.78,486.69 295.65,485.6 300.52,484.5 305.4,483.39 310.27,482.28 315.14,481.15 320.01,480.02 324.89,478.89 329.76,477.74 334.63,476.59 339.5,475.43 344.37,474.26 349.25,473.08 354.12,471.9 358.99,470.71 363.86,469.51 368.73,468.31 373.61,467.09 378.48,465.87 383.35,464.64 388.22,463.41 393.1,462.16 397.97,460.91 402.84,459.65 407.71,458.38 412.58,457.1 417.46,455.82 422.33,454.53 427.2,453.23 432.07,451.92 436.94,450.61 441.82,449.28 446.69,447.95 451.56,446.61 456.43,445.26 461.31,443.91 466.18,442.54 471.05,441.17 475.92,439.79 480.79,438.4 485.67,437.01 490.54,435.6 495.41,434.19 500.28,432.77 505.15,431.34 510.03,429.9 514.9,428.45 519.77,427.0" fill="none" stroke="#AF3C1F" stroke-width="4"/>
+<polyline points="519.77,427.0 525.77,425.2 531.78,423.38 537.78,421.55 543.78,419.71 549.79,417.85 555.79,415.99 561.79,414.11 567.79,412.21 573.8,410.3 579.8,408.38 585.8,406.45 591.81,404.51 597.81,402.55 603.81,400.57 609.81,398.59 615.82,396.59 621.82,394.58 627.82,392.55 633.83,390.51 639.83,388.46 645.83,386.39 651.83,384.31 657.84,382.22 663.84,380.11 669.84,377.99 675.85,375.85 681.85,373.7 687.85,371.54 693.85,369.37 699.86,367.18 705.86,364.97 711.86,362.75 717.87,360.52 723.87,358.28 729.87,356.02 735.87,353.74 741.88,351.45 747.88,349.15 753.88,346.83 759.89,344.5 765.89,342.15 771.89,339.79 777.89,337.42 783.9,335.03 789.9,332.63 795.9,330.21 801.91,327.78 807.91,325.33 813.91,322.87 819.91,320.39 825.92,317.9 831.92,315.39 837.92,312.87 843.93,310.33 849.93,307.78 855.93,305.22 861.93,302.63 867.94,300.04 873.94,297.43 879.94,294.8 885.95,292.16 891.95,289.5 897.95,286.83 903.95,284.14 909.96,281.44 915.96,278.72 921.96,275.99 927.97,273.24 933.97,270.47 939.97,267.69 945.97,264.9 951.98,262.09 957.98,259.26 963.98,256.42 969.99,253.56 975.99,250.68 981.99,247.79 987.99,244.89 994.0,241.97 1000.0,239.03" fill="none" stroke="#006D68" stroke-width="4"/>
+<circle cx="130.0" cy="518.78" r="5" fill="#AF3C1F" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="275.0" cy="490.18" r="5" fill="#AF3C1F" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="420.0" cy="455.15" r="8" fill="#AF3C1F" stroke="#FFFFFF" stroke-width="2"/>
+<text x="436.0" y="494.15" font-size="19" fill="#AF3C1F" font-weight="700" text-anchor="start">−11.73</text>
+<circle cx="565.0" cy="413.09" r="8" fill="#006D68" stroke="#FFFFFF" stroke-width="2"/>
+<text x="581.0" y="452.09" font-size="19" fill="#006D68" font-weight="700" text-anchor="start">+5.79</text>
+<circle cx="710.0" cy="363.44" r="8" fill="#006D68" stroke="#FFFFFF" stroke-width="2"/>
+<text x="726.0" y="402.44" font-size="19" fill="#006D68" font-weight="700" text-anchor="start">+26.48</text>
+<circle cx="855.0" cy="305.61" r="5" fill="#006D68" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="1000.0" cy="239.03" r="5" fill="#006D68" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="519.77" y1="287.0" x2="519.77" y2="420.0" stroke="#132E3A" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="519.77" cy="427.0" r="6" fill="#132E3A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="519.77" y="272.0" font-size="19" fill="#132E3A" font-weight="700" text-anchor="middle">손익 분기점 73.44%</text>
+<text x="565.0" y="601.0" font-size="19" fill="#132E3A" font-weight="700" text-anchor="middle">복사하지 않고 B가 새로 답할 때의 정확도</text>
+<line x1="46.0" y1="631.0" x2="1074.0" y2="631.0" stroke="#132E3A" stroke-width="2"/>
+<text x="46.0" y="676.0" font-size="22" fill="#132E3A" font-weight="700" text-anchor="start">2   전환 조건의 발생률이 같아도 손익은 반대가 된다</text>
+<text x="46.0" y="714.0" font-size="18" fill="#435E69" font-weight="400" text-anchor="start">두 환경 모두 전체 판단 기회의 4.8971%에서 추가 전환이 일어난다. 두 환경은 따로 평가했다.</text>
+<text x="50.0" y="761.0" font-size="17" fill="#435E69" font-weight="400" text-anchor="start">B 복사율</text>
+<text x="189.0" y="761.0" font-size="17" fill="#435E69" font-weight="400" text-anchor="start">새 응답 정확도</text>
+<line x1="400.0" y1="777.0" x2="400.0" y2="914.0" stroke="#CCD9DE" stroke-width="1"/>
+<text x="400.0" y="761.0" font-size="16" fill="#435E69" font-weight="400" text-anchor="middle">−100</text>
+<line x1="530.0" y1="777.0" x2="530.0" y2="914.0" stroke="#CCD9DE" stroke-width="1"/>
+<text x="530.0" y="761.0" font-size="16" fill="#435E69" font-weight="400" text-anchor="middle">−50</text>
+<line x1="660.0" y1="777.0" x2="660.0" y2="914.0" stroke="#435E69" stroke-width="2"/>
+<text x="660.0" y="761.0" font-size="16" fill="#435E69" font-weight="400" text-anchor="middle">0</text>
+<line x1="790.0" y1="777.0" x2="790.0" y2="914.0" stroke="#CCD9DE" stroke-width="1"/>
+<text x="790.0" y="761.0" font-size="16" fill="#435E69" font-weight="400" text-anchor="middle">+50</text>
+<line x1="920.0" y1="777.0" x2="920.0" y2="914.0" stroke="#CCD9DE" stroke-width="1"/>
+<text x="920.0" y="761.0" font-size="16" fill="#435E69" font-weight="400" text-anchor="middle">+100</text>
+<text x="50.0" y="819.0" font-size="21" fill="#132E3A" font-weight="700" text-anchor="start">10%</text>
+<text x="190.0" y="819.0" font-size="21" fill="#132E3A" font-weight="700" text-anchor="start">72.0763%</text>
+<line x1="660.0" y1="812.0" x2="928.54" y2="812.0" stroke="#006D68" stroke-width="16"/>
+<text x="1065.0" y="819.0" font-size="23" fill="#006D68" font-weight="700" text-anchor="end">+103.28</text>
+<text x="50.0" y="885.0" font-size="21" fill="#132E3A" font-weight="700" text-anchor="start">90%</text>
+<text x="190.0" y="885.0" font-size="21" fill="#132E3A" font-weight="700" text-anchor="start">84.7647%</text>
+<line x1="660.0" y1="878.0" x2="371.33" y2="878.0" stroke="#AF3C1F" stroke-width="16"/>
+<text x="1065.0" y="885.0" font-size="23" fill="#AF3C1F" font-weight="700" text-anchor="end">−111.03</text>
+<line x1="46.0" y1="932.0" x2="1074.0" y2="932.0" stroke="#CCD9DE" stroke-width="1"/>
+<text x="46.0" y="972.0" font-size="18" fill="#435E69" font-weight="400" text-anchor="start">전환 조건    양쪽 모두 기존 표와 두 번 일치하고, B는 두 번 모두 2대1 다수값을 고른 경우</text>
+</g></svg>

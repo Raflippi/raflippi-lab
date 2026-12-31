@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="648" viewBox="0 0 1120 648" role="img" aria-labelledby="t d">
+<title id="t">마지막 세 신호가 111이어도 두 행동이 모두 가능하다</title>
+<desc id="d">같은 길이의 입력 0111과 1111에서 마지막 행동이 서로 다르다.</desc>
+<rect width="1120" height="648" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–056    /    01     ·     같은 최근 경험</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">마지막 세 신호가 111이어도 두 행동이 모두 가능하다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">과제 0100010x에서 0은 행동을 0으로 되돌리고, 1은 직전 행동을 뒤집는다.</text>
+<text x="45.00" y="210.00" font-size="19" fill="#476070" font-weight="700" text-anchor="start">처음부터 받은 신호</text>
+<text x="312.00" y="210.00" font-size="19" fill="#476070" font-weight="700" text-anchor="start">초기</text>
+<text x="466.00" y="210.00" font-size="19" fill="#476070" font-weight="700" text-anchor="start">첫째</text>
+<text x="618.00" y="210.00" font-size="19" fill="#476070" font-weight="700" text-anchor="start">둘째</text>
+<text x="770.00" y="210.00" font-size="19" fill="#476070" font-weight="700" text-anchor="start">셋째</text>
+<text x="922.00" y="210.00" font-size="19" fill="#476070" font-weight="700" text-anchor="start">넷째</text>
+<text x="48.00" y="288.00" font-size="37" fill="#122D3D" font-weight="700" text-anchor="start">0111</text>
+<text x="48.00" y="325.00" font-size="20" fill="#006B60" font-weight="700" text-anchor="start">현재 행동  1</text>
+<rect x="278.00" y="240.00" width="132.00" height="109.00" fill="#EDF4F6"/>
+<text x="344.00" y="273.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">신호  -</text>
+<text x="344.00" y="319.00" font-size="33" fill="#AB3F1B" font-weight="700" text-anchor="middle">0</text>
+<rect x="430.00" y="240.00" width="132.00" height="109.00" fill="#EDF4F6"/>
+<text x="496.00" y="273.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">신호  0</text>
+<text x="496.00" y="319.00" font-size="33" fill="#AB3F1B" font-weight="700" text-anchor="middle">0</text>
+<rect x="582.00" y="240.00" width="132.00" height="109.00" fill="#EDF4F6"/>
+<text x="648.00" y="273.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">신호  1</text>
+<text x="648.00" y="319.00" font-size="33" fill="#006B60" font-weight="700" text-anchor="middle">1</text>
+<rect x="734.00" y="240.00" width="132.00" height="109.00" fill="#EDF4F6"/>
+<text x="800.00" y="273.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">신호  1</text>
+<text x="800.00" y="319.00" font-size="33" fill="#AB3F1B" font-weight="700" text-anchor="middle">0</text>
+<rect x="886.00" y="240.00" width="132.00" height="109.00" fill="#FEF1DD"/>
+<text x="952.00" y="273.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">신호  1</text>
+<text x="952.00" y="319.00" font-size="33" fill="#006B60" font-weight="700" text-anchor="middle">1</text>
+<text x="48.00" y="419.00" font-size="37" fill="#122D3D" font-weight="700" text-anchor="start">1111</text>
+<text x="48.00" y="456.00" font-size="20" fill="#AB3F1B" font-weight="700" text-anchor="start">현재 행동  0</text>
+<rect x="278.00" y="371.00" width="132.00" height="109.00" fill="#EDF4F6"/>
+<text x="344.00" y="404.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">신호  -</text>
+<text x="344.00" y="450.00" font-size="33" fill="#AB3F1B" font-weight="700" text-anchor="middle">0</text>
+<rect x="430.00" y="371.00" width="132.00" height="109.00" fill="#EDF4F6"/>
+<text x="496.00" y="404.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">신호  1</text>
+<text x="496.00" y="450.00" font-size="33" fill="#006B60" font-weight="700" text-anchor="middle">1</text>
+<rect x="582.00" y="371.00" width="132.00" height="109.00" fill="#EDF4F6"/>
+<text x="648.00" y="404.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">신호  1</text>
+<text x="648.00" y="450.00" font-size="33" fill="#AB3F1B" font-weight="700" text-anchor="middle">0</text>
+<rect x="734.00" y="371.00" width="132.00" height="109.00" fill="#EDF4F6"/>
+<text x="800.00" y="404.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">신호  1</text>
+<text x="800.00" y="450.00" font-size="33" fill="#006B60" font-weight="700" text-anchor="middle">1</text>
+<rect x="886.00" y="371.00" width="132.00" height="109.00" fill="#FEF1DD"/>
+<text x="952.00" y="404.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">신호  1</text>
+<text x="952.00" y="450.00" font-size="33" fill="#AB3F1B" font-weight="700" text-anchor="middle">0</text>
+<text x="48.00" y="537.00" font-size="19" fill="#122D3D" font-weight="400" text-anchor="start">마지막 요구가 자유이므로 두 행동이 모두 맞는다. 이 이력의 상태를 하나로 고정하면 3개가 필요하다.</text>
+<line x1="44.00" y1="569.00" x2="1076.00" y2="569.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="609.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">큰 숫자는 내부 상태가 출력하는 행동이다. 행동을 상태 이름으로 쓰면 두 상태만으로 계속 동작한다.</text>
+</g></svg>

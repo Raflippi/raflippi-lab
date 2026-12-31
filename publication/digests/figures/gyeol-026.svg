@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="827" viewBox="0 0 1120 827" role="img" aria-labelledby="t d">
+<title id="t">표차를 무시하면 쓰지 않은 기억도 이득처럼 보인다</title>
+<desc id="d">표차를 모두 0으로 가정하면 같은 빈도의 오류를 넣은 두 후보가 모두 이득처럼 보인다. 표차를 나눠 보정하면 최악 후보는 손해, 최선 후보는 이득이다.</desc>
+<rect width="1120" height="827" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–026    /    01     ·     정답 없는 평가    /    환경 유지 확률 98%</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">표차를 무시하면 쓰지 않은 기억도 이득처럼 보인다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">과거 응답을 쓰지 않는 기준 대비 정답 수의 변화  ·  합성 312문항의 기대값을 100만 문항 기준으로 환산</text>
+<circle cx="54.00" cy="207.00" r="7" fill="#AB3F1B"/>
+<text x="74.00" y="214.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">모든 표차를 0으로 가정</text>
+<circle cx="373.00" cy="207.00" r="7" fill="#006B60"/>
+<text x="393.00" y="214.00" font-size="19" fill="#122D3D" font-weight="700" text-anchor="start">실제 표차로 보정한 기대값</text>
+<line x1="311.00" y1="284.00" x2="311.00" y2="646.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="311.00" y="266.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">−0.1</text>
+<line x1="440.00" y1="284.00" x2="440.00" y2="646.00" stroke="#476070" stroke-width="2" stroke-dasharray="none"/>
+<text x="440.00" y="266.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">0개</text>
+<line x1="569.00" y1="284.00" x2="569.00" y2="646.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="569.00" y="266.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">+0.1</text>
+<line x1="698.00" y1="284.00" x2="698.00" y2="646.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="698.00" y="266.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">+0.2</text>
+<line x1="827.00" y1="284.00" x2="827.00" y2="646.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="827.00" y="266.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">+0.3</text>
+<line x1="956.00" y1="284.00" x2="956.00" y2="646.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="956.00" y="266.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">+0.4</text>
+<text x="44.00" y="340.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">기억 미사용</text>
+<line x1="440.00" y1="334.00" x2="606.01" y2="334.00" stroke="#B0BDC4" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="440.00" cy="334.00" r="7" fill="#006B60"/>
+<text x="423.00" y="340.00" font-size="19" fill="#006B60" font-weight="700" text-anchor="end">0</text>
+<circle cx="606.01" cy="334.00" r="7" fill="#AB3F1B"/>
+<text x="623.01" y="340.00" font-size="19" fill="#AB3F1B" font-weight="700" text-anchor="start">+0.129</text>
+<text x="44.00" y="428.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">불리한 오류 배정</text>
+<line x1="353.31" y1="422.00" x2="678.90" y2="422.00" stroke="#B0BDC4" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="353.31" cy="422.00" r="7" fill="#006B60"/>
+<text x="336.31" y="428.00" font-size="19" fill="#006B60" font-weight="700" text-anchor="end">−0.067</text>
+<circle cx="678.90" cy="422.00" r="7" fill="#AB3F1B"/>
+<text x="695.90" y="428.00" font-size="19" fill="#AB3F1B" font-weight="700" text-anchor="start">+0.185</text>
+<text x="44.00" y="516.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">균일 오류 배정</text>
+<line x1="430.76" y1="510.00" x2="756.32" y2="510.00" stroke="#B0BDC4" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="430.76" cy="510.00" r="7" fill="#006B60"/>
+<text x="413.76" y="516.00" font-size="19" fill="#006B60" font-weight="700" text-anchor="end">−0.007</text>
+<circle cx="756.32" cy="510.00" r="7" fill="#AB3F1B"/>
+<text x="773.32" y="516.00" font-size="19" fill="#AB3F1B" font-weight="700" text-anchor="start">+0.245</text>
+<text x="44.00" y="604.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">유리한 오류 배정</text>
+<line x1="522.83" y1="598.00" x2="848.37" y2="598.00" stroke="#B0BDC4" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="522.83" cy="598.00" r="7" fill="#006B60"/>
+<text x="505.83" y="604.00" font-size="19" fill="#006B60" font-weight="700" text-anchor="end">+0.064</text>
+<circle cx="848.37" cy="598.00" r="7" fill="#AB3F1B"/>
+<text x="865.37" y="604.00" font-size="19" fill="#AB3F1B" font-weight="700" text-anchor="start">+0.317</text>
+<line x1="44.00" y1="668.00" x2="1076.00" y2="668.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="721.00" font-size="23" fill="#122D3D" font-weight="700" text-anchor="start">표차별로 보정한 세 방식은 55개 조건에서 실제 기대 손익과 일치했다.</text>
+<text x="44.00" y="768.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">표차는 추가 응답을 받기 전 1위와 2위의 득표 수 차이다. 아래 세 후보는 누락과 오경보가 각각 10%다.</text>
+<text x="44.00" y="801.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">정답을 직접 보지 않아도 되지만, 출처가 얼마나 자주 의견을 달리하고 정답을 맞히는지 미리 알아야 한다.</text>
+</g></svg>

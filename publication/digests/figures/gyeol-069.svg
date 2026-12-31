@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="670" viewBox="0 0 1120 670" role="img" aria-labelledby="t d">
+<title id="t">한 번 더 시험할 수 있으면 최대 실패를 4회에서 3회로 줄일 수 있다</title>
+<desc id="d">최소 시험 계획은 7회와 실패 4회다. 실패를 최대 3회로 제한하려면 시험을 8회 허용해야 한다.</desc>
+<rect width="1120" height="670" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–069    /    01     ·     시험과 실패의 교환</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">한 번 더 시험할 수 있으면 최대 실패를 4회에서 3회로 줄일 수 있다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">다른 구성원 3명과 X  ·  147개 규칙 전수  ·  오류와 보류를 모두 없애는 두 계획</text>
+<text x="45.00" y="243.00" font-size="23" fill="#325879" font-weight="700" text-anchor="start">시험 수 최소</text>
+<text x="45.00" y="283.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">첫 시험은 A와 B</text>
+<rect x="440.00" y="221.00" width="50.00" height="27.00" fill="#325879"/>
+<rect x="501.00" y="221.00" width="50.00" height="27.00" fill="#325879"/>
+<rect x="562.00" y="221.00" width="50.00" height="27.00" fill="#325879"/>
+<rect x="623.00" y="221.00" width="50.00" height="27.00" fill="#325879"/>
+<rect x="684.00" y="221.00" width="50.00" height="27.00" fill="#325879"/>
+<rect x="745.00" y="221.00" width="50.00" height="27.00" fill="#325879"/>
+<rect x="806.00" y="221.00" width="50.00" height="27.00" fill="#325879"/>
+<rect x="867.00" y="221.00" width="50.00" height="27.00" fill="#EDF4F6"/>
+<text x="298.00" y="243.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">최대 시험</text>
+<text x="1050.00" y="243.00" font-size="23" fill="#325879" font-weight="600" text-anchor="end">7회</text>
+<rect x="440.00" y="273.00" width="50.00" height="27.00" fill="#AB3F1B"/>
+<rect x="501.00" y="273.00" width="50.00" height="27.00" fill="#AB3F1B"/>
+<rect x="562.00" y="273.00" width="50.00" height="27.00" fill="#AB3F1B"/>
+<rect x="623.00" y="273.00" width="50.00" height="27.00" fill="#AB3F1B"/>
+<rect x="684.00" y="273.00" width="50.00" height="27.00" fill="#EDF4F6"/>
+<rect x="745.00" y="273.00" width="50.00" height="27.00" fill="#EDF4F6"/>
+<rect x="806.00" y="273.00" width="50.00" height="27.00" fill="#EDF4F6"/>
+<rect x="867.00" y="273.00" width="50.00" height="27.00" fill="#EDF4F6"/>
+<text x="298.00" y="295.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">최대 실패</text>
+<text x="1050.00" y="295.00" font-size="23" fill="#AB3F1B" font-weight="600" text-anchor="end">4회</text>
+<line x1="44.00" y1="333.00" x2="1076.00" y2="333.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="45.00" y="406.00" font-size="23" fill="#006B60" font-weight="700" text-anchor="start">실패 수 최소</text>
+<text x="45.00" y="446.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">첫 시험은 A와 B와 X</text>
+<rect x="440.00" y="384.00" width="50.00" height="27.00" fill="#006B60"/>
+<rect x="501.00" y="384.00" width="50.00" height="27.00" fill="#006B60"/>
+<rect x="562.00" y="384.00" width="50.00" height="27.00" fill="#006B60"/>
+<rect x="623.00" y="384.00" width="50.00" height="27.00" fill="#006B60"/>
+<rect x="684.00" y="384.00" width="50.00" height="27.00" fill="#006B60"/>
+<rect x="745.00" y="384.00" width="50.00" height="27.00" fill="#006B60"/>
+<rect x="806.00" y="384.00" width="50.00" height="27.00" fill="#006B60"/>
+<rect x="867.00" y="384.00" width="50.00" height="27.00" fill="#006B60"/>
+<text x="298.00" y="406.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">최대 시험</text>
+<text x="1050.00" y="406.00" font-size="23" fill="#006B60" font-weight="600" text-anchor="end">8회</text>
+<rect x="440.00" y="436.00" width="50.00" height="27.00" fill="#AB3F1B"/>
+<rect x="501.00" y="436.00" width="50.00" height="27.00" fill="#AB3F1B"/>
+<rect x="562.00" y="436.00" width="50.00" height="27.00" fill="#AB3F1B"/>
+<rect x="623.00" y="436.00" width="50.00" height="27.00" fill="#EDF4F6"/>
+<rect x="684.00" y="436.00" width="50.00" height="27.00" fill="#EDF4F6"/>
+<rect x="745.00" y="436.00" width="50.00" height="27.00" fill="#EDF4F6"/>
+<rect x="806.00" y="436.00" width="50.00" height="27.00" fill="#EDF4F6"/>
+<rect x="867.00" y="436.00" width="50.00" height="27.00" fill="#EDF4F6"/>
+<text x="298.00" y="458.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">최대 실패</text>
+<text x="1050.00" y="458.00" font-size="23" fill="#AB3F1B" font-weight="600" text-anchor="end">3회</text>
+<line x1="44.00" y1="496.00" x2="1076.00" y2="496.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="45.00" y="554.00" font-size="20" fill="#122D3D" font-weight="600" text-anchor="start">첫 시험에 고를 수 있는 두 사람은 AB, AC, BC 중 어느 쌍이든 같다.</text>
+<line x1="44.00" y1="584.00" x2="1076.00" y2="584.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="624.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">각 줄은 모든 규칙에서 넘지 않는 한도다. 두 최댓값이 같은 사례에서 나타날 필요는 없다.</text>
+</g></svg>

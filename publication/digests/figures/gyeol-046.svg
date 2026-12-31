@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="567" viewBox="0 0 1120 567" role="img" aria-labelledby="t d">
+<title id="t">일찍 멈출 수 있게 하자 8,808개 표가 더 풀렸다</title>
+<desc id="d">고정 순서와 길이로는 19,800개, 조기 종료와 적응형으로는 각각 28,608개였다.</desc>
+<rect width="1120" height="567" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–046    /    01     ·     세 상태  /  검사 절차</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">일찍 멈출 수 있게 하자 8,808개 표가 더 풀렸다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">처음의 기능을 정확히 판단하고 끝에도 같은 값을 남긴 규칙표 수   ·   전체 34,992개</text>
+<text x="44.00" y="211.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">A 한 번</text>
+<rect x="308.00" y="192.00" width="485.00" height="20.00" fill="#EDF4F6"/>
+<rect x="308.00" y="192.00" width="71.85" height="20.00" fill="#325879"/>
+<text x="930.00" y="211.00" font-size="21" fill="#325879" font-weight="700" text-anchor="end">5,184</text>
+<text x="1074.00" y="211.00" font-size="21" fill="#325879" font-weight="700" text-anchor="end">14.81%</text>
+<text x="44.00" y="276.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">순서와 길이 고정</text>
+<rect x="308.00" y="257.00" width="485.00" height="20.00" fill="#EDF4F6"/>
+<rect x="308.00" y="257.00" width="274.43" height="20.00" fill="#325879"/>
+<text x="930.00" y="276.00" font-size="21" fill="#325879" font-weight="700" text-anchor="end">19,800</text>
+<text x="1074.00" y="276.00" font-size="21" fill="#325879" font-weight="700" text-anchor="end">56.58%</text>
+<text x="44.00" y="341.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">순서 고정, 조기 종료</text>
+<rect x="308.00" y="322.00" width="485.00" height="20.00" fill="#EDF4F6"/>
+<rect x="308.00" y="322.00" width="396.52" height="20.00" fill="#006B60"/>
+<text x="930.00" y="341.00" font-size="21" fill="#006B60" font-weight="700" text-anchor="end">28,608</text>
+<text x="1074.00" y="341.00" font-size="21" fill="#006B60" font-weight="700" text-anchor="end">81.76%</text>
+<text x="44.00" y="406.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">다음 버튼도 선택</text>
+<rect x="308.00" y="387.00" width="485.00" height="20.00" fill="#EDF4F6"/>
+<rect x="308.00" y="387.00" width="396.52" height="20.00" fill="#006B60"/>
+<text x="930.00" y="406.00" font-size="21" fill="#006B60" font-weight="700" text-anchor="end">28,608</text>
+<text x="1074.00" y="406.00" font-size="21" fill="#006B60" font-weight="700" text-anchor="end">81.76%</text>
+<rect x="44.00" y="443.00" width="1032.00" height="76.00" fill="#FEF1DD"/>
+<text x="66.00" y="490.00" font-size="21" fill="#AB3F1B" font-weight="700" text-anchor="start">다음 버튼을 바꾸면 1,680개 표에서 가장 긴 검사 경로가 한 단계 짧아졌다.</text>
+</g></svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 704" width="1080" height="704" role="img" aria-labelledby="title desc">
+<title id="title">같은 두 문항을 물었을 때 다음 정답 수 변화</title>
+<desc id="desc">공통 배정에서 분리 배정을 뺀 모형 기댓값. 음수는 분리 배정, 양수는 공통 배정이 유리하다. 10%와 90%를 반씩 섞으면 동률을 푸는 방식에 따라 부호가 바뀐다.</desc>
+<rect width="1080" height="704" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif">
+<text x="38" y="40" font-size="16" fill="#006F72" font-weight="700" text-anchor="start">GYEOL-017     /     합성 모형의 기댓값</text>
+<text x="38" y="88" font-size="32" fill="#132E38" font-weight="700" text-anchor="start">같은 두 문항을 물으면 다음 판단이 나아질까?</text>
+<text x="38" y="125" font-size="19" fill="#465F68" font-weight="400" text-anchor="start">공통 배정 − 분리 배정   ·   다음 10만 문항당 기대 정답 수 차이   ·   A의 복사율은 50%로 고정</text>
+<line x1="38" y1="150" x2="1042" y2="150" stroke="#132E38" stroke-width="2"/>
+<text x="40" y="190" font-size="18" fill="#132E38" font-weight="700" text-anchor="start">B의 복사율</text>
+<text x="261" y="190" font-size="16" fill="#465F68" font-weight="400" text-anchor="start">← 분리 유리</text>
+<text x="777" y="190" font-size="16" fill="#465F68" font-weight="400" text-anchor="end">공통 유리 →</text>
+<circle cx="810" cy="183" r="7" fill="#AB431E"/>
+<text x="826" y="190" font-size="17" fill="#AB431E" font-weight="700" text-anchor="start">A 유지</text>
+<rect x="919" y="177" width="12" height="12" fill="#006F72"/>
+<text x="941" y="190" font-size="17" fill="#006F72" font-weight="700" text-anchor="start">균등 추첨</text>
+<rect x="38" y="475" width="1004" height="84" rx="9" fill="#EDF5F4"/>
+<line x1="321" y1="210" x2="321" y2="559" stroke="#D6E2E4" stroke-width="1"/>
+<text x="321" y="585" font-size="16" fill="#465F68" font-weight="400" text-anchor="middle">−30</text>
+<line x1="441" y1="210" x2="441" y2="559" stroke="#D6E2E4" stroke-width="1"/>
+<text x="441" y="585" font-size="16" fill="#465F68" font-weight="400" text-anchor="middle">−20</text>
+<line x1="561" y1="210" x2="561" y2="559" stroke="#D6E2E4" stroke-width="1"/>
+<text x="561" y="585" font-size="16" fill="#465F68" font-weight="400" text-anchor="middle">−10</text>
+<line x1="681" y1="210" x2="681" y2="559" stroke="#465F68" stroke-width="2"/>
+<text x="681" y="585" font-size="16" fill="#465F68" font-weight="400" text-anchor="middle">0</text>
+<line x1="741" y1="210" x2="741" y2="559" stroke="#D6E2E4" stroke-width="1"/>
+<text x="741" y="585" font-size="16" fill="#465F68" font-weight="400" text-anchor="middle">+5</text>
+<text x="50" y="254" font-size="20" fill="#132E38" font-weight="700" text-anchor="start">10%</text>
+<line x1="40" y1="292" x2="1040" y2="292" stroke="#D6E2E4" stroke-width="1"/>
+<line x1="681" y1="237" x2="303.664" y2="237" stroke="#AB431E" stroke-width="3"/>
+<circle cx="303.664" cy="237" r="7" fill="#AB431E"/>
+<text x="890" y="254" font-size="20" fill="#AB431E" font-weight="700" text-anchor="end">−31.44</text>
+<line x1="681" y1="257" x2="711.749" y2="257" stroke="#006F72" stroke-width="3"/>
+<rect x="705.749" y="251" width="12" height="12" fill="#006F72"/>
+<text x="1020" y="254" font-size="20" fill="#006F72" font-weight="700" text-anchor="end">+2.56</text>
+<text x="50" y="344" font-size="20" fill="#132E38" font-weight="700" text-anchor="start">50%</text>
+<line x1="40" y1="382" x2="1040" y2="382" stroke="#D6E2E4" stroke-width="1"/>
+<line x1="681" y1="327" x2="681.0" y2="327" stroke="#AB431E" stroke-width="3"/>
+<circle cx="681.0" cy="327" r="7" fill="#AB431E"/>
+<text x="890" y="344" font-size="20" fill="#AB431E" font-weight="700" text-anchor="end">0.00</text>
+<line x1="681" y1="347" x2="681.0" y2="347" stroke="#006F72" stroke-width="3"/>
+<rect x="675.0" y="341" width="12" height="12" fill="#006F72"/>
+<text x="1020" y="344" font-size="20" fill="#006F72" font-weight="700" text-anchor="end">0.00</text>
+<text x="50" y="434" font-size="20" fill="#132E38" font-weight="700" text-anchor="start">90%</text>
+<line x1="40" y1="472" x2="1040" y2="472" stroke="#D6E2E4" stroke-width="1"/>
+<line x1="681" y1="417" x2="744.321" y2="417" stroke="#AB431E" stroke-width="3"/>
+<circle cx="744.321" cy="417" r="7" fill="#AB431E"/>
+<text x="890" y="434" font-size="20" fill="#AB431E" font-weight="700" text-anchor="end">+5.28</text>
+<line x1="681" y1="437" x2="684.417" y2="437" stroke="#006F72" stroke-width="3"/>
+<rect x="678.417" y="431" width="12" height="12" fill="#006F72"/>
+<text x="1020" y="434" font-size="20" fill="#006F72" font-weight="700" text-anchor="end">+0.28</text>
+<text x="50" y="524" font-size="20" fill="#132E38" font-weight="700" text-anchor="start">10%와 90% 반씩</text>
+<line x1="681" y1="507" x2="523.993" y2="507" stroke="#AB431E" stroke-width="3"/>
+<circle cx="523.993" cy="507" r="7" fill="#AB431E"/>
+<text x="890" y="524" font-size="20" fill="#AB431E" font-weight="700" text-anchor="end">−13.08</text>
+<line x1="681" y1="527" x2="698.083" y2="527" stroke="#006F72" stroke-width="3"/>
+<rect x="692.083" y="521" width="12" height="12" fill="#006F72"/>
+<text x="1020" y="524" font-size="20" fill="#006F72" font-weight="700" text-anchor="end">+1.42</text>
+<line x1="38" y1="608" x2="1042" y2="608" stroke="#D6E2E4" stroke-width="1"/>
+<text x="40" y="643" font-size="17" fill="#132E38" font-weight="700" text-anchor="start">비교 방식</text>
+<text x="152" y="643" font-size="17" fill="#465F68" font-weight="400" text-anchor="start">각 출처에 두 번씩 묻고, 일치 횟수가 같을 때만 A 유지와 균등 추첨을 비교했다.</text>
+<text x="40" y="675" font-size="17" fill="#132E38" font-weight="700" text-anchor="start">현재 비용</text>
+<text x="152" y="675" font-size="16" fill="#465F68" font-weight="400" text-anchor="start">반반 조건에서 질문을 배정한 라운드의 차이는 10만 문항당 −831.22건이다. 위 그래프는 다음 라운드만 담았다.</text>
+</g></svg>

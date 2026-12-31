@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="845" viewBox="0 0 1120 845" role="img" aria-labelledby="t d">
+<title id="t">같았던 선택 확률이 70%와 30%로 갈라졌다</title>
+<desc id="d">0 네 개 뒤 1 네 개를 본 A와 그 반대인 B가 같은 경험을 받는다. 아래는 균등한 70가지 과거 전체의 비교다.</desc>
+<rect width="1120" height="845" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–032    /    01     ·     행동 차이의 재등장</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">같았던 선택 확률이 70%와 30%로 갈라졌다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">두 학습자는 처음에 1을 네 번씩 봤다. 이후 같은 1·1·0·0을 받으면 앞의 네 자리가 밀려난다.</text>
+<rect x="44.00" y="175.00" width="1032.00" height="202.00" fill="#EDF4F6"/>
+<text x="83.00" y="213.00" font-size="18" fill="#476070" font-weight="700" text-anchor="start">기억 순서</text>
+<text x="254.00" y="213.00" font-size="18" fill="#476070" font-weight="700" text-anchor="middle">이전 직후</text>
+<text x="650.00" y="213.00" font-size="18" fill="#476070" font-weight="700" text-anchor="middle">네 번 갱신 뒤</text>
+<text x="1000.00" y="213.00" font-size="18" fill="#476070" font-weight="700" text-anchor="end">1 선택</text>
+<text x="92.00" y="271.00" font-size="24" fill="#122D3D" font-weight="700" text-anchor="start">A</text>
+<rect x="166.00" y="240.00" width="31.00" height="40.00" fill="#FFFFFF"/>
+<text x="181.50" y="269.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<rect x="202.00" y="240.00" width="31.00" height="40.00" fill="#FFFFFF"/>
+<text x="217.50" y="269.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<rect x="238.00" y="240.00" width="31.00" height="40.00" fill="#FFFFFF"/>
+<text x="253.50" y="269.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<rect x="274.00" y="240.00" width="31.00" height="40.00" fill="#FFFFFF"/>
+<text x="289.50" y="269.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<rect x="310.00" y="240.00" width="31.00" height="40.00" fill="#006B60"/>
+<text x="325.50" y="269.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="346.00" y="240.00" width="31.00" height="40.00" fill="#006B60"/>
+<text x="361.50" y="269.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="382.00" y="240.00" width="31.00" height="40.00" fill="#006B60"/>
+<text x="397.50" y="269.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="418.00" y="240.00" width="31.00" height="40.00" fill="#006B60"/>
+<text x="433.50" y="269.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="557.00" y="240.00" width="31.00" height="40.00" fill="#006B60"/>
+<text x="572.50" y="269.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="593.00" y="240.00" width="31.00" height="40.00" fill="#006B60"/>
+<text x="608.50" y="269.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="629.00" y="240.00" width="31.00" height="40.00" fill="#006B60"/>
+<text x="644.50" y="269.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="665.00" y="240.00" width="31.00" height="40.00" fill="#006B60"/>
+<text x="680.50" y="269.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="701.00" y="240.00" width="31.00" height="40.00" fill="#325879"/>
+<text x="716.50" y="269.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="737.00" y="240.00" width="31.00" height="40.00" fill="#325879"/>
+<text x="752.50" y="269.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="773.00" y="240.00" width="31.00" height="40.00" fill="#325879"/>
+<text x="788.50" y="269.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">0</text>
+<rect x="809.00" y="240.00" width="31.00" height="40.00" fill="#325879"/>
+<text x="824.50" y="269.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">0</text>
+<text x="491.00" y="269.00" font-size="19" fill="#476070" font-weight="700" text-anchor="middle">50%</text>
+<text x="1000.00" y="270.00" font-size="29" fill="#006B60" font-weight="700" text-anchor="end">70%</text>
+<text x="92.00" y="338.00" font-size="24" fill="#122D3D" font-weight="700" text-anchor="start">B</text>
+<rect x="166.00" y="307.00" width="31.00" height="40.00" fill="#006B60"/>
+<text x="181.50" y="336.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="202.00" y="307.00" width="31.00" height="40.00" fill="#006B60"/>
+<text x="217.50" y="336.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="238.00" y="307.00" width="31.00" height="40.00" fill="#006B60"/>
+<text x="253.50" y="336.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="274.00" y="307.00" width="31.00" height="40.00" fill="#006B60"/>
+<text x="289.50" y="336.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="310.00" y="307.00" width="31.00" height="40.00" fill="#FFFFFF"/>
+<text x="325.50" y="336.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<rect x="346.00" y="307.00" width="31.00" height="40.00" fill="#FFFFFF"/>
+<text x="361.50" y="336.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<rect x="382.00" y="307.00" width="31.00" height="40.00" fill="#FFFFFF"/>
+<text x="397.50" y="336.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<rect x="418.00" y="307.00" width="31.00" height="40.00" fill="#FFFFFF"/>
+<text x="433.50" y="336.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<rect x="557.00" y="307.00" width="31.00" height="40.00" fill="#FFFFFF"/>
+<text x="572.50" y="336.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<rect x="593.00" y="307.00" width="31.00" height="40.00" fill="#FFFFFF"/>
+<text x="608.50" y="336.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<rect x="629.00" y="307.00" width="31.00" height="40.00" fill="#FFFFFF"/>
+<text x="644.50" y="336.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<rect x="665.00" y="307.00" width="31.00" height="40.00" fill="#FFFFFF"/>
+<text x="680.50" y="336.00" font-size="20" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<rect x="701.00" y="307.00" width="31.00" height="40.00" fill="#325879"/>
+<text x="716.50" y="336.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="737.00" y="307.00" width="31.00" height="40.00" fill="#325879"/>
+<text x="752.50" y="336.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="773.00" y="307.00" width="31.00" height="40.00" fill="#325879"/>
+<text x="788.50" y="336.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">0</text>
+<rect x="809.00" y="307.00" width="31.00" height="40.00" fill="#325879"/>
+<text x="824.50" y="336.00" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="middle">0</text>
+<text x="491.00" y="336.00" font-size="19" fill="#476070" font-weight="700" text-anchor="middle">50%</text>
+<text x="1000.00" y="337.00" font-size="29" fill="#AB3F1B" font-weight="700" text-anchor="end">30%</text>
+<text x="44.00" y="435.00" font-size="24" fill="#122D3D" font-weight="700" text-anchor="start">자기 기억을 옮겼을 때 더 일치한 정도</text>
+<text x="44.00" y="472.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">1이 네 개인 순서 70가지 전체  ·  자기 이식본과의 일치율 − 무관한 이식본과의 일치율 (%p)</text>
+<line x1="110.00" y1="712.00" x2="884.00" y2="712.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="89.00" y="718.00" font-size="17" fill="#476070" font-weight="400" text-anchor="end">0.0</text>
+<line x1="110.00" y1="634.50" x2="884.00" y2="634.50" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="89.00" y="640.50" font-size="17" fill="#476070" font-weight="400" text-anchor="end">0.5</text>
+<line x1="110.00" y1="557.00" x2="884.00" y2="557.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="89.00" y="563.00" font-size="17" fill="#476070" font-weight="400" text-anchor="end">1.0</text>
+<line x1="113.00" y1="712.00" x2="209.00" y2="634.50" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="209.00" y1="634.50" x2="305.00" y2="579.14" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="305.00" y1="579.14" x2="401.00" y2="545.93" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="401.00" y1="545.93" x2="497.00" y2="534.86" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="497.00" y1="534.86" x2="593.00" y2="545.93" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="593.00" y1="545.93" x2="689.00" y2="579.14" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="689.00" y1="579.14" x2="785.00" y2="634.50" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="785.00" y1="634.50" x2="881.00" y2="712.00" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="113.00" cy="712.00" r="7" fill="#006B60"/>
+<circle cx="209.00" cy="634.50" r="7" fill="#006B60"/>
+<circle cx="305.00" cy="579.14" r="7" fill="#006B60"/>
+<circle cx="401.00" cy="545.93" r="7" fill="#006B60"/>
+<circle cx="497.00" cy="534.86" r="7" fill="#006B60"/>
+<circle cx="593.00" cy="545.93" r="7" fill="#006B60"/>
+<circle cx="689.00" cy="579.14" r="7" fill="#006B60"/>
+<circle cx="785.00" cy="634.50" r="7" fill="#006B60"/>
+<circle cx="881.00" cy="712.00" r="7" fill="#006B60"/>
+<text x="497.00" y="517.86" font-size="20" fill="#006B60" font-weight="700" text-anchor="middle">1.143</text>
+<text x="922.00" y="568.00" font-size="20" fill="#006B60" font-weight="700" text-anchor="start">순서 유지</text>
+<line x1="701.00" y1="577.14" x2="904.00" y2="560.00" stroke="#006B60" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="113.00" y1="712.00" x2="209.00" y2="712.00" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="10 5"/>
+<line x1="209.00" y1="712.00" x2="305.00" y2="712.00" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="10 5"/>
+<line x1="305.00" y1="712.00" x2="401.00" y2="712.00" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="10 5"/>
+<line x1="401.00" y1="712.00" x2="497.00" y2="712.00" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="10 5"/>
+<line x1="497.00" y1="712.00" x2="593.00" y2="712.00" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="10 5"/>
+<line x1="593.00" y1="712.00" x2="689.00" y2="712.00" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="10 5"/>
+<line x1="689.00" y1="712.00" x2="785.00" y2="712.00" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="10 5"/>
+<line x1="785.00" y1="712.00" x2="881.00" y2="712.00" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="10 5"/>
+<text x="922.00" y="718.00" font-size="20" fill="#AB3F1B" font-weight="700" text-anchor="start">합계만</text>
+<text x="113.00" y="750.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">0</text>
+<text x="209.00" y="750.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">1</text>
+<text x="305.00" y="750.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">2</text>
+<text x="401.00" y="750.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">3</text>
+<text x="497.00" y="750.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">4</text>
+<text x="593.00" y="750.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">5</text>
+<text x="689.00" y="750.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">6</text>
+<text x="785.00" y="750.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">7</text>
+<text x="881.00" y="750.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">8</text>
+<text x="44.00" y="806.00" font-size="18" fill="#122D3D" font-weight="400" text-anchor="start">가로축은 이식 뒤 받은 새 표시의 수다. 8번 뒤에는 과거 표시가 모두 사라진다.</text>
+</g></svg>

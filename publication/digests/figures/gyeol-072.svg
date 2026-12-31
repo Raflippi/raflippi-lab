@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="654" viewBox="0 0 1120 654" role="img" aria-labelledby="t d">
+<title id="t">오답이 두 개 줄어도 예전 답을 기억했다고 볼 수 없다</title>
+<desc id="d">한 번만 듣고 복사해도 두 번 들어야 하는 경우보다 오답이 둘 줄었다. 두 조건 모두 전 과제 기록은 없다.</desc>
+<rect width="1120" height="654" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–072    /    01     ·     다시 배우기</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">오답이 두 개 줄어도 예전 답을 기억했다고 볼 수 없다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">같은 네 그림을 세 바퀴 연습할 때의 평균 오답 수  ·  가르치기 전에는 모두 네 문제 중 두 개를 틀린다</text>
+<rect x="319.00" y="188.00" width="22.00" height="15.00" fill="#006B60"/>
+<text x="354.00" y="204.00" font-size="18" fill="#006B60" font-weight="600" text-anchor="start">첫 바퀴</text>
+<rect x="510.00" y="188.00" width="22.00" height="15.00" fill="#325879"/>
+<text x="545.00" y="204.00" font-size="18" fill="#325879" font-weight="600" text-anchor="start">둘째 바퀴</text>
+<text x="1070.00" y="205.00" font-size="18" fill="#476070" font-weight="600" text-anchor="end">세 바퀴 합계</text>
+<text x="44.00" y="273.00" font-size="20" fill="#122D3D" font-weight="600" text-anchor="start">기록 없음 · 두 번 듣기</text>
+<rect x="318.00" y="253.00" width="590.00" height="28.00" fill="#EDF4F6"/>
+<rect x="318.00" y="253.00" width="295.00" height="28.00" fill="#006B60"/>
+<rect x="613.00" y="253.00" width="295.00" height="28.00" fill="#325879"/>
+<text x="1066.00" y="276.00" font-size="24" fill="#122D3D" font-weight="600" text-anchor="end">4.0개</text>
+<text x="44.00" y="339.00" font-size="20" fill="#122D3D" font-weight="600" text-anchor="start">기록 없음 · 한 번 듣기</text>
+<rect x="318.00" y="319.00" width="590.00" height="28.00" fill="#EDF4F6"/>
+<rect x="318.00" y="319.00" width="295.00" height="28.00" fill="#006B60"/>
+<text x="1066.00" y="342.00" font-size="24" fill="#122D3D" font-weight="600" text-anchor="end">2.0개</text>
+<text x="44.00" y="405.00" font-size="20" fill="#122D3D" font-weight="600" text-anchor="start">A와 B의 관계</text>
+<rect x="318.00" y="385.00" width="590.00" height="28.00" fill="#EDF4F6"/>
+<rect x="318.00" y="385.00" width="221.25" height="28.00" fill="#006B60"/>
+<text x="1066.00" y="408.00" font-size="24" fill="#122D3D" font-weight="600" text-anchor="end">1.5개</text>
+<text x="44.00" y="471.00" font-size="20" fill="#122D3D" font-weight="600" text-anchor="start">두 쌍의 관계</text>
+<rect x="318.00" y="451.00" width="590.00" height="28.00" fill="#EDF4F6"/>
+<rect x="318.00" y="451.00" width="147.50" height="28.00" fill="#006B60"/>
+<text x="1066.00" y="474.00" font-size="24" fill="#122D3D" font-weight="600" text-anchor="end">1.0개</text>
+<text x="44.00" y="537.00" font-size="20" fill="#122D3D" font-weight="600" text-anchor="start">모든 상대관계</text>
+<rect x="318.00" y="517.00" width="590.00" height="28.00" fill="#EDF4F6"/>
+<rect x="318.00" y="517.00" width="73.75" height="28.00" fill="#006B60"/>
+<text x="1066.00" y="540.00" font-size="24" fill="#122D3D" font-weight="600" text-anchor="end">0.5개</text>
+<line x1="44.00" y1="582.00" x2="1076.00" y2="582.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="622.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">세 번째 바퀴에서는 모든 조건에서 오답이 없었다. 막대 전체 길이는 네 개다.</text>
+</g></svg>

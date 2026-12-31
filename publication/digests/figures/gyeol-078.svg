@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="594" viewBox="0 0 1120 594" role="img" aria-labelledby="t d">
+<title id="t">같은 두 곳을 보고도 해석에 따라 정답률이 달라진다</title>
+<desc id="d">미관측 위치 정답률은 설명 목적으로 선택하고 설명 목적으로 해석할 때 89.07%다.</desc>
+<rect width="1120" height="594" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–078    /    01     ·     시범 선택과 해석</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">같은 두 곳을 보고도 해석에 따라 정답률이 달라진다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">8곳 중 2곳을 보여 준 뒤 남은 6곳에서 하나를 묻는다. 진한 칸은 시범자의 선택 기준을 아는 경우다.</text>
+<text x="48.00" y="217.00" font-size="19" fill="#476070" font-weight="700" text-anchor="start">실제 선택 ↓</text>
+<text x="370.00" y="217.00" font-size="20" fill="#325879" font-weight="600" text-anchor="middle">우연 관측 해석</text>
+<text x="650.00" y="217.00" font-size="20" fill="#006B60" font-weight="600" text-anchor="middle">설명 목적 해석</text>
+<text x="930.00" y="217.00" font-size="20" fill="#AB3F1B" font-weight="600" text-anchor="middle">성공 위주 해석</text>
+<text x="48.00" y="290.00" font-size="23" fill="#325879" font-weight="700" text-anchor="start">우연 관측</text>
+<rect x="238.00" y="242.00" width="264.00" height="78.00" fill="#006B60"/>
+<text x="370.00" y="291.00" font-size="29" fill="#FFFFFF" font-weight="700" text-anchor="middle">71.53%</text>
+<rect x="518.00" y="242.00" width="264.00" height="78.00" fill="#EDF4F6"/>
+<text x="650.00" y="291.00" font-size="29" fill="#122D3D" font-weight="700" text-anchor="middle">71.26%</text>
+<rect x="798.00" y="242.00" width="264.00" height="78.00" fill="#EDF4F6"/>
+<text x="930.00" y="291.00" font-size="29" fill="#122D3D" font-weight="700" text-anchor="middle">64.09%</text>
+<text x="48.00" y="382.00" font-size="23" fill="#006B60" font-weight="700" text-anchor="start">설명 목적</text>
+<rect x="238.00" y="334.00" width="264.00" height="78.00" fill="#EDF4F6"/>
+<text x="370.00" y="383.00" font-size="29" fill="#122D3D" font-weight="700" text-anchor="middle">84.12%</text>
+<rect x="518.00" y="334.00" width="264.00" height="78.00" fill="#006B60"/>
+<text x="650.00" y="383.00" font-size="29" fill="#FFFFFF" font-weight="700" text-anchor="middle">89.07%</text>
+<rect x="798.00" y="334.00" width="264.00" height="78.00" fill="#EDF4F6"/>
+<text x="930.00" y="383.00" font-size="29" fill="#122D3D" font-weight="700" text-anchor="middle">76.89%</text>
+<text x="48.00" y="474.00" font-size="23" fill="#AB3F1B" font-weight="700" text-anchor="start">성공 위주</text>
+<rect x="238.00" y="426.00" width="264.00" height="78.00" fill="#EDF4F6"/>
+<text x="370.00" y="475.00" font-size="29" fill="#122D3D" font-weight="700" text-anchor="middle">67.48%</text>
+<rect x="518.00" y="426.00" width="264.00" height="78.00" fill="#EDF4F6"/>
+<text x="650.00" y="475.00" font-size="29" fill="#122D3D" font-weight="700" text-anchor="middle">67.16%</text>
+<rect x="798.00" y="426.00" width="264.00" height="78.00" fill="#006B60"/>
+<text x="930.00" y="475.00" font-size="29" fill="#FFFFFF" font-weight="700" text-anchor="middle">79.44%</text>
+<line x1="44.00" y1="528.00" x2="1076.00" y2="528.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="568.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">같은 행에서는 실제 시범과 시험이 같다. 행을 바꾸면 보여 주는 위치의 분포와 남는 위치도 달라진다.</text>
+</g></svg>

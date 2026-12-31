@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="650" viewBox="0 0 1120 650" role="img" aria-labelledby="t d">
+<title id="t">그냥 지켜볼 때는 끝까지 남는 모호함이 있다</title>
+<desc id="d">수동에서는 두 배치에서 30.86%와 37.5%가 실패한다. 능동에서는 모두 세 번 안에 성공한다.</desc>
+<rect width="1120" height="650" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–064    /    01     ·     한 걸음부터 모든 미래까지</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">그냥 지켜볼 때는 끝까지 남는 모호함이 있다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">네 상태를 두 장면으로 나눈 전이표  ·  각 줄은 같은 전이표 65,536개  ·  모든 행동 결과를 확신하는 최소 횟수</text>
+<rect x="233.00" y="187.00" width="17.00" height="17.00" fill="#476070"/>
+<text x="258.00" y="202.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">즉시</text>
+<rect x="387.00" y="187.00" width="17.00" height="17.00" fill="#006B60"/>
+<text x="412.00" y="202.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">1회</text>
+<rect x="541.00" y="187.00" width="17.00" height="17.00" fill="#325879"/>
+<text x="566.00" y="202.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">2회</text>
+<rect x="695.00" y="187.00" width="17.00" height="17.00" fill="#95660A"/>
+<text x="720.00" y="202.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">3회</text>
+<rect x="849.00" y="187.00" width="17.00" height="17.00" fill="#AB3F1B"/>
+<text x="874.00" y="202.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">보장 불가</text>
+<text x="44.00" y="245.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">두 곳씩</text>
+<text x="178.00" y="285.00" font-size="18" fill="#476070" font-weight="600" text-anchor="end">수동</text>
+<rect x="202.00" y="262.00" width="52.50" height="36.00" fill="#476070"/>
+<rect x="254.50" y="262.00" width="357.66" height="36.00" fill="#006B60"/>
+<text x="433.33" y="287.00" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">42.58%</text>
+<rect x="612.16" y="262.00" width="170.62" height="36.00" fill="#325879"/>
+<text x="697.47" y="287.00" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">20.31%</text>
+<rect x="782.78" y="262.00" width="259.22" height="36.00" fill="#AB3F1B"/>
+<text x="912.39" y="287.00" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">30.86%</text>
+<text x="178.00" y="334.00" font-size="18" fill="#476070" font-weight="600" text-anchor="end">능동</text>
+<rect x="202.00" y="311.00" width="52.50" height="36.00" fill="#476070"/>
+<rect x="254.50" y="311.00" width="728.44" height="36.00" fill="#006B60"/>
+<text x="618.72" y="336.00" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">86.72%</text>
+<rect x="982.94" y="311.00" width="59.06" height="36.00" fill="#325879"/>
+<text x="44.00" y="399.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">세 곳과 한 곳</text>
+<text x="178.00" y="439.00" font-size="18" fill="#476070" font-weight="600" text-anchor="end">수동</text>
+<rect x="202.00" y="416.00" width="160.78" height="36.00" fill="#476070"/>
+<text x="282.39" y="441.00" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">19.14%</text>
+<rect x="362.78" y="416.00" width="182.11" height="36.00" fill="#006B60"/>
+<text x="453.84" y="441.00" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">21.68%</text>
+<rect x="544.89" y="416.00" width="162.42" height="36.00" fill="#325879"/>
+<text x="626.10" y="441.00" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">19.34%</text>
+<rect x="707.31" y="416.00" width="19.69" height="36.00" fill="#95660A"/>
+<rect x="727.00" y="416.00" width="315.00" height="36.00" fill="#AB3F1B"/>
+<text x="884.50" y="441.00" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">37.50%</text>
+<text x="178.00" y="488.00" font-size="18" fill="#476070" font-weight="600" text-anchor="end">능동</text>
+<rect x="202.00" y="465.00" width="160.78" height="36.00" fill="#476070"/>
+<text x="282.39" y="490.00" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">19.14%</text>
+<rect x="362.78" y="465.00" width="467.58" height="36.00" fill="#006B60"/>
+<text x="596.57" y="490.00" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">55.66%</text>
+<rect x="830.36" y="465.00" width="201.80" height="36.00" fill="#325879"/>
+<text x="931.26" y="490.00" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">24.02%</text>
+<rect x="1032.16" y="465.00" width="9.84" height="36.00" fill="#95660A"/>
+<line x1="44.00" y1="575.00" x2="1076.00" y2="575.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="615.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">수동은 어떤 이력이 주어져도 맞아야 한다. 능동은 장면을 보고 다음 행동을 고를 수 있다.</text>
+</g></svg>

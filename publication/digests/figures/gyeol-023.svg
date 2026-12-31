@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="812" viewBox="0 0 1120 812" role="img" aria-labelledby="t d">
+<title id="t">다시 물을 시점을 고른 이득은 어디서 왔나</title>
+<desc id="d">두 번째 공통 질문을 바로 다음 묶음에 하면 평균 0.07747건 손해이고, 첫 관측과 현재 표차로 시점을 선택하면 평균 0.01956건 이득이다.</desc>
+<rect width="1120" height="812" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–023    /    01     ·     사전 비교    /    매 묶음 네 번 질문</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">다시 물을 시점을 고른 이득은 어디서 왔나</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">공통 질문을 하지 않았을 때보다 더 맞힌 기대 정답 수  ·  13묶음, 총 312문항</text>
+<circle cx="52.00" cy="193.00" r="7" fill="#AB3F1B"/>
+<text x="74.00" y="200.00" font-size="19" fill="#AB3F1B" font-weight="700" text-anchor="start">다음 묶음으로 고정</text>
+<circle cx="420.00" cy="193.00" r="7" fill="#006B60"/>
+<text x="442.00" y="200.00" font-size="19" fill="#006B60" font-weight="700" text-anchor="start">첫 관측과 현재 표차로 시점 선택</text>
+<line x1="356.60" y1="259.00" x2="356.60" y2="504.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="356.60" y="246.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">−0.12</text>
+<line x1="481.40" y1="259.00" x2="481.40" y2="504.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="481.40" y="246.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">−0.08</text>
+<line x1="606.20" y1="259.00" x2="606.20" y2="504.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="606.20" y="246.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">−0.04</text>
+<line x1="731.00" y1="259.00" x2="731.00" y2="504.00" stroke="#476070" stroke-width="2" stroke-dasharray="none"/>
+<text x="731.00" y="246.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">0건</text>
+<line x1="855.80" y1="259.00" x2="855.80" y2="504.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="855.80" y="246.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">+0.04</text>
+<line x1="980.60" y1="259.00" x2="980.60" y2="504.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="980.60" y="246.00" font-size="18" fill="#476070" font-weight="400" text-anchor="middle">+0.08</text>
+<text x="44.00" y="300.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">빠른 변화</text>
+<text x="44.00" y="325.00" font-size="17" fill="#476070" font-weight="400" text-anchor="start">유지 확률 60%</text>
+<line x1="359.07" y1="302.00" x2="660.90" y2="302.00" stroke="#325879" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="359.07" cy="302.00" r="7" fill="#AB3F1B"/>
+<circle cx="660.90" cy="302.00" r="7" fill="#006B60"/>
+<rect x="236.07" y="285.00" width="110.00" height="34.00" fill="#FFFFFF"/>
+<text x="342.07" y="309.00" font-size="21" fill="#AB3F1B" font-weight="700" text-anchor="end">−0.11921</text>
+<rect x="672.90" y="285.00" width="107.00" height="34.00" fill="#FFFFFF"/>
+<text x="677.90" y="309.00" font-size="21" fill="#006B60" font-weight="700" text-anchor="start">−0.02247</text>
+<text x="44.00" y="383.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">느린 변화</text>
+<text x="44.00" y="408.00" font-size="17" fill="#476070" font-weight="400" text-anchor="start">유지 확률 98%</text>
+<line x1="619.54" y1="385.00" x2="923.17" y2="385.00" stroke="#325879" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="619.54" cy="385.00" r="7" fill="#AB3F1B"/>
+<circle cx="923.17" cy="385.00" r="7" fill="#006B60"/>
+<rect x="496.54" y="368.00" width="110.00" height="34.00" fill="#FFFFFF"/>
+<text x="602.54" y="392.00" font-size="21" fill="#AB3F1B" font-weight="700" text-anchor="end">−0.03572</text>
+<rect x="935.17" y="368.00" width="107.00" height="34.00" fill="#FFFFFF"/>
+<text x="940.17" y="392.00" font-size="21" fill="#006B60" font-weight="700" text-anchor="start">+0.06159</text>
+<text x="44.00" y="466.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">두 조건 평균</text>
+<text x="44.00" y="491.00" font-size="17" fill="#476070" font-weight="400" text-anchor="start">같은 비중</text>
+<line x1="489.30" y1="468.00" x2="792.04" y2="468.00" stroke="#325879" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="489.30" cy="468.00" r="7" fill="#AB3F1B"/>
+<circle cx="792.04" cy="468.00" r="7" fill="#006B60"/>
+<rect x="366.30" y="451.00" width="110.00" height="34.00" fill="#FFFFFF"/>
+<text x="472.30" y="475.00" font-size="21" fill="#AB3F1B" font-weight="700" text-anchor="end">−0.07747</text>
+<rect x="804.04" y="451.00" width="107.00" height="34.00" fill="#FFFFFF"/>
+<text x="809.04" y="475.00" font-size="21" fill="#006B60" font-weight="700" text-anchor="start">+0.01956</text>
+<line x1="44.00" y1="531.00" x2="1076.00" y2="531.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="577.00" font-size="25" fill="#122D3D" font-weight="700" text-anchor="start">시점을 고른 이득 +0.097029건의 99.83%는 되물은 묶음에서 생겼다.</text>
+<rect x="44.00" y="610.00" width="1032.00" height="97.00" fill="#F0F5F6"/>
+<text x="72.00" y="643.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">되물은 묶음</text>
+<text x="72.00" y="684.00" font-size="25" fill="#122D3D" font-weight="700" text-anchor="start">+0.096861건</text>
+<text x="433.00" y="643.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">이후 묶음 전체</text>
+<text x="433.00" y="684.00" font-size="25" fill="#122D3D" font-weight="700" text-anchor="start">+0.000168건</text>
+<text x="809.00" y="643.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">두 차이의 합</text>
+<text x="809.00" y="684.00" font-size="25" fill="#122D3D" font-weight="700" text-anchor="start">+0.097029건</text>
+<text x="44.00" y="752.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">표차가 작은 첫 문항을 두 곳에 묻는 대신 네 번째 문항은 건너뛴다. 두 방식의 총 질문 수는 같다.</text>
+<text x="44.00" y="783.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">타이밍을 고르면 두 조건 모두 좋아지지만, 빠른 변화에서는 공통 질문을 생략한 쪽이 앞선다.</text>
+</g></svg>

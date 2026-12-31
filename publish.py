@@ -142,14 +142,14 @@ def shared_section():
                  f'<span>{esc(r["summary"])}</span></span>'
                  f'<time datetime="{r["date"]}">{r["date"].replace("-", ".")}</time>')
         attrs = f'data-kind="연구 제안" data-topic="{esc(r["topic"])}" data-text="{esc(searchable)}"'
-        if r['id'] in WORLD_IDS:
+        if r['id'] in WORLD_IDS or r['id'] in DIGEST_IDS:
             rows.append(f'<a class="study-row shared-row shared-link" {attrs} href="../research/{r["id"].lower()}/">'
                         + inner + '<span class="arr" aria-hidden="true">↗</span></a>')
         else:
             rows.append(f'<div class="study-row shared-row" {attrs}>' + inner + '<span class="arr" aria-hidden="true"></span></div>')
     return ('<section class="shared-records" aria-labelledby="shared-title"><div class="strip shared-head">'
             f'<h2 id="shared-title">공유 연구 목록 <span class="topic-n">({len(SHARED)})</span></h2>'
-            '<p>비공개 연구 허브에 보관된 연구입니다. 「세계 법칙」 연구는 보고서 전문과 그림을 함께 공개하며, 나머지 연구는 제목, 작성자, 날짜, 요약만 목록으로 공유합니다. 모두 작성자의 연구 제안이고 승인된 정본이 아닙니다.</p></div>'
+            '<p>비공개 연구 허브에 보관된 연구입니다. 「세계 법칙」 연구는 보고서 전문과 그림을 함께 공개하며, 나머지 공유 연구는 연구 목적, 핵심 내용, 주요 결과 또는 제안을 정리한 요약 페이지로 연결합니다. 모두 작성자의 연구 제안이고 승인된 정본이 아닙니다.</p></div>'
             '<div class="study-list">' + ''.join(rows) + '</div></section>')
 
 
@@ -289,6 +289,7 @@ def registry():
 WORLD = PUB / 'world'
 WORLD_MANIFEST = json.loads((WORLD / 'manifest.json').read_text(encoding='utf-8'))
 WORLD_IDS = ['TSUCHI-003', 'RITSU-001', 'RITSU-002', 'RITSU-003', 'RITSU-004', 'RITSU-005', 'RITSU-006', 'RITSU-007', 'RAFIEL-002']
+DIGEST_IDS = []
 REPORT_LABELS = {
     'REPORT_V2': 'v2 보고서',
     'REPORT_V2_1': 'v2.1 보고서',
@@ -391,6 +392,83 @@ def world_page(sid, meta):
     return shell('research/' + slug + '/', meta['title'], meta['summary'], body)
 
 
+DIGEST_DIR = PUB / 'digests'
+
+
+def digest_ids():
+    ids = []
+    for r in SHARED:
+        path = DIGEST_DIR / (r['id'].lower() + '.json')
+        if path.exists() and r['id'] not in WORLD_IDS:
+            ids.append(r['id'])
+    return ids
+
+
+def digest_table(table):
+    if not table or not table.get('rows'):
+        return ''
+    rows = table['rows']
+    head = ''.join(f'<th>{esc(c)}</th>' for c in rows[0])
+    body = ''.join('<tr>' + ''.join(f'<td>{esc(c)}</td>' for c in row) + '</tr>' for row in rows[1:])
+    cap = f'<caption>{esc(table["caption"])}</caption>' if table.get('caption') else ''
+    return f'<div class="table-scroll"><table>{cap}<thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
+
+
+def digest_page(sid, meta, order):
+    from urllib.parse import quote
+    d = json.loads((DIGEST_DIR / (sid.lower() + '.json')).read_text(encoding='utf-8'))
+    parts = []
+    parts.append('<section class="digest-sec" id="purpose"><h2>연구 목적</h2><p>' + esc(d['purpose']) + '</p></section>')
+    items = []
+    for p in d['points']:
+        if isinstance(p, dict):
+            items.append(f'<li><strong>{esc(p["head"])}</strong> {esc(p["text"])}</li>')
+        else:
+            items.append(f'<li>{esc(p)}</li>')
+    parts.append('<section class="digest-sec" id="points"><h2>핵심 내용</h2><ul>' + ''.join(items) + '</ul></section>')
+    if d.get('results'):
+        res = ''.join('<p>' + esc(x) + '</p>' for x in d['results'])
+        parts.append('<section class="digest-sec" id="results"><h2>주요 결과 또는 제안</h2>' + res + '</section>')
+    if d.get('table'):
+        parts.append('<section class="digest-sec" id="table"><h2>주요 표</h2>' + digest_table(d['table']) + '</section>')
+    fig = d.get('figure')
+    if fig:
+        alt = fig.get('alt') or '연구 그림'
+        parts.append(
+            '<section class="digest-sec" id="figure"><h2>그림</h2>'
+            f'<figure><a href="{esc(fig["file"])}"><img src="{esc(fig["file"])}" alt="{esc(alt)}" loading="lazy" decoding="async"></a>'
+            f'<figcaption>{esc(alt)}</figcaption></figure></section>')
+    if d.get('limits'):
+        lim = ''.join('<p>' + esc(x) + '</p>' for x in d['limits'])
+        parts.append('<section class="digest-sec" id="limits"><h2>한계와 확인하지 못한 점</h2>' + lim + '</section>')
+    parts.append(
+        '<section class="digest-sec source-note" id="source"><h2>출처</h2>'
+        f'<p>작성 {esc(meta["author"])} · {meta["date"].replace("-", ".")} · 연구 제안, 승인 정본 아님.</p>'
+        '<p>이 페이지는 원 보고서의 전문이 아니라, 작성자의 글을 바탕으로 정리한 요약입니다.</p></section>')
+    pos = order.index(sid)
+    nav = ''
+    for n, label in [(pos - 1, '이전 연구'), (pos + 1, '다음 연구')]:
+        if 0 <= n < len(order):
+            other = next(r for r in SHARED if r['id'] == order[n])
+            nav += f'<a href="../{other["id"].lower()}/"><span>{label} · {other["id"]}</span>{esc(other["title"])}</a>'
+    topic_q = quote(meta['topic'])
+    body = f'''<article class="report world-detail digest-detail">
+<div class="pub-intro"><a class="back" href="../?topic={topic_q}">← 연구 기록 · {esc(meta["topic"])}</a>
+<div class="identifier">{sid}　/　연구 제안　/　{meta["date"].replace('-', '.')} 기준</div>
+<h1>{esc(meta["title"])}</h1></div>
+<div class="columns"><div class="reading"><p class="lead">{esc(meta["summary"])}</p>
+<p class="proposal-note">이 글은 작성자의 연구 제안이며, 승인된 정본이 아닙니다. 원문 전체를 옮기지 않고, 연구 목적과 핵심 내용, 주요 결과 또는 제안을 정리했습니다.</p>
+{''.join(parts)}</div>
+<aside class="imprint" aria-label="공개본 기록"><h2>공개 기록</h2><dl>
+<dt>작성</dt><dd>{esc(meta["author"])}</dd>
+<dt>날짜</dt><dd>{meta["date"].replace('-', '.')}</dd>
+<dt>주제</dt><dd>{esc(meta["topic"])}</dd>
+<dt>성격</dt><dd>연구 제안, 승인 정본 아님</dd></dl>
+<a href="../?topic={topic_q}">연구 목록 보기 →</a>
+</aside></div>
+</article><div class="turn">{nav}</div>'''
+    return shell('research/' + sid.lower() + '/', meta['title'], meta['summary'], body)
+
 def publish(out):
     assert STUDIES and len({r['slug'] for r in STUDIES}) == len({r['id'] for r in STUDIES}) == len(STUDIES)
     for r in STUDIES:
@@ -405,15 +483,23 @@ def publish(out):
                             '<a href="../" style="text-decoration:underline">← 실제 연구소</a>　<strong>HARU 검토용 예시판</strong>',1)
     write(demo/'index.html', sample)
     (demo/'archive.zip').write_bytes((out/'archive.zip').read_bytes())
+    DIGEST_IDS[:] = digest_ids()
     pages = {'': home(), 'research/': index(), 'timeline/': timeline()}
     pages.update({url(r): article(i,r) for i,r in enumerate(STUDIES)})
     world_meta = {r['id']: r for r in SHARED}
+    pages.update({'research/' + sid.lower() + '/': digest_page(sid, world_meta[sid], DIGEST_IDS) for sid in DIGEST_IDS})
     pages.update({'research/' + WORLD_MANIFEST[sid]['slug'] + '/': world_page(sid, world_meta[sid]) for sid in WORLD_IDS})
     for route, content in pages.items():
         write(out/route/'index.html',content)
     write(out/'citations.html',registry())
     write(out/'sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + ''.join(f'  <url><loc>{BASE}{route}</loc></url>\n' for route in pages) + '</urlset>\n')
+    for sid in DIGEST_IDS:
+        fig = json.loads((DIGEST_DIR / (sid.lower() + '.json')).read_text(encoding='utf-8')).get('figure')
+        if fig:
+            dest = out/'research'/sid.lower()/fig['file']
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes((DIGEST_DIR/'figures'/fig['file']).read_bytes())
     for sid in WORLD_IDS:
         slug = WORLD_MANIFEST[sid]['slug']
         for fig in WORLD_MANIFEST[sid]['figures']:

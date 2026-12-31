@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1140" viewBox="0 0 1120 1140" role="img" aria-labelledby="t d">
+<title id="t">같은 8비트라도 무엇을 기억하는지가 중요했다</title>
+<desc id="d">묶음마다 최초 세 표에 없던 응답을 표시하면 전체 10만 문항당 44.65건, 소수값 응답을 표시하면 19.93건의 기대 이득이 있었다. 환경을 알 때의 이득 중 절반을 처음 넘긴 시점은 각각 2묶음과 14묶음이었다.</desc>
+<rect width="1120" height="1140" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<text x="50.00" y="43.00" font-size="18" fill="#006C61" font-weight="700" text-anchor="start">GYEOL-020     /     합성 실험     ·     2026.12.29</text>
+<text x="50.00" y="101.00" font-size="36" fill="#132E3A" font-weight="700" text-anchor="start">같은 8비트라도 무엇을 기억하는지가 중요했다</text>
+<text x="50.00" y="143.00" font-size="22" fill="#455E6A" font-weight="400" text-anchor="start">과거 8묶음으로 다음 출처를 정할 때, 기존 횟수 규칙보다 늘어난 기대 정답 수</text>
+<line x1="50.00" y1="171.00" x2="1070.00" y2="171.00" stroke="#132E3A" stroke-width="2" stroke-dasharray="none"/>
+<text x="50.00" y="207.00" font-size="19" fill="#455E6A" font-weight="600" text-anchor="start">과거에 남긴 정보</text>
+<text x="392.00" y="207.00" font-size="19" fill="#455E6A" font-weight="600" text-anchor="start">전체 10만 문항당 추가 정답 수</text>
+<text x="1068.00" y="207.00" font-size="19" fill="#455E6A" font-weight="600" text-anchor="end">이득 회복률</text>
+<text x="50.00" y="255.00" font-size="21" fill="#48667B" font-weight="400" text-anchor="start">추가 전환 여부  E</text>
+<rect x="392.00" y="238.00" width="0.00" height="20.00" fill="#48667B"/>
+<text x="405.00" y="255.00" font-size="20" fill="#48667B" font-weight="700" text-anchor="start">0</text>
+<text x="1068.00" y="255.00" font-size="20" fill="#48667B" font-weight="400" text-anchor="end">0.00%</text>
+<text x="50.00" y="304.00" font-size="21" fill="#AE411F" font-weight="700" text-anchor="start">소수값 응답  M</text>
+<rect x="392.00" y="287.00" width="167.43" height="20.00" fill="#AE411F"/>
+<text x="572.43" y="304.00" font-size="20" fill="#AE411F" font-weight="700" text-anchor="start">+19.93</text>
+<text x="1068.00" y="304.00" font-size="20" fill="#AE411F" font-weight="700" text-anchor="end">38.60%</text>
+<text x="50.00" y="353.00" font-size="21" fill="#48667B" font-weight="400" text-anchor="start">전환 여부와 소수값  EM</text>
+<rect x="392.00" y="336.00" width="167.43" height="20.00" fill="#48667B"/>
+<text x="572.43" y="353.00" font-size="20" fill="#48667B" font-weight="700" text-anchor="start">+19.93</text>
+<text x="1068.00" y="353.00" font-size="20" fill="#48667B" font-weight="400" text-anchor="end">38.60%</text>
+<text x="50.00" y="402.00" font-size="21" fill="#48667B" font-weight="400" text-anchor="start">2대1 기회와 소수값  OM</text>
+<rect x="392.00" y="385.00" width="178.36" height="20.00" fill="#48667B"/>
+<text x="583.36" y="402.00" font-size="20" fill="#48667B" font-weight="700" text-anchor="start">+21.23</text>
+<text x="1068.00" y="402.00" font-size="20" fill="#48667B" font-weight="400" text-anchor="end">41.12%</text>
+<rect x="38.00" y="422.00" width="1042.00" height="44.00" fill="#E6F5F0"/>
+<text x="50.00" y="451.00" font-size="21" fill="#006C61" font-weight="700" text-anchor="start">세 표에 없던 응답  X</text>
+<rect x="392.00" y="434.00" width="375.05" height="20.00" fill="#006C61"/>
+<text x="780.05" y="451.00" font-size="20" fill="#006C61" font-weight="700" text-anchor="start">+44.65</text>
+<text x="1068.00" y="451.00" font-size="20" fill="#006C61" font-weight="700" text-anchor="end">86.46%</text>
+<text x="50.00" y="500.00" font-size="21" fill="#48667B" font-weight="400" text-anchor="start">상세 기록</text>
+<rect x="392.00" y="483.00" width="382.35" height="20.00" fill="#48667B"/>
+<text x="787.35" y="500.00" font-size="20" fill="#48667B" font-weight="700" text-anchor="start">+45.52</text>
+<text x="1068.00" y="500.00" font-size="20" fill="#48667B" font-weight="400" text-anchor="end">88.14%</text>
+<text x="50.00" y="549.00" font-size="21" fill="#132E3A" font-weight="400" text-anchor="start">환경을 아는 경우</text>
+<rect x="392.00" y="532.00" width="433.79" height="20.00" fill="#132E3A"/>
+<text x="838.79" y="549.00" font-size="20" fill="#132E3A" font-weight="700" text-anchor="start">+51.64</text>
+<text x="1068.00" y="549.00" font-size="20" fill="#132E3A" font-weight="400" text-anchor="end">100.00%</text>
+<line x1="392.00" y1="224.00" x2="392.00" y2="566.00" stroke="#48667B" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="50.00" y1="574.00" x2="1070.00" y2="574.00" stroke="#D3DFE4" stroke-width="1" stroke-dasharray="none"/>
+<text x="50.00" y="608.00" font-size="18" fill="#455E6A" font-weight="400" text-anchor="start">E·M·X는 묶음당 1비트, EM·OM은 2비트다. 회복률의 기준은 환경을 알 때의 이득이다.</text>
+<text x="50.00" y="674.00" font-size="26" fill="#132E3A" font-weight="700" text-anchor="start">이득의 절반을 얻기까지 X는 2묶음, M은 14묶음이 필요했다</text>
+<text x="50.00" y="715.00" font-size="18" fill="#455E6A" font-weight="400" text-anchor="start">이득 회복률</text>
+<line x1="126.00" y1="994.00" x2="920.00" y2="994.00" stroke="#D3DFE4" stroke-width="1" stroke-dasharray="none"/>
+<text x="105.00" y="1000.00" font-size="18" fill="#455E6A" font-weight="400" text-anchor="end">0%</text>
+<line x1="126.00" y1="931.00" x2="920.00" y2="931.00" stroke="#D3DFE4" stroke-width="1" stroke-dasharray="none"/>
+<text x="105.00" y="937.00" font-size="18" fill="#455E6A" font-weight="400" text-anchor="end">25%</text>
+<line x1="126.00" y1="868.00" x2="920.00" y2="868.00" stroke="#48667B" stroke-width="1.6" stroke-dasharray="7 5"/>
+<text x="105.00" y="874.00" font-size="18" fill="#455E6A" font-weight="400" text-anchor="end">50%</text>
+<line x1="126.00" y1="805.00" x2="920.00" y2="805.00" stroke="#D3DFE4" stroke-width="1" stroke-dasharray="none"/>
+<text x="105.00" y="811.00" font-size="18" fill="#455E6A" font-weight="400" text-anchor="end">75%</text>
+<line x1="126.00" y1="742.00" x2="920.00" y2="742.00" stroke="#D3DFE4" stroke-width="1" stroke-dasharray="none"/>
+<text x="105.00" y="748.00" font-size="18" fill="#455E6A" font-weight="400" text-anchor="end">100%</text>
+<text x="126.00" y="1025.00" font-size="18" fill="#455E6A" font-weight="400" text-anchor="middle">0</text>
+<text x="225.25" y="1025.00" font-size="18" fill="#455E6A" font-weight="400" text-anchor="middle">2</text>
+<text x="324.50" y="1025.00" font-size="18" fill="#455E6A" font-weight="400" text-anchor="middle">4</text>
+<text x="423.75" y="1025.00" font-size="18" fill="#455E6A" font-weight="400" text-anchor="middle">6</text>
+<text x="523.00" y="1025.00" font-size="18" fill="#455E6A" font-weight="400" text-anchor="middle">8</text>
+<text x="622.25" y="1025.00" font-size="18" fill="#455E6A" font-weight="400" text-anchor="middle">10</text>
+<text x="721.50" y="1025.00" font-size="18" fill="#455E6A" font-weight="400" text-anchor="middle">12</text>
+<text x="820.75" y="1025.00" font-size="18" fill="#455E6A" font-weight="400" text-anchor="middle">14</text>
+<text x="920.00" y="1025.00" font-size="18" fill="#455E6A" font-weight="400" text-anchor="middle">16</text>
+<polyline points="126.00,994.00 175.62,981.06 225.25,956.25 274.88,937.20 324.50,922.82 374.12,912.25 423.75,904.76 473.38,899.75 523.00,896.73 572.62,895.31 622.25,895.14 671.88,886.94 721.50,878.53 771.12,871.53 820.75,865.86 870.38,861.43 920.00,858.14" stroke="#AE411F" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<rect x="122.50" y="990.50" width="7.00" height="7.00" fill="#AE411F"/>
+<rect x="172.12" y="977.56" width="7.00" height="7.00" fill="#AE411F"/>
+<rect x="221.75" y="952.75" width="7.00" height="7.00" fill="#AE411F"/>
+<rect x="271.38" y="933.70" width="7.00" height="7.00" fill="#AE411F"/>
+<rect x="321.00" y="919.32" width="7.00" height="7.00" fill="#AE411F"/>
+<rect x="370.62" y="908.75" width="7.00" height="7.00" fill="#AE411F"/>
+<rect x="420.25" y="901.26" width="7.00" height="7.00" fill="#AE411F"/>
+<rect x="469.88" y="896.25" width="7.00" height="7.00" fill="#AE411F"/>
+<rect x="519.50" y="893.23" width="7.00" height="7.00" fill="#AE411F"/>
+<rect x="569.12" y="891.81" width="7.00" height="7.00" fill="#AE411F"/>
+<rect x="618.75" y="891.64" width="7.00" height="7.00" fill="#AE411F"/>
+<rect x="668.38" y="883.44" width="7.00" height="7.00" fill="#AE411F"/>
+<rect x="718.00" y="875.03" width="7.00" height="7.00" fill="#AE411F"/>
+<rect x="767.62" y="868.03" width="7.00" height="7.00" fill="#AE411F"/>
+<line x1="820.75" y1="873.86" x2="820.75" y2="994.00" stroke="#AE411F" stroke-width="1.5" stroke-dasharray="5 5"/>
+<circle cx="820.75" cy="865.86" r="10" fill="#AE411F"/>
+<circle cx="820.75" cy="865.86" r="4" fill="#FFFFFF"/>
+<rect x="866.88" y="857.93" width="7.00" height="7.00" fill="#AE411F"/>
+<rect x="916.50" y="854.64" width="7.00" height="7.00" fill="#AE411F"/>
+<text x="937.00" y="865.14" font-size="19" fill="#AE411F" font-weight="700" text-anchor="start">M 53.9%</text>
+<polyline points="126.00,994.00 175.62,902.33 225.25,850.33 274.88,822.10 324.50,808.08 374.12,802.51 423.75,801.95 473.38,787.82 523.00,776.12 572.62,768.74 622.25,764.47 671.88,762.39 721.50,761.85 771.12,758.98 820.75,754.80 870.38,752.08 920.00,750.41" stroke="#006C61" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<circle cx="126.00" cy="994.00" r="4" fill="#006C61"/>
+<circle cx="175.62" cy="902.33" r="4" fill="#006C61"/>
+<line x1="225.25" y1="858.33" x2="225.25" y2="994.00" stroke="#006C61" stroke-width="1.5" stroke-dasharray="5 5"/>
+<circle cx="225.25" cy="850.33" r="10" fill="#006C61"/>
+<circle cx="225.25" cy="850.33" r="4" fill="#FFFFFF"/>
+<circle cx="274.88" cy="822.10" r="4" fill="#006C61"/>
+<circle cx="324.50" cy="808.08" r="4" fill="#006C61"/>
+<circle cx="374.12" cy="802.51" r="4" fill="#006C61"/>
+<circle cx="423.75" cy="801.95" r="4" fill="#006C61"/>
+<circle cx="473.38" cy="787.82" r="4" fill="#006C61"/>
+<circle cx="523.00" cy="776.12" r="4" fill="#006C61"/>
+<circle cx="572.62" cy="768.74" r="4" fill="#006C61"/>
+<circle cx="622.25" cy="764.47" r="4" fill="#006C61"/>
+<circle cx="671.88" cy="762.39" r="4" fill="#006C61"/>
+<circle cx="721.50" cy="761.85" r="4" fill="#006C61"/>
+<circle cx="771.12" cy="758.98" r="4" fill="#006C61"/>
+<circle cx="820.75" cy="754.80" r="4" fill="#006C61"/>
+<circle cx="870.38" cy="752.08" r="4" fill="#006C61"/>
+<circle cx="920.00" cy="750.41" r="4" fill="#006C61"/>
+<text x="937.00" y="757.41" font-size="19" fill="#006C61" font-weight="700" text-anchor="start">X 96.7%</text>
+<text x="523.00" y="1058.00" font-size="18" fill="#455E6A" font-weight="400" text-anchor="middle">과거 묶음 수</text>
+<rect x="38.00" y="1080.00" width="1042.00" height="46.00" fill="#EEF3F6"/>
+<text x="55.00" y="1110.00" font-size="18" fill="#132E3A" font-weight="400" text-anchor="start">두 환경의 비중은 각각 50%다. X의 8묶음 이득(+44.65건)은 M의 64묶음 이득(+44.47건)을 소폭 넘었다.</text>
+</g></svg>

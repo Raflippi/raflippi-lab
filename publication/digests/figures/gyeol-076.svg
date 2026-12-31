@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="574" viewBox="0 0 1120 574" role="img" aria-labelledby="t d">
+<title id="t">사건을 가려내기 어려울수록 커지는 기억</title>
+<desc id="d">후보 한 개는 17상태, 두 개는 187상태, 세 개는 1,024상태가 필요했다.</desc>
+<rect width="1120" height="574" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–076    /    01     ·     한 기록을 여러 번 받을 때</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">사건을 가려내기 어려울수록 커지는 기억</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">사건 5종 중 3종 이상이 확실한지 계속 묻는다. 모든 경우에 가능한 최선의 확정을 요구했다.</text>
+<text x="46.00" y="205.00" font-size="19" fill="#476070" font-weight="600" text-anchor="start">표시 하나의 후보</text>
+<text x="310.00" y="205.00" font-size="19" fill="#476070" font-weight="600" text-anchor="start">최소 비트 수</text>
+<text x="1050.00" y="205.00" font-size="19" fill="#476070" font-weight="600" text-anchor="end">필요한 상태</text>
+<text x="46.00" y="274.00" font-size="24" fill="#122D3D" font-weight="700" text-anchor="start">정확히 1개</text>
+<rect x="310.00" y="247.00" width="38.00" height="40.00" fill="#006B60"/>
+<rect x="356.00" y="247.00" width="38.00" height="40.00" fill="#006B60"/>
+<rect x="402.00" y="247.00" width="38.00" height="40.00" fill="#006B60"/>
+<rect x="448.00" y="247.00" width="38.00" height="40.00" fill="#006B60"/>
+<rect x="494.00" y="247.00" width="38.00" height="40.00" fill="#006B60"/>
+<rect x="540.00" y="247.00" width="38.00" height="40.00" fill="#EDF4F6"/>
+<rect x="586.00" y="247.00" width="38.00" height="40.00" fill="#EDF4F6"/>
+<rect x="632.00" y="247.00" width="38.00" height="40.00" fill="#EDF4F6"/>
+<rect x="678.00" y="247.00" width="38.00" height="40.00" fill="#EDF4F6"/>
+<rect x="724.00" y="247.00" width="38.00" height="40.00" fill="#EDF4F6"/>
+<text x="795.00" y="275.00" font-size="22" fill="#006B60" font-weight="700" text-anchor="start">5 비트</text>
+<text x="1050.00" y="276.00" font-size="30" fill="#122D3D" font-weight="600" text-anchor="end">17</text>
+<text x="46.00" y="353.00" font-size="24" fill="#122D3D" font-weight="700" text-anchor="start">최대 2개</text>
+<rect x="310.00" y="326.00" width="38.00" height="40.00" fill="#325879"/>
+<rect x="356.00" y="326.00" width="38.00" height="40.00" fill="#325879"/>
+<rect x="402.00" y="326.00" width="38.00" height="40.00" fill="#325879"/>
+<rect x="448.00" y="326.00" width="38.00" height="40.00" fill="#325879"/>
+<rect x="494.00" y="326.00" width="38.00" height="40.00" fill="#325879"/>
+<rect x="540.00" y="326.00" width="38.00" height="40.00" fill="#325879"/>
+<rect x="586.00" y="326.00" width="38.00" height="40.00" fill="#325879"/>
+<rect x="632.00" y="326.00" width="38.00" height="40.00" fill="#325879"/>
+<rect x="678.00" y="326.00" width="38.00" height="40.00" fill="#EDF4F6"/>
+<rect x="724.00" y="326.00" width="38.00" height="40.00" fill="#EDF4F6"/>
+<text x="795.00" y="354.00" font-size="22" fill="#325879" font-weight="700" text-anchor="start">8 비트</text>
+<text x="1050.00" y="355.00" font-size="30" fill="#122D3D" font-weight="600" text-anchor="end">187</text>
+<text x="46.00" y="432.00" font-size="24" fill="#122D3D" font-weight="700" text-anchor="start">최대 3개</text>
+<rect x="310.00" y="405.00" width="38.00" height="40.00" fill="#AB3F1B"/>
+<rect x="356.00" y="405.00" width="38.00" height="40.00" fill="#AB3F1B"/>
+<rect x="402.00" y="405.00" width="38.00" height="40.00" fill="#AB3F1B"/>
+<rect x="448.00" y="405.00" width="38.00" height="40.00" fill="#AB3F1B"/>
+<rect x="494.00" y="405.00" width="38.00" height="40.00" fill="#AB3F1B"/>
+<rect x="540.00" y="405.00" width="38.00" height="40.00" fill="#AB3F1B"/>
+<rect x="586.00" y="405.00" width="38.00" height="40.00" fill="#AB3F1B"/>
+<rect x="632.00" y="405.00" width="38.00" height="40.00" fill="#AB3F1B"/>
+<rect x="678.00" y="405.00" width="38.00" height="40.00" fill="#AB3F1B"/>
+<rect x="724.00" y="405.00" width="38.00" height="40.00" fill="#AB3F1B"/>
+<text x="795.00" y="433.00" font-size="22" fill="#AB3F1B" font-weight="700" text-anchor="start">10 비트</text>
+<text x="1050.00" y="434.00" font-size="30" fill="#122D3D" font-weight="600" text-anchor="end">1,024</text>
+<line x1="44.00" y1="498.00" x2="1076.00" y2="498.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="538.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">한 칸은 한 비트다. 이 값은 가능한 자료 조합을 합치는 내부 상태만 센다. 분류표와 전송 비용은 별도다.</text>
+</g></svg>

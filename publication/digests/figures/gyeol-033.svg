@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="775" viewBox="0 0 1120 775" role="img" aria-labelledby="t d">
+<title id="t">연습에서 앞선 방법이 숨겨 둔 시험에서는 뒤졌다</title>
+<desc id="d">즉시 정답률을 좇을 때 연습은 72.75%, 시험은 65.26%다. 무작위는 66.97%, 75.76%다.</desc>
+<rect width="1120" height="775" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–033    /    01     ·     자기 선택과 균형 시험</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">연습에서 앞선 방법이 숨겨 둔 시험에서는 뒤졌다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">과목별 규칙이 맞을 확률은 A 87.5%, B 75%다. 여덟 번 연습한 뒤 새 문제를 두 과목에서 반반 낸다.</text>
+<text x="44.00" y="207.00" font-size="18" fill="#476070" font-weight="700" text-anchor="start">선택 방법</text>
+<circle cx="773.00" cy="201.00" r="7" fill="#AB3F1B"/>
+<text x="918.00" y="207.00" font-size="18" fill="#AB3F1B" font-weight="700" text-anchor="end">연습 평균</text>
+<circle cx="950.00" cy="201.00" r="7" fill="#006B60"/>
+<text x="1070.00" y="207.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="end">최종 시험</text>
+<rect x="38.00" y="293.00" width="1044.00" height="57.00" fill="#EDF4F6"/>
+<line x1="260.00" y1="228.00" x2="260.00" y2="606.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="260.00" y="207.00" font-size="16" fill="#476070" font-weight="400" text-anchor="middle">60%</text>
+<line x1="370.00" y1="228.00" x2="370.00" y2="606.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="370.00" y="207.00" font-size="16" fill="#476070" font-weight="400" text-anchor="middle">65%</text>
+<line x1="480.00" y1="228.00" x2="480.00" y2="606.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="480.00" y="207.00" font-size="16" fill="#476070" font-weight="400" text-anchor="middle">70%</text>
+<line x1="590.00" y1="228.00" x2="590.00" y2="606.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="590.00" y="207.00" font-size="16" fill="#476070" font-weight="400" text-anchor="middle">75%</text>
+<line x1="700.00" y1="228.00" x2="700.00" y2="606.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="700.00" y="207.00" font-size="16" fill="#476070" font-weight="400" text-anchor="middle">80%</text>
+<text x="44.00" y="261.00" font-size="18" fill="#122D3D" font-weight="700" text-anchor="start">매번 무작위</text>
+<line x1="413.25" y1="254.00" x2="606.66" y2="254.00" stroke="#9EB4BD" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="413.25" cy="254.00" r="7" fill="#AB3F1B"/>
+<circle cx="606.66" cy="254.00" r="7" fill="#006B60"/>
+<text x="918.00" y="261.00" font-size="20" fill="#AB3F1B" font-weight="700" text-anchor="end">66.97%</text>
+<text x="1070.00" y="261.00" font-size="20" fill="#006B60" font-weight="700" text-anchor="end">75.76%</text>
+<text x="44.00" y="327.00" font-size="18" fill="#122D3D" font-weight="700" text-anchor="start">지금 맞히기 쉬운 쪽</text>
+<line x1="540.50" y1="320.00" x2="375.62" y2="320.00" stroke="#9EB4BD" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="540.50" cy="320.00" r="7" fill="#AB3F1B"/>
+<circle cx="375.62" cy="320.00" r="7" fill="#006B60"/>
+<text x="918.00" y="327.00" font-size="20" fill="#AB3F1B" font-weight="700" text-anchor="end">72.75%</text>
+<text x="1070.00" y="327.00" font-size="20" fill="#006B60" font-weight="700" text-anchor="end">65.26%</text>
+<text x="44.00" y="393.00" font-size="18" fill="#122D3D" font-weight="700" text-anchor="start">첫 두 과목 경험</text>
+<line x1="560.77" y1="386.00" x2="516.09" y2="386.00" stroke="#9EB4BD" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="560.77" cy="386.00" r="7" fill="#AB3F1B"/>
+<circle cx="516.09" cy="386.00" r="7" fill="#006B60"/>
+<text x="918.00" y="393.00" font-size="20" fill="#AB3F1B" font-weight="700" text-anchor="end">73.67%</text>
+<text x="1070.00" y="393.00" font-size="20" fill="#006B60" font-weight="700" text-anchor="end">71.64%</text>
+<text x="44.00" y="459.00" font-size="18" fill="#122D3D" font-weight="700" text-anchor="start">지금 어려운 쪽</text>
+<line x1="312.31" y1="452.00" x2="585.57" y2="452.00" stroke="#9EB4BD" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="312.31" cy="452.00" r="7" fill="#AB3F1B"/>
+<circle cx="585.57" cy="452.00" r="7" fill="#006B60"/>
+<text x="918.00" y="459.00" font-size="20" fill="#AB3F1B" font-weight="700" text-anchor="end">62.38%</text>
+<text x="1070.00" y="459.00" font-size="20" fill="#006B60" font-weight="700" text-anchor="end">74.80%</text>
+<text x="44.00" y="525.00" font-size="18" fill="#122D3D" font-weight="700" text-anchor="start">연습 최적</text>
+<line x1="684.68" y1="518.00" x2="447.35" y2="518.00" stroke="#9EB4BD" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="684.68" cy="518.00" r="7" fill="#AB3F1B"/>
+<circle cx="447.35" cy="518.00" r="7" fill="#006B60"/>
+<text x="918.00" y="525.00" font-size="20" fill="#AB3F1B" font-weight="700" text-anchor="end">79.30%</text>
+<text x="1070.00" y="525.00" font-size="20" fill="#006B60" font-weight="700" text-anchor="end">68.52%</text>
+<text x="44.00" y="591.00" font-size="18" fill="#122D3D" font-weight="700" text-anchor="start">시험 최적</text>
+<line x1="427.48" y1="584.00" x2="649.54" y2="584.00" stroke="#9EB4BD" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="427.48" cy="584.00" r="7" fill="#AB3F1B"/>
+<circle cx="649.54" cy="584.00" r="7" fill="#006B60"/>
+<text x="918.00" y="591.00" font-size="20" fill="#AB3F1B" font-weight="700" text-anchor="end">67.61%</text>
+<text x="1070.00" y="591.00" font-size="20" fill="#006B60" font-weight="700" text-anchor="end">77.71%</text>
+<line x1="44.00" y1="644.00" x2="1076.00" y2="644.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="692.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">지금 쉬운 쪽을 고르면 무작위보다 연습은 5.78%p 높고 시험은 10.50%p 낮았다.</text>
+<text x="44.00" y="735.00" font-size="17" fill="#476070" font-weight="400" text-anchor="start">처음 두 문제를 다른 과목에서 한 번씩 푼 뒤 쉬운 쪽을 고르면 이번에는 두 점수가 모두 개선됐다.</text>
+</g></svg>

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="624" viewBox="0 0 1120 624" role="img" aria-labelledby="t d">
+<title id="t">두 기록을 그대로 따라가면 2가 먼저 나온다</title>
+<desc id="d">P와 Q가 각각 실패했지만 P의 3, 4번째와 Q의 3번째, P의 첫 번째 이동을 조합해 ABAB로 성공한다.</desc>
+<rect width="1120" height="624" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–048    /    01     ·     두 번의 실패</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">두 기록을 그대로 따라가면 2가 먼저 나온다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">0에서 시작해 1을 거친 뒤 2를 방문해야 한다. 아래 숫자는 실제 장소, 글자는 누른 버튼이다.</text>
+<text x="62.00" y="240.00" font-size="23" fill="#325879" font-weight="700" text-anchor="start">기록 P</text>
+<text x="1046.00" y="240.00" font-size="22" fill="#325879" font-weight="700" text-anchor="end">실패</text>
+<rect x="207.00" y="211.00" width="46.00" height="46.00" fill="#E1E9ED"/>
+<text x="230.00" y="242.00" font-size="24" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<line x1="256.00" y1="234.00" x2="371.00" y2="234.00" stroke="#325879" stroke-width="2" stroke-dasharray="none"/>
+<line x1="362.00" y1="228.00" x2="371.00" y2="234.00" stroke="#325879" stroke-width="2" stroke-dasharray="none"/>
+<line x1="362.00" y1="240.00" x2="371.00" y2="234.00" stroke="#325879" stroke-width="2" stroke-dasharray="none"/>
+<text x="315.00" y="222.00" font-size="22" fill="#325879" font-weight="700" text-anchor="middle">B</text>
+<text x="315.00" y="264.00" font-size="18" fill="#325879" font-weight="700" text-anchor="middle">P1</text>
+<rect x="378.00" y="211.00" width="46.00" height="46.00" fill="#325879"/>
+<text x="401.00" y="242.00" font-size="24" fill="#FFFFFF" font-weight="700" text-anchor="middle">2</text>
+<line x1="427.00" y1="234.00" x2="542.00" y2="234.00" stroke="#325879" stroke-width="2" stroke-dasharray="none"/>
+<line x1="533.00" y1="228.00" x2="542.00" y2="234.00" stroke="#325879" stroke-width="2" stroke-dasharray="none"/>
+<line x1="533.00" y1="240.00" x2="542.00" y2="234.00" stroke="#325879" stroke-width="2" stroke-dasharray="none"/>
+<text x="486.00" y="222.00" font-size="22" fill="#325879" font-weight="700" text-anchor="middle">A</text>
+<text x="486.00" y="264.00" font-size="18" fill="#325879" font-weight="700" text-anchor="middle">P2</text>
+<rect x="549.00" y="211.00" width="46.00" height="46.00" fill="#E1E9ED"/>
+<text x="572.00" y="242.00" font-size="24" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<line x1="598.00" y1="234.00" x2="713.00" y2="234.00" stroke="#325879" stroke-width="2" stroke-dasharray="none"/>
+<line x1="704.00" y1="228.00" x2="713.00" y2="234.00" stroke="#325879" stroke-width="2" stroke-dasharray="none"/>
+<line x1="704.00" y1="240.00" x2="713.00" y2="234.00" stroke="#325879" stroke-width="2" stroke-dasharray="none"/>
+<text x="657.00" y="222.00" font-size="22" fill="#325879" font-weight="700" text-anchor="middle">A</text>
+<text x="657.00" y="264.00" font-size="18" fill="#325879" font-weight="700" text-anchor="middle">P3</text>
+<rect x="720.00" y="211.00" width="46.00" height="46.00" fill="#325879"/>
+<text x="743.00" y="242.00" font-size="24" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<line x1="769.00" y1="234.00" x2="884.00" y2="234.00" stroke="#325879" stroke-width="2" stroke-dasharray="none"/>
+<line x1="875.00" y1="228.00" x2="884.00" y2="234.00" stroke="#325879" stroke-width="2" stroke-dasharray="none"/>
+<line x1="875.00" y1="240.00" x2="884.00" y2="234.00" stroke="#325879" stroke-width="2" stroke-dasharray="none"/>
+<text x="828.00" y="222.00" font-size="22" fill="#325879" font-weight="700" text-anchor="middle">B</text>
+<text x="828.00" y="264.00" font-size="18" fill="#325879" font-weight="700" text-anchor="middle">P4</text>
+<rect x="891.00" y="211.00" width="46.00" height="46.00" fill="#E1E9ED"/>
+<text x="914.00" y="242.00" font-size="24" fill="#122D3D" font-weight="700" text-anchor="middle">3</text>
+<text x="62.00" y="362.00" font-size="23" fill="#AB3F1B" font-weight="700" text-anchor="start">기록 Q</text>
+<text x="1046.00" y="362.00" font-size="22" fill="#AB3F1B" font-weight="700" text-anchor="end">실패</text>
+<rect x="207.00" y="333.00" width="46.00" height="46.00" fill="#E1E9ED"/>
+<text x="230.00" y="364.00" font-size="24" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<line x1="256.00" y1="356.00" x2="371.00" y2="356.00" stroke="#AB3F1B" stroke-width="2" stroke-dasharray="none"/>
+<line x1="362.00" y1="350.00" x2="371.00" y2="356.00" stroke="#AB3F1B" stroke-width="2" stroke-dasharray="none"/>
+<line x1="362.00" y1="362.00" x2="371.00" y2="356.00" stroke="#AB3F1B" stroke-width="2" stroke-dasharray="none"/>
+<text x="315.00" y="344.00" font-size="22" fill="#AB3F1B" font-weight="700" text-anchor="middle">B</text>
+<text x="315.00" y="386.00" font-size="18" fill="#AB3F1B" font-weight="700" text-anchor="middle">Q1</text>
+<rect x="378.00" y="333.00" width="46.00" height="46.00" fill="#AB3F1B"/>
+<text x="401.00" y="364.00" font-size="24" fill="#FFFFFF" font-weight="700" text-anchor="middle">2</text>
+<line x1="427.00" y1="356.00" x2="542.00" y2="356.00" stroke="#AB3F1B" stroke-width="2" stroke-dasharray="none"/>
+<line x1="533.00" y1="350.00" x2="542.00" y2="356.00" stroke="#AB3F1B" stroke-width="2" stroke-dasharray="none"/>
+<line x1="533.00" y1="362.00" x2="542.00" y2="356.00" stroke="#AB3F1B" stroke-width="2" stroke-dasharray="none"/>
+<text x="486.00" y="344.00" font-size="22" fill="#AB3F1B" font-weight="700" text-anchor="middle">B</text>
+<text x="486.00" y="386.00" font-size="18" fill="#AB3F1B" font-weight="700" text-anchor="middle">Q2</text>
+<rect x="549.00" y="333.00" width="46.00" height="46.00" fill="#E1E9ED"/>
+<text x="572.00" y="364.00" font-size="24" fill="#122D3D" font-weight="700" text-anchor="middle">3</text>
+<line x1="598.00" y1="356.00" x2="713.00" y2="356.00" stroke="#AB3F1B" stroke-width="2" stroke-dasharray="none"/>
+<line x1="704.00" y1="350.00" x2="713.00" y2="356.00" stroke="#AB3F1B" stroke-width="2" stroke-dasharray="none"/>
+<line x1="704.00" y1="362.00" x2="713.00" y2="356.00" stroke="#AB3F1B" stroke-width="2" stroke-dasharray="none"/>
+<text x="657.00" y="344.00" font-size="22" fill="#AB3F1B" font-weight="700" text-anchor="middle">A</text>
+<text x="657.00" y="386.00" font-size="18" fill="#AB3F1B" font-weight="700" text-anchor="middle">Q3</text>
+<rect x="720.00" y="333.00" width="46.00" height="46.00" fill="#E1E9ED"/>
+<text x="743.00" y="364.00" font-size="24" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<line x1="769.00" y1="356.00" x2="884.00" y2="356.00" stroke="#AB3F1B" stroke-width="2" stroke-dasharray="none"/>
+<line x1="875.00" y1="350.00" x2="884.00" y2="356.00" stroke="#AB3F1B" stroke-width="2" stroke-dasharray="none"/>
+<line x1="875.00" y1="362.00" x2="884.00" y2="356.00" stroke="#AB3F1B" stroke-width="2" stroke-dasharray="none"/>
+<text x="828.00" y="344.00" font-size="22" fill="#AB3F1B" font-weight="700" text-anchor="middle">A</text>
+<text x="828.00" y="386.00" font-size="18" fill="#AB3F1B" font-weight="700" text-anchor="middle">Q4</text>
+<rect x="891.00" y="333.00" width="46.00" height="46.00" fill="#AB3F1B"/>
+<text x="914.00" y="364.00" font-size="24" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<rect x="38.00" y="423.00" width="1044.00" height="120.00" fill="#EDF4F6"/>
+<text x="62.00" y="484.00" font-size="23" fill="#006B60" font-weight="700" text-anchor="start">새 경로</text>
+<text x="1046.00" y="484.00" font-size="22" fill="#006B60" font-weight="700" text-anchor="end">성공</text>
+<rect x="207.00" y="455.00" width="46.00" height="46.00" fill="#E1E9ED"/>
+<text x="230.00" y="486.00" font-size="24" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<line x1="256.00" y1="478.00" x2="371.00" y2="478.00" stroke="#325879" stroke-width="2" stroke-dasharray="none"/>
+<line x1="362.00" y1="472.00" x2="371.00" y2="478.00" stroke="#325879" stroke-width="2" stroke-dasharray="none"/>
+<line x1="362.00" y1="484.00" x2="371.00" y2="478.00" stroke="#325879" stroke-width="2" stroke-dasharray="none"/>
+<text x="315.00" y="466.00" font-size="22" fill="#325879" font-weight="700" text-anchor="middle">A</text>
+<text x="315.00" y="508.00" font-size="18" fill="#325879" font-weight="700" text-anchor="middle">P3</text>
+<rect x="378.00" y="455.00" width="46.00" height="46.00" fill="#006B60"/>
+<text x="401.00" y="486.00" font-size="24" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<line x1="427.00" y1="478.00" x2="542.00" y2="478.00" stroke="#325879" stroke-width="2" stroke-dasharray="none"/>
+<line x1="533.00" y1="472.00" x2="542.00" y2="478.00" stroke="#325879" stroke-width="2" stroke-dasharray="none"/>
+<line x1="533.00" y1="484.00" x2="542.00" y2="478.00" stroke="#325879" stroke-width="2" stroke-dasharray="none"/>
+<text x="486.00" y="466.00" font-size="22" fill="#325879" font-weight="700" text-anchor="middle">B</text>
+<text x="486.00" y="508.00" font-size="18" fill="#325879" font-weight="700" text-anchor="middle">P4</text>
+<rect x="549.00" y="455.00" width="46.00" height="46.00" fill="#E1E9ED"/>
+<text x="572.00" y="486.00" font-size="24" fill="#122D3D" font-weight="700" text-anchor="middle">3</text>
+<line x1="598.00" y1="478.00" x2="713.00" y2="478.00" stroke="#AB3F1B" stroke-width="2" stroke-dasharray="none"/>
+<line x1="704.00" y1="472.00" x2="713.00" y2="478.00" stroke="#AB3F1B" stroke-width="2" stroke-dasharray="none"/>
+<line x1="704.00" y1="484.00" x2="713.00" y2="478.00" stroke="#AB3F1B" stroke-width="2" stroke-dasharray="none"/>
+<text x="657.00" y="466.00" font-size="22" fill="#AB3F1B" font-weight="700" text-anchor="middle">A</text>
+<text x="657.00" y="508.00" font-size="18" fill="#AB3F1B" font-weight="700" text-anchor="middle">Q3</text>
+<rect x="720.00" y="455.00" width="46.00" height="46.00" fill="#E1E9ED"/>
+<text x="743.00" y="486.00" font-size="24" fill="#122D3D" font-weight="700" text-anchor="middle">0</text>
+<line x1="769.00" y1="478.00" x2="884.00" y2="478.00" stroke="#325879" stroke-width="2" stroke-dasharray="none"/>
+<line x1="875.00" y1="472.00" x2="884.00" y2="478.00" stroke="#325879" stroke-width="2" stroke-dasharray="none"/>
+<line x1="875.00" y1="484.00" x2="884.00" y2="478.00" stroke="#325879" stroke-width="2" stroke-dasharray="none"/>
+<text x="828.00" y="466.00" font-size="22" fill="#325879" font-weight="700" text-anchor="middle">B</text>
+<text x="828.00" y="508.00" font-size="18" fill="#325879" font-weight="700" text-anchor="middle">P1</text>
+<rect x="891.00" y="455.00" width="46.00" height="46.00" fill="#006B60"/>
+<text x="914.00" y="486.00" font-size="24" fill="#FFFFFF" font-weight="700" text-anchor="middle">2</text>
+<line x1="44.00" y1="559.00" x2="1076.00" y2="559.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="599.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">P3은 기록 P의 세 번째 이동이다. 한 기록의 시작 부분에 다른 기록의 연속 구간을 붙이는 방식은 실패한다.</text>
+</g></svg>

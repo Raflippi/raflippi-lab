@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="629" viewBox="0 0 1120 629" role="img" aria-labelledby="t d">
+<title id="t">미래는 전부 예측해도 처음 규칙은 45.77%만 확정했다</title>
+<desc id="d">이후 결과는 13회에 모두 확정했다. 처음 규칙의 확정은 14회에 1001건에서 멈췄다.</desc>
+<rect width="1120" height="629" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–065    /    01     ·     초기화 없는 한 번의 기록</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">미래는 전부 예측해도 처음 규칙은 45.77%만 확정했다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">세 위치 중 두 곳은 똑같이 보인다. 2,187가지 경우에서 각 목표에 가장 좋은 행동 절차를 따로 골랐다.</text>
+<text x="105.00" y="494.00" font-size="17" fill="#476070" font-weight="600" text-anchor="end">0%</text>
+<line x1="121.00" y1="487.00" x2="1058.00" y2="487.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="105.00" y="428.00" font-size="17" fill="#476070" font-weight="600" text-anchor="end">25%</text>
+<line x1="121.00" y1="421.00" x2="1058.00" y2="421.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="105.00" y="362.00" font-size="17" fill="#476070" font-weight="600" text-anchor="end">50%</text>
+<line x1="121.00" y1="355.00" x2="1058.00" y2="355.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="105.00" y="296.00" font-size="17" fill="#476070" font-weight="600" text-anchor="end">75%</text>
+<line x1="121.00" y1="289.00" x2="1058.00" y2="289.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="105.00" y="230.00" font-size="17" fill="#476070" font-weight="600" text-anchor="end">100%</text>
+<line x1="121.00" y1="223.00" x2="1058.00" y2="223.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="132.00" y="519.00" font-size="17" fill="#476070" font-weight="600" text-anchor="middle">0회</text>
+<text x="260.00" y="519.00" font-size="17" fill="#476070" font-weight="600" text-anchor="middle">2회</text>
+<text x="388.00" y="519.00" font-size="17" fill="#476070" font-weight="600" text-anchor="middle">4회</text>
+<text x="516.00" y="519.00" font-size="17" fill="#476070" font-weight="600" text-anchor="middle">6회</text>
+<text x="644.00" y="519.00" font-size="17" fill="#476070" font-weight="600" text-anchor="middle">8회</text>
+<text x="772.00" y="519.00" font-size="17" fill="#476070" font-weight="600" text-anchor="middle">10회</text>
+<text x="900.00" y="519.00" font-size="17" fill="#476070" font-weight="600" text-anchor="middle">12회</text>
+<text x="1028.00" y="519.00" font-size="17" fill="#476070" font-weight="600" text-anchor="middle">14회</text>
+<line x1="132.00" y1="487.00" x2="196.00" y2="487.00" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="196.00" y1="487.00" x2="260.00" y2="477.22" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="260.00" y1="477.22" x2="324.00" y2="470.70" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="324.00" y1="470.70" x2="388.00" y2="466.36" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="388.00" y1="466.36" x2="452.00" y2="460.56" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="452.00" y1="460.56" x2="516.00" y2="402.62" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="516.00" y1="402.62" x2="580.00" y2="377.51" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="580.00" y1="377.51" x2="644.00" y2="349.27" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="644.00" y1="349.27" x2="708.00" y2="305.57" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="708.00" y1="305.57" x2="772.00" y2="272.25" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="772.00" y1="272.25" x2="836.00" y2="243.04" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="836.00" y1="243.04" x2="900.00" y2="226.14" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="900.00" y1="226.14" x2="964.00" y2="223.00" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<line x1="964.00" y1="223.00" x2="1028.00" y2="223.00" stroke="#006B60" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="132.00" cy="487.00" r="7" fill="#006B60"/>
+<circle cx="196.00" cy="487.00" r="7" fill="#006B60"/>
+<circle cx="260.00" cy="477.22" r="7" fill="#006B60"/>
+<circle cx="324.00" cy="470.70" r="7" fill="#006B60"/>
+<circle cx="388.00" cy="466.36" r="7" fill="#006B60"/>
+<circle cx="452.00" cy="460.56" r="7" fill="#006B60"/>
+<circle cx="516.00" cy="402.62" r="7" fill="#006B60"/>
+<circle cx="580.00" cy="377.51" r="7" fill="#006B60"/>
+<circle cx="644.00" cy="349.27" r="7" fill="#006B60"/>
+<circle cx="708.00" cy="305.57" r="7" fill="#006B60"/>
+<circle cx="772.00" cy="272.25" r="7" fill="#006B60"/>
+<circle cx="836.00" cy="243.04" r="7" fill="#006B60"/>
+<circle cx="900.00" cy="226.14" r="7" fill="#006B60"/>
+<circle cx="964.00" cy="223.00" r="7" fill="#006B60"/>
+<circle cx="1028.00" cy="223.00" r="7" fill="#006B60"/>
+<circle cx="148.00" cy="187.00" r="7" fill="#006B60"/>
+<text x="166.00" y="194.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">지금부터 모든 결과</text>
+<line x1="132.00" y1="487.00" x2="196.00" y2="487.00" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="196.00" y1="487.00" x2="260.00" y2="477.22" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="260.00" y1="477.22" x2="324.00" y2="477.22" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="324.00" y1="477.22" x2="388.00" y2="477.22" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="388.00" y1="477.22" x2="452.00" y2="472.88" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="452.00" y1="472.88" x2="516.00" y2="472.88" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="516.00" y1="472.88" x2="580.00" y2="468.29" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="580.00" y1="468.29" x2="644.00" y2="442.70" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="644.00" y1="442.70" x2="708.00" y2="420.97" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="708.00" y1="420.97" x2="772.00" y2="395.86" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="772.00" y1="395.86" x2="836.00" y2="376.55" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="836.00" y1="376.55" x2="900.00" y2="368.34" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="900.00" y1="368.34" x2="964.00" y2="366.65" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<line x1="964.00" y1="366.65" x2="1028.00" y2="366.17" stroke="#AB3F1B" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="132.00" cy="487.00" r="7" fill="#AB3F1B"/>
+<circle cx="196.00" cy="487.00" r="7" fill="#AB3F1B"/>
+<circle cx="260.00" cy="477.22" r="7" fill="#AB3F1B"/>
+<circle cx="324.00" cy="477.22" r="7" fill="#AB3F1B"/>
+<circle cx="388.00" cy="477.22" r="7" fill="#AB3F1B"/>
+<circle cx="452.00" cy="472.88" r="7" fill="#AB3F1B"/>
+<circle cx="516.00" cy="472.88" r="7" fill="#AB3F1B"/>
+<circle cx="580.00" cy="468.29" r="7" fill="#AB3F1B"/>
+<circle cx="644.00" cy="442.70" r="7" fill="#AB3F1B"/>
+<circle cx="708.00" cy="420.97" r="7" fill="#AB3F1B"/>
+<circle cx="772.00" cy="395.86" r="7" fill="#AB3F1B"/>
+<circle cx="836.00" cy="376.55" r="7" fill="#AB3F1B"/>
+<circle cx="900.00" cy="368.34" r="7" fill="#AB3F1B"/>
+<circle cx="964.00" cy="366.65" r="7" fill="#AB3F1B"/>
+<circle cx="1028.00" cy="366.17" r="7" fill="#AB3F1B"/>
+<circle cx="562.00" cy="187.00" r="7" fill="#AB3F1B"/>
+<text x="580.00" y="194.00" font-size="18" fill="#AB3F1B" font-weight="700" text-anchor="start">처음 선택하지 않은 길까지</text>
+<text x="1002.00" y="269.00" font-size="19" fill="#006B60" font-weight="600" text-anchor="end">13회에 2,187건</text>
+<text x="1039.00" y="335.00" font-size="19" fill="#AB3F1B" font-weight="600" text-anchor="end">14회에 1,001건</text>
+<line x1="44.00" y1="554.00" x2="1076.00" y2="554.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="594.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">장면을 본 뒤 다음 행동을 바꿀 수 있다. 점마다 필요한 행동 횟수 한도와 목표를 미리 알려 주었다.</text>
+</g></svg>

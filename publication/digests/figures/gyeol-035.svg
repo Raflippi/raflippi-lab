@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="720" viewBox="0 0 1120 720" role="img" aria-labelledby="t d">
+<title id="t">어느 쪽이 실패를 고치는지가 중요했다</title>
+<desc id="d">발신자만 실패를 고친 경우 정확도 95.91%, 둘 다 고친 경우 50%다. 정확도와 완성률을 함께 표시한다.</desc>
+<rect width="1120" height="720" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–035    /    01     ·     두 신호로 16회 훈련</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">어느 쪽이 실패를 고치는지가 중요했다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">각 행은 상황 두 가지와 신호 두 가지를 쓴다. 두 학습자의 표는 비어 있는 상태에서 출발한다.</text>
+<rect x="44.00" y="180.00" width="23.00" height="14.00" fill="#006B60"/>
+<text x="82.00" y="194.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">새 상황 정답률</text>
+<rect x="293.00" y="180.00" width="23.00" height="14.00" fill="#325879"/>
+<text x="331.00" y="194.00" font-size="18" fill="#325879" font-weight="700" text-anchor="start">약속 완성률</text>
+<text x="1072.00" y="194.00" font-size="17" fill="#476070" font-weight="400" text-anchor="end">합성 실험   /   단위 %</text>
+<line x1="312.00" y1="249.00" x2="312.00" y2="600.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="312.00" y="235.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">0</text>
+<line x1="478.25" y1="249.00" x2="478.25" y2="600.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="478.25" y="235.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">25</text>
+<line x1="644.50" y1="249.00" x2="644.50" y2="600.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="644.50" y="235.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">50</text>
+<line x1="810.75" y1="249.00" x2="810.75" y2="600.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="810.75" y="235.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">75</text>
+<line x1="977.00" y1="249.00" x2="977.00" y2="600.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="977.00" y="235.00" font-size="17" fill="#476070" font-weight="400" text-anchor="middle">100</text>
+<text x="44.00" y="286.00" font-size="22" fill="#122D3D" font-weight="700" text-anchor="start">발신자만 고침</text>
+<text x="44.00" y="313.00" font-size="16" fill="#476070" font-weight="400" text-anchor="start">FW</text>
+<rect x="312.00" y="265.00" width="637.81" height="19.00" fill="#006B60"/>
+<text x="961.81" y="281.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">95.91</text>
+<rect x="312.00" y="293.00" width="588.09" height="19.00" fill="#325879"/>
+<text x="912.09" y="309.00" font-size="18" fill="#325879" font-weight="700" text-anchor="start">88.43</text>
+<text x="44.00" y="376.00" font-size="22" fill="#122D3D" font-weight="700" text-anchor="start">둘 다 성공만 기록</text>
+<text x="44.00" y="403.00" font-size="16" fill="#476070" font-weight="400" text-anchor="start">WW</text>
+<rect x="312.00" y="355.00" width="625.74" height="19.00" fill="#006B60"/>
+<text x="949.74" y="371.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">94.10</text>
+<rect x="312.00" y="383.00" width="560.32" height="19.00" fill="#325879"/>
+<text x="884.32" y="399.00" font-size="18" fill="#325879" font-weight="700" text-anchor="start">84.26</text>
+<text x="44.00" y="466.00" font-size="22" fill="#122D3D" font-weight="700" text-anchor="start">수신자만 고침</text>
+<text x="44.00" y="493.00" font-size="16" fill="#476070" font-weight="400" text-anchor="start">WF</text>
+<rect x="312.00" y="445.00" width="576.84" height="19.00" fill="#006B60"/>
+<text x="900.84" y="461.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">86.74</text>
+<rect x="312.00" y="473.00" width="484.55" height="19.00" fill="#325879"/>
+<text x="808.55" y="489.00" font-size="18" fill="#325879" font-weight="700" text-anchor="start">72.86</text>
+<text x="44.00" y="556.00" font-size="22" fill="#122D3D" font-weight="700" text-anchor="start">둘 다 고침</text>
+<text x="44.00" y="583.00" font-size="16" fill="#476070" font-weight="400" text-anchor="start">FF</text>
+<rect x="312.00" y="535.00" width="332.50" height="19.00" fill="#006B60"/>
+<text x="656.50" y="551.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">50.00</text>
+<rect x="312.00" y="563.00" width="83.12" height="19.00" fill="#325879"/>
+<text x="407.12" y="579.00" font-size="18" fill="#325879" font-weight="700" text-anchor="start">12.50</text>
+<line x1="44.00" y1="623.00" x2="1076.00" y2="623.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="660.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">새 상황을 잘 맞혀도 두 상황의 뜻을 모두 확실히 익힌 것은 아니다.</text>
+<text x="44.00" y="695.00" font-size="18" fill="#476070" font-weight="400" text-anchor="start">성공하면 두 표에 선택을 쓴다. 실패할 때 고치는 쪽은 방금 택하지 않은 값을 대신 쓴다.</text>
+</g></svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="619" viewBox="0 0 1120 619" role="img" aria-labelledby="t d">
+<title id="t">성공은 96건 줄고, 갈 수 있는 목표는 4,368건 늘었다</title>
+<desc id="d">첫 A가 제자리일 때 멈추면 최고 성공 수의 99.94%를 유지한다. 두 번째 중단 조건은 AA로 돌아온 때다.</desc>
+<rect width="1120" height="619" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–050    /    01     ·     멈추는 조건</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">성공은 96건 줄고, 갈 수 있는 목표는 4,368건 늘었다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">각 행은 같은 세계와 목표 262,144쌍이다. 손실은 이후에 아무리 움직여도 다시 닿지 못하는 목표 수다.</text>
+<text x="44.00" y="208.00" font-size="19" fill="#476070" font-weight="700" text-anchor="start">탐색 규칙</text>
+<text x="358.00" y="208.00" font-size="19" fill="#006B60" font-weight="700" text-anchor="start">두 동작 안에 성공</text>
+<text x="755.00" y="208.00" font-size="19" fill="#AB3F1B" font-weight="700" text-anchor="start">영구히 잃은 목표</text>
+<text x="44.00" y="266.00" font-size="21" fill="#122D3D" font-weight="400" text-anchor="start">성공 수 최대</text>
+<rect x="358.00" y="247.00" width="212.00" height="20.00" fill="#D4E0E5"/>
+<rect x="358.00" y="247.00" width="198.28" height="20.00" fill="#006B60"/>
+<text x="672.00" y="266.00" font-size="22" fill="#006B60" font-weight="700" text-anchor="end">168,352</text>
+<rect x="755.00" y="247.00" width="212.00" height="20.00" fill="#D4E0E5"/>
+<rect x="755.00" y="247.00" width="198.43" height="20.00" fill="#AB3F1B"/>
+<text x="1069.00" y="266.00" font-size="22" fill="#AB3F1B" font-weight="700" text-anchor="end">28,080</text>
+<rect x="28.00" y="300.00" width="1064.00" height="58.00" fill="#EDF4F6"/>
+<text x="44.00" y="336.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">첫 A가 제자리면 멈춤</text>
+<rect x="358.00" y="317.00" width="212.00" height="20.00" fill="#D4E0E5"/>
+<rect x="358.00" y="317.00" width="198.17" height="20.00" fill="#006B60"/>
+<text x="672.00" y="336.00" font-size="22" fill="#006B60" font-weight="700" text-anchor="end">168,256</text>
+<rect x="755.00" y="317.00" width="212.00" height="20.00" fill="#D4E0E5"/>
+<rect x="755.00" y="317.00" width="167.56" height="20.00" fill="#AB3F1B"/>
+<text x="1069.00" y="336.00" font-size="22" fill="#AB3F1B" font-weight="700" text-anchor="end">23,712</text>
+<text x="44.00" y="406.00" font-size="21" fill="#122D3D" font-weight="400" text-anchor="start">AA로 돌아와도 멈춤</text>
+<rect x="358.00" y="387.00" width="212.00" height="20.00" fill="#D4E0E5"/>
+<rect x="358.00" y="387.00" width="197.49" height="20.00" fill="#006B60"/>
+<text x="672.00" y="406.00" font-size="22" fill="#006B60" font-weight="700" text-anchor="end">167,680</text>
+<rect x="755.00" y="387.00" width="212.00" height="20.00" fill="#D4E0E5"/>
+<rect x="755.00" y="387.00" width="156.03" height="20.00" fill="#AB3F1B"/>
+<text x="1069.00" y="406.00" font-size="22" fill="#AB3F1B" font-weight="700" text-anchor="end">22,080</text>
+<text x="44.00" y="476.00" font-size="21" fill="#122D3D" font-weight="400" text-anchor="start">처음부터 대기</text>
+<rect x="358.00" y="457.00" width="212.00" height="20.00" fill="#D4E0E5"/>
+<rect x="358.00" y="457.00" width="178.49" height="20.00" fill="#006B60"/>
+<text x="672.00" y="476.00" font-size="22" fill="#006B60" font-weight="700" text-anchor="end">151,552</text>
+<rect x="755.00" y="457.00" width="212.00" height="20.00" fill="#D4E0E5"/>
+<rect x="755.00" y="457.00" width="0.00" height="20.00" fill="#AB3F1B"/>
+<text x="1069.00" y="476.00" font-size="22" fill="#AB3F1B" font-weight="700" text-anchor="end">0</text>
+<text x="358.00" y="525.00" font-size="17" fill="#476070" font-weight="400" text-anchor="start">0 ~ 180,000건</text>
+<text x="755.00" y="525.00" font-size="17" fill="#476070" font-weight="400" text-anchor="start">0 ~ 30,000건</text>
+<line x1="44.00" y1="554.00" x2="1076.00" y2="554.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="594.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">중단 조건은 위에서부터 하나씩 더했다. 이미 목표에 서 있으면 누르지 않고 성공한다.</text>
+</g></svg>

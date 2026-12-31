@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="678" viewBox="0 0 1120 678" role="img" aria-labelledby="t d">
+<title id="t">똑같이 12건을 맞혀도 확정한 수는 다르다</title>
+<desc id="d">시간 12칸의 두 계획은 각각 5건과 2건을 확정한다. 입력 보류를 6회 허용한 24칸 계획은 모두 확정한다.</desc>
+<rect width="1120" height="678" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–067    /    01     ·     강제 응답과 확정</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">똑같이 12건을 맞혀도 확정한 수는 다르다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">길이 3의 원인 8개 × 지연 0·1·2칸  ·  각 줄은 24가지 과제  ·  시간은 마지막 원인 발생까지</text>
+<rect x="290.00" y="177.00" width="16.00" height="16.00" fill="#006B60"/>
+<text x="318.00" y="192.00" font-size="18" fill="#122D3D" font-weight="400" text-anchor="start">확정</text>
+<rect x="515.00" y="177.00" width="16.00" height="16.00" fill="#325879"/>
+<text x="543.00" y="192.00" font-size="18" fill="#122D3D" font-weight="400" text-anchor="start">추측으로 맞힘</text>
+<rect x="740.00" y="177.00" width="16.00" height="16.00" fill="#D4E0E5"/>
+<text x="768.00" y="192.00" font-size="18" fill="#122D3D" font-weight="400" text-anchor="start">오답</text>
+<text x="44.00" y="254.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">최단</text>
+<text x="236.00" y="254.00" font-size="20" fill="#476070" font-weight="600" text-anchor="end">10칸</text>
+<rect x="269.00" y="230.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="294.00" y="230.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="319.00" y="230.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="344.00" y="230.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="369.00" y="230.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="394.00" y="230.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="419.00" y="230.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="444.00" y="230.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="469.00" y="230.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="494.00" y="230.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="519.00" y="230.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="544.00" y="230.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="569.00" y="230.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="594.00" y="230.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="619.00" y="230.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="644.00" y="230.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="669.00" y="230.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="694.00" y="230.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="719.00" y="230.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="744.00" y="230.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="769.00" y="230.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="794.00" y="230.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="819.00" y="230.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="844.00" y="230.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<text x="1072.00" y="254.00" font-size="20" fill="#006B60" font-weight="600" text-anchor="end">확정 2  ·  정답 10</text>
+<text x="44.00" y="330.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">계획 가</text>
+<text x="236.00" y="330.00" font-size="20" fill="#476070" font-weight="600" text-anchor="end">12칸</text>
+<rect x="269.00" y="306.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="294.00" y="306.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="319.00" y="306.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="344.00" y="306.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="369.00" y="306.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="394.00" y="306.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="419.00" y="306.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="444.00" y="306.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="469.00" y="306.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="494.00" y="306.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="519.00" y="306.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="544.00" y="306.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="569.00" y="306.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="594.00" y="306.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="619.00" y="306.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="644.00" y="306.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="669.00" y="306.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="694.00" y="306.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="719.00" y="306.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="744.00" y="306.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="769.00" y="306.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="794.00" y="306.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="819.00" y="306.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="844.00" y="306.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<text x="1072.00" y="330.00" font-size="20" fill="#006B60" font-weight="600" text-anchor="end">확정 5  ·  정답 12</text>
+<text x="44.00" y="406.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">계획 나</text>
+<text x="236.00" y="406.00" font-size="20" fill="#476070" font-weight="600" text-anchor="end">12칸</text>
+<rect x="269.00" y="382.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="294.00" y="382.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="319.00" y="382.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="344.00" y="382.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="369.00" y="382.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="394.00" y="382.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="419.00" y="382.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="444.00" y="382.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="469.00" y="382.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="494.00" y="382.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="519.00" y="382.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="544.00" y="382.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="569.00" y="382.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="594.00" y="382.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="619.00" y="382.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="644.00" y="382.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="669.00" y="382.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="694.00" y="382.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="719.00" y="382.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="744.00" y="382.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="769.00" y="382.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="794.00" y="382.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="819.00" y="382.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="844.00" y="382.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<text x="1072.00" y="406.00" font-size="20" fill="#006B60" font-weight="600" text-anchor="end">확정 2  ·  정답 12</text>
+<text x="44.00" y="482.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">계속 입력</text>
+<text x="236.00" y="482.00" font-size="20" fill="#476070" font-weight="600" text-anchor="end">18칸</text>
+<rect x="269.00" y="458.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="294.00" y="458.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="319.00" y="458.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="344.00" y="458.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="369.00" y="458.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="394.00" y="458.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="419.00" y="458.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="444.00" y="458.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="469.00" y="458.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="494.00" y="458.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="519.00" y="458.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="544.00" y="458.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="569.00" y="458.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="594.00" y="458.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="619.00" y="458.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="644.00" y="458.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="669.00" y="458.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="694.00" y="458.00" width="22.00" height="34.00" fill="#325879"/>
+<rect x="719.00" y="458.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="744.00" y="458.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="769.00" y="458.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="794.00" y="458.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="819.00" y="458.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<rect x="844.00" y="458.00" width="22.00" height="34.00" fill="#D4E0E5"/>
+<text x="1072.00" y="482.00" font-size="20" fill="#006B60" font-weight="600" text-anchor="end">확정 14  ·  정답 18</text>
+<text x="44.00" y="558.00" font-size="21" fill="#122D3D" font-weight="700" text-anchor="start">6칸 보류</text>
+<text x="236.00" y="558.00" font-size="20" fill="#476070" font-weight="600" text-anchor="end">24칸</text>
+<rect x="269.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="294.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="319.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="344.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="369.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="394.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="419.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="444.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="469.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="494.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="519.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="544.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="569.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="594.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="619.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="644.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="669.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="694.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="719.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="744.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="769.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="794.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="819.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<rect x="844.00" y="534.00" width="22.00" height="34.00" fill="#006B60"/>
+<text x="1072.00" y="558.00" font-size="20" fill="#006B60" font-weight="600" text-anchor="end">확정 24  ·  정답 24</text>
+<line x1="44.00" y1="603.00" x2="1076.00" y2="603.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="643.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">막대 안의 칸은 정답 여부에 따라 정렬했다. 실제 알림이 도착한 순서와는 다르다.</text>
+</g></svg>

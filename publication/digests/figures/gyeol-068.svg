@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="670" viewBox="0 0 1120 670" role="img" aria-labelledby="t d">
+<title id="t">93.75%를 맞히고도 자기 역할은 한 번도 확정하지 못했다</title>
+<desc id="d">같은 신호, 독립 신호, 중복 없는 신호에서 개인 정답률과 본인 확정률이 갈린다.</desc>
+<rect width="1120" height="670" fill="#FFFFFF"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="44.00" y="33.00" width="6.00" height="20.00" fill="#006B60"/>
+<text x="64.00" y="50.00" font-size="18" fill="#006B60" font-weight="700" text-anchor="start">GYEOL–068    /    01     ·     신호 배정과 판단</text>
+<text x="44.00" y="103.00" font-size="34" fill="#122D3D" font-weight="700" text-anchor="start">93.75%를 맞히고도 자기 역할은 한 번도 확정하지 못했다</text>
+<text x="44.00" y="146.00" font-size="20" fill="#476070" font-weight="400" text-anchor="start">개인 신호 8개  ·  버튼 2개  ·  4회 시도  ·  표시 대응은 숨겼다. 정답에는 추측도 포함한다.</text>
+<rect x="212.00" y="188.00" width="19.00" height="19.00" fill="#325879"/>
+<text x="246.00" y="204.00" font-size="19" fill="#122D3D" font-weight="400" text-anchor="start">개인 정답 / 양쪽 판단</text>
+<rect x="552.00" y="188.00" width="19.00" height="19.00" fill="#006B60"/>
+<text x="586.00" y="204.00" font-size="19" fill="#122D3D" font-weight="400" text-anchor="start">본인 확정 / 입력이 반영된 경우</text>
+<text x="50.00" y="292.00" font-size="22" fill="#122D3D" font-weight="700" text-anchor="start">늘 같음</text>
+<rect x="222.00" y="250.00" width="574.00" height="32.00" fill="#EDF4F6"/>
+<rect x="222.00" y="250.00" width="287.00" height="32.00" fill="#325879"/>
+<text x="943.00" y="272.00" font-size="19" fill="#122D3D" font-weight="600" text-anchor="end">16 / 32</text>
+<text x="1070.00" y="272.00" font-size="19" fill="#325879" font-weight="600" text-anchor="end">50.00%</text>
+<rect x="222.00" y="292.00" width="574.00" height="32.00" fill="#EDF4F6"/>
+<text x="943.00" y="314.00" font-size="19" fill="#122D3D" font-weight="600" text-anchor="end">0 / 16</text>
+<text x="1070.00" y="314.00" font-size="19" fill="#006B60" font-weight="600" text-anchor="end">0.00%</text>
+<text x="50.00" y="407.00" font-size="22" fill="#122D3D" font-weight="700" text-anchor="start">독립 추첨</text>
+<rect x="222.00" y="365.00" width="574.00" height="32.00" fill="#EDF4F6"/>
+<rect x="222.00" y="365.00" width="538.12" height="32.00" fill="#325879"/>
+<text x="943.00" y="387.00" font-size="19" fill="#122D3D" font-weight="600" text-anchor="end">240 / 256</text>
+<text x="1070.00" y="387.00" font-size="19" fill="#325879" font-weight="600" text-anchor="end">93.75%</text>
+<rect x="222.00" y="407.00" width="574.00" height="32.00" fill="#EDF4F6"/>
+<text x="943.00" y="429.00" font-size="19" fill="#122D3D" font-weight="600" text-anchor="end">0 / 128</text>
+<text x="1070.00" y="429.00" font-size="19" fill="#006B60" font-weight="600" text-anchor="end">0.00%</text>
+<text x="50.00" y="522.00" font-size="22" fill="#122D3D" font-weight="700" text-anchor="start">중복 금지</text>
+<rect x="222.00" y="480.00" width="574.00" height="32.00" fill="#EDF4F6"/>
+<rect x="222.00" y="480.00" width="574.00" height="32.00" fill="#325879"/>
+<text x="943.00" y="502.00" font-size="19" fill="#122D3D" font-weight="600" text-anchor="end">224 / 224</text>
+<text x="1070.00" y="502.00" font-size="19" fill="#325879" font-weight="600" text-anchor="end">100.00%</text>
+<rect x="222.00" y="522.00" width="574.00" height="32.00" fill="#EDF4F6"/>
+<rect x="222.00" y="522.00" width="574.00" height="32.00" fill="#006B60"/>
+<text x="943.00" y="544.00" font-size="19" fill="#122D3D" font-weight="600" text-anchor="end">112 / 112</text>
+<text x="1070.00" y="544.00" font-size="19" fill="#006B60" font-weight="600" text-anchor="end">100.00%</text>
+<line x1="44.00" y1="595.00" x2="1076.00" y2="595.00" stroke="#D4E0E5" stroke-width="1" stroke-dasharray="none"/>
+<text x="44.00" y="635.00" font-size="19" fill="#476070" font-weight="400" text-anchor="start">독립 추첨에서는 상대가 나와 같은 신호를 뽑았을 가능성이 남는다. 그것만으로도 본인 확정은 막힌다.</text>
+</g></svg>
