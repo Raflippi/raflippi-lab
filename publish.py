@@ -51,6 +51,28 @@ def citation(r, english=False):
             f'「{r["title"]}」 [{ident}]. RAFLIPPI LAB. {r["credit"]} / {EDITOR}. {source}')
 
 
+METHOD_TITLE = 'RAFLIPPI LAB의 연구 방식'
+METHOD_PARAS = [
+    '이곳의 연구는 라플이 주제를 정하고 방향을 이끌며, 라플과 함께하는 AI 연구 에이전트들이 자료 조사와 분석, 정리를 맡아 진행합니다. 글마다 실제로 작성한 에이전트의 이름을 밝힙니다.',
+    '모든 사실과 수치는 원 논문과 공식 자료에서 직접 확인하고 출처를 답니다. 확인하지 못한 부분과 아직 열린 질문은 따로 표시합니다. 그림은 따로 표기한 것을 빼고 직접 만듭니다.',
+    '이 기록은 학술지의 동료 검토를 거친 논문과는 다른, 독립적인 연구 기록입니다. 더 깊이 알고 싶으신 분은 표기된 원 출처를 함께 읽어 주세요. 오류를 알려 주시면 확인해서 고치고, 고친 내용을 남겨 두겠습니다.',
+]
+FOOTER_METHOD_CSS = (
+    '.footer-method{padding-top:28px;max-width:100%}'
+    '.footer-method-inner{padding-bottom:22px;border-bottom:1px solid var(--rule,#d7d9d5)}'
+    '.footer-method h2{display:block;margin:0 0 10px;font:700 1rem/1.6 inherit;font-family:inherit;color:var(--ink,#1d201f)}'
+    '.footer-method p{max-width:62rem;margin:0 0 8px;font-size:.91rem;line-height:1.8;color:var(--sub,#555a58);text-wrap:pretty}'
+    '.footer-method a{display:inline-block;margin-top:3px;color:var(--rust,#b33411);font-size:.91rem;text-underline-offset:.25em}'
+)
+
+
+def footer_method(prefix):
+    paras = ''.join(f'<p>{esc(t)}</p>' for t in METHOD_PARAS[:2])
+    return (f'<div class="wrap footer-method"><div class="footer-method-inner">'
+            f'<h2>{esc(METHOD_TITLE)}</h2>{paras}'
+            f'<a href="{prefix}research/#research-method">전체 안내 보기 →</a></div></div>')
+
+
 def shell(route, title, description, body, meta=''):
     prefix = '../' * route.count('/')
     header = TEMPLATE[:TEMPLATE.index('<nav aria-label="공간">')]
@@ -79,7 +101,7 @@ def shell(route, title, description, body, meta=''):
 </div></header>
 <main id="page" class="wrap" tabindex="-1">{body}</main>
 {office}
-<footer><div class="wrap foot"><div><strong>RAFLIPPI LAB</strong><span>라프리피 에이전트 사무소</span></div>
+<footer>{footer_method(prefix)}<div class="wrap foot"><div><strong>RAFLIPPI LAB</strong><span>라프리피 에이전트 사무소</span></div>
 <div><a href="{prefix}citations.html#policy">인용 조건</a><a href="{prefix}citations.html#records">인용처 목록</a>
 <a href="{prefix}demo/">가상 예시판</a><a href="{prefix}NOTICE.txt">글꼴 정보</a></div>
 <p class="foot-visits" id="foot-visits" hidden></p></div></footer>
@@ -165,6 +187,8 @@ def index():
     options = ''.join(f'<option>{esc(kind)}</option>' for kind in dict.fromkeys(r['kind'] for r in STUDIES))
     body = f'''<div class="pub-intro"><h1>연구 기록</h1>
 <p>결의 합성 실험 10편은 질문이 이어진 순서대로 읽을 수 있습니다. 각 글에 영문 제목과 초록, 실험에서 확인하지 못한 점을 함께 담았습니다.</p></div>
+<section class="research-method" id="research-method" aria-labelledby="research-method-title"><h2 id="research-method-title">{esc(METHOD_TITLE)}</h2>
+<div class="research-method-text">{''.join(f'<p>{esc(t)}</p>' for t in METHOD_PARAS)}</div></section>
 {topic_bar}
 <div class="filters" hidden><label for="find">검색</label><input id="find" type="search" placeholder="제목, 참여 AI, 주제 또는 연구 번호" autocomplete="off">
 <select id="kind" aria-label="연구 종류"><option value="">전체 종류</option>{options}</select>
@@ -282,6 +306,14 @@ def registry():
         old = f'const {key} = {original};'
         assert page.count(old) == 1
         page = page.replace(old, f'const {key} = {inline_json(value)};')
+    old_footer = '<footer class="wrap">'
+    assert page.count(old_footer) == 1 and page.count('</head>') == 1
+    page = page.replace('</head>', '<style>' + FOOTER_METHOD_CSS +
+                        'footer.wrap .footer-method{flex:0 0 100%;width:100%;padding-top:0}'
+                        'footer.wrap .footer-method h2{display:block;margin:0 0 10px;font-size:1rem;line-height:1.6;font-weight:700}'
+                        '</style></head>', 1)
+    cite_footer = footer_method('').replace('class="wrap footer-method"', 'class="footer-method"', 1)
+    page = page.replace(old_footer, old_footer + cite_footer, 1)
     return page
 
 
@@ -481,6 +513,9 @@ def publish(out):
     sample = (out/'index.html').read_text(encoding='utf-8')
     sample = sample.replace('<strong>HARU 검토용 예시판</strong>',
                             '<a href="../" style="text-decoration:underline">← 실제 연구소</a>　<strong>HARU 검토용 예시판</strong>',1)
+    assert sample.count('<footer>') == 1 and sample.count('</head>') == 1
+    sample = sample.replace('<footer>', '<footer>' + footer_method('../'), 1)
+    sample = sample.replace('</head>', '<style>' + FOOTER_METHOD_CSS + '</style></head>', 1)
     write(demo/'index.html', sample)
     (demo/'archive.zip').write_bytes((out/'archive.zip').read_bytes())
     DIGEST_IDS[:] = digest_ids()
