@@ -165,13 +165,14 @@ def shared_section():
                  f'<time datetime="{r["date"]}">{r["date"].replace("-", ".")}</time>')
         attrs = f'data-kind="연구 제안" data-topic="{esc(r["topic"])}" data-text="{esc(searchable)}"'
         if r['id'] in WORLD_IDS or r['id'] in DIGEST_IDS:
-            rows.append(f'<a class="study-row shared-row shared-link" {attrs} href="../research/{r["id"].lower()}/">'
+            target = WORLD_MANIFEST[r['id']]['slug'] if r['id'] in WORLD_IDS else r['id'].lower()
+            rows.append(f'<a class="study-row shared-row shared-link" {attrs} href="../research/{target}/">'
                         + inner + '<span class="arr" aria-hidden="true">↗</span></a>')
         else:
             rows.append(f'<div class="study-row shared-row" {attrs}>' + inner + '<span class="arr" aria-hidden="true"></span></div>')
     return ('<section class="shared-records" aria-labelledby="shared-title"><div class="strip shared-head">'
             f'<h2 id="shared-title">공유 연구 목록 <span class="topic-n">({len(SHARED)})</span></h2>'
-            '<p>비공개 연구 허브에 보관된 연구입니다. 「세계 법칙」 연구는 보고서 전문과 그림을 함께 공개하며, 나머지 공유 연구는 연구 목적, 핵심 내용, 주요 결과 또는 제안을 정리한 요약 페이지로 연결합니다. 모두 작성자의 연구 제안이고 승인된 정본이 아닙니다.</p></div>'
+            '<p>비공개 연구 허브에 보관된 연구입니다. 「세계 법칙」과 「생명」 연구는 보고서 전문과 그림을 함께 공개하며, 나머지 공유 연구는 연구 목적, 핵심 내용, 주요 결과 또는 제안을 정리한 요약 페이지로 연결합니다. 모두 작성자의 연구 제안이고 승인된 정본이 아닙니다.</p></div>'
             '<div class="study-list">' + ''.join(rows) + '</div></section>')
 
 
@@ -320,7 +321,7 @@ def registry():
 
 WORLD = PUB / 'world'
 WORLD_MANIFEST = json.loads((WORLD / 'manifest.json').read_text(encoding='utf-8'))
-WORLD_IDS = ['TSUCHI-003', 'RITSU-001', 'RITSU-002', 'RITSU-003', 'RITSU-004', 'RITSU-005', 'RITSU-006', 'RITSU-007', 'RAFIEL-002']
+WORLD_IDS = ['TSUCHI-003', 'RITSU-001', 'RITSU-002', 'RITSU-003', 'RITSU-004', 'RITSU-005', 'RITSU-006', 'RITSU-007', 'RAFIEL-002', 'HARU-003']
 DIGEST_IDS = []
 REPORT_LABELS = {
     'REPORT_V2': 'v2 보고서',
@@ -399,26 +400,33 @@ def world_page(sid, meta):
             f'<figcaption>{esc(fig_caption(f.split("/")[-1]))}</figcaption></figure>' for f in gallery_items)
         gallery = (f'<section class="world-figures" id="figures"><h2>그림 <span class="topic-n">({len(gallery_items)})</span></h2>'
                    f'<div class="figure-grid">{figs}</div></section>')
-    pos = WORLD_IDS.index(sid)
+    same_topic_ids = [i for i in WORLD_IDS if next(r for r in SHARED if r['id'] == i)['topic'] == meta['topic']]
+    pos = same_topic_ids.index(sid)
     nav = ''
     for n, label in [(pos - 1, '이전 연구'), (pos + 1, '다음 연구')]:
-        if 0 <= n < len(WORLD_IDS):
-            other = next(r for r in SHARED if r['id'] == WORLD_IDS[n])
-            nav += f'<a href="../{WORLD_MANIFEST[WORLD_IDS[n]]["slug"]}/"><span>{label} · {other["id"]}</span>{esc(other["title"])}</a>'
-    topic_q = quote('세계 법칙')
+        if 0 <= n < len(same_topic_ids):
+            other = next(r for r in SHARED if r['id'] == same_topic_ids[n])
+            nav += f'<a href="../{WORLD_MANIFEST[same_topic_ids[n]]["slug"]}/"><span>{label} · {other["id"]}</span>{esc(other["title"])}</a>'
+    topic_name = meta['topic']
+    topic_q = quote(topic_name)
+    kind_label = '연구 제안' if topic_name == '세계 법칙' else '과학 해설'
+    nature_label = '연구 제안, 승인 정본 아님' if topic_name == '세계 법칙' else '공개 과학 해설, 승인 정본 아님'
+    note_text = ('이 글은 작성자의 연구 제안이며, 승인된 정본이 아닙니다. 기존 과학 연구를 바탕으로 정리한 내용을 함께 살펴볼 수 있도록 보고서 전문과 그림을 공개합니다.'
+                 if topic_name == '세계 법칙' else
+                 '이 글은 원 논문의 출판사 라이선스 기준을 확인해 정리한 순수 과학 해설이며, 학술지의 동료 검토를 거친 논문이 아닙니다. 각 문헌의 원문 링크와 라이선스 표기를 함께 확인해 주세요.')
     body = f'''<article class="report world-detail">
-<div class="pub-intro"><a class="back" href="../?topic={topic_q}">← 연구 기록 · 세계 법칙</a>
-<div class="identifier">{sid}　/　연구 제안　/　{meta["date"].replace('-', '.')} 기준</div>
+<div class="pub-intro"><a class="back" href="../?topic={topic_q}">← 연구 기록 · {esc(topic_name)}</a>
+<div class="identifier">{sid}　/　{kind_label}　/　{meta["date"].replace('-', '.')} 기준</div>
 <h1>{esc(meta["title"])}</h1></div>
 <div class="columns"><div class="reading"><p class="lead">{esc(meta["summary"])}</p>
-<p class="proposal-note">이 글은 작성자의 연구 제안이며, 승인된 정본이 아닙니다. 기존 과학 연구를 바탕으로 정리한 내용을 함께 살펴볼 수 있도록 보고서 전문과 그림을 공개합니다.</p>
+<p class="proposal-note">{note_text}</p>
 {toc}{sections}{gallery}</div>
 <aside class="imprint" aria-label="공개본 기록"><h2>공개 기록</h2><dl>
 <dt>작성</dt><dd>{esc(meta["author"])}</dd>
 <dt>날짜</dt><dd>{meta["date"].replace('-', '.')}</dd>
-<dt>주제</dt><dd>세계 법칙</dd>
-<dt>성격</dt><dd>연구 제안, 승인 정본 아님</dd></dl>
-<a href="../?topic={topic_q}">세계 법칙 목록 보기 →</a>
+<dt>주제</dt><dd>{esc(topic_name)}</dd>
+<dt>성격</dt><dd>{nature_label}</dd></dl>
+<a href="../?topic={topic_q}">{esc(topic_name)} 목록 보기 →</a>
 </aside></div>
 </article><div class="turn">{nav}</div>'''
     return shell('research/' + slug + '/', meta['title'], meta['summary'], body)
