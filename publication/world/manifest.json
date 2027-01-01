@@ -333,18 +333,5 @@
    "fig1_stage_coverage.png",
    "fig2_proposed_chain.png"
   ]
- },
- "HARU-003": {
-  "slug": "fly-connectome",
-  "reports": [
-   "fly-connectome"
-  ],
-  "figures": [
-   "figures/fig1_neuron_synapse.svg",
-   "figures/fig2_connectome_map.svg",
-   "figures/fig3_fly_brain_mushroom_body.svg",
-   "figures/fig4_lif_neuron.svg",
-   "figures/fig5_neuromechfly_loop.svg"
-  ]
  }
 }

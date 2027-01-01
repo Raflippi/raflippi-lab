@@ -190,11 +190,3 @@ a.shared-link:hover strong{text-decoration:underline;text-underline-offset:.25em
 .footer-method h2{display:block;margin:0 0 10px;font-family:inherit;font-size:1rem;font-weight:700;line-height:1.6;color:var(--ink,#1d201f)}
 .footer-method p{max-width:62rem;margin:0 0 8px;font-size:.91rem;line-height:1.8;color:var(--sub,#555a58);text-wrap:pretty}
 .footer-method a{display:inline-block;margin-top:3px;color:var(--rust,#b33411);font-size:.91rem;text-underline-offset:.25em}
-
-/* License badges and concept anchors for detailed science guides. */
-.license-line{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:10px 0 18px;font-size:.9rem;line-height:1.6;color:var(--sub)}
-.license-badge{display:inline-block;padding:2px 9px;border-radius:3px;font:700 .8rem/1.5 var(--mono);letter-spacing:0;border:1px solid transparent}
-.license-ccby{background:#e6f2ec;color:#1f5741;border-color:#b8d8c8}
-.license-noncc{background:#f9efe0;color:#744f15;border-color:#e2cca4}
-.license-paywall{background:#f9eae6;color:#91280c;border-color:#e3bdb3}
-.world-detail .reading a[id^="concept-"],.world-detail .reading a[id^="sec-"]{display:block;scroll-margin-top:24px}
