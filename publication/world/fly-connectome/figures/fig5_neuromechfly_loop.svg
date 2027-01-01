@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" role="img" aria-labelledby="t5 d5">
+  <title id="t5">몸과 뇌의 순환 고리: NeuroMechFly와 전신 물리 시뮬레이션</title>
+  <desc id="d5">환경에서 들어오는 시각·후각·고유감각 신호가 뇌와 신경 제어기를 거쳐 다리와 날개의 운동 명령으로 바뀌고, 물리적 몸체가 환경과 부딪혀 다시 감각을 만드는 닫힌 순환 고리를 보여 줍니다.</desc>
+  <rect width="880" height="440" fill="#fafaf7"/>
+  <rect x="14" y="14" width="852" height="412" rx="6" fill="#ffffff" stroke="#d7d9d5" stroke-width="1.2"/>
+  <text x="36" y="48" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="18" font-weight="700" fill="#1d201f">그림 5. 뇌만으로는 걷지 못한다: 몸·뇌·환경의 닫힌 순환 고리</text>
+  <text x="36" y="70" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="12.5" fill="#555a58">NeuroMechFly v2(2024), Vaxenburg(2025), Isakov(2016)는 몸의 물리 법칙과 고유감각 피드백이 행동에 필수임을 보여 줍니다.</text>
+
+  <rect x="305" y="96" width="270" height="84" rx="8" fill="#fbf7f4" stroke="#b33411" stroke-width="2"/>
+  <text x="440" y="122" text-anchor="middle" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700" fill="#b33411">① 뇌 · 신경 제어기</text>
+  <text x="440" y="144" text-anchor="middle" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="11.5" fill="#1d201f">커넥톰 기반 시각·후각 회로 / 강화학습 제어기</text>
+  <text x="440" y="164" text-anchor="middle" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="11" fill="#555a58">어느 방향으로 돌고 얼마나 빨리 움직일지 결정</text>
+
+  <rect x="598" y="206" width="242" height="98" rx="8" fill="#e8f0f6" stroke="#2a5c82" stroke-width="2"/>
+  <text x="719" y="232" text-anchor="middle" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700" fill="#2a5c82">② 물리적 몸체 (MuJoCo)</text>
+  <text x="719" y="254" text-anchor="middle" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="11.5" fill="#1d201f">6개 다리 관절 · 날개 · 발끝 부착력</text>
+  <text x="719" y="274" text-anchor="middle" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="11" fill="#555a58">중력·공기역학·마찰을 실제로 계산</text>
+  <text x="719" y="292" text-anchor="middle" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="10.5" fill="#2a5c82">(보행 + 비행 전신 물리 모형)</text>
+
+  <rect x="305" y="324" width="270" height="80" rx="8" fill="#f3f8f5" stroke="#2e6f56" stroke-width="2"/>
+  <text x="440" y="350" text-anchor="middle" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700" fill="#2e6f56">③ 바깥 환경</text>
+  <text x="440" y="372" text-anchor="middle" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="11.5" fill="#1d201f">울퉁불퉁한 지형 · 장애물 · 바람 · 냄새 기둥</text>
+  <text x="440" y="392" text-anchor="middle" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="11" fill="#555a58">몸이 밀어낸 반작용과 새 감각 자극을 되돌려 줌</text>
+
+  <rect x="40" y="206" width="242" height="98" rx="8" fill="#f9efe0" stroke="#8a6220" stroke-width="2"/>
+  <text x="161" y="232" text-anchor="middle" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700" fill="#8a6220">④ 감각 · 고유감각 피드백</text>
+  <text x="161" y="254" text-anchor="middle" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="11.5" fill="#1d201f">시각(겹눈) · 후각(더듬이) · 접촉감각</text>
+  <text x="161" y="274" text-anchor="middle" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="11" fill="#8a6220">고유감각: 내 다리 각도와 힘의 변화 감지</text>
+  <text x="161" y="292" text-anchor="middle" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="10.5" fill="#555a58">(다리 손상 뒤 걸음 회복의 열쇠)</text>
+
+  <g fill="none" stroke-width="2.6">
+    <path d="M575,138 C655,138 710,162 715,198" stroke="#b33411"/>
+    <polygon points="709,195 716,206 721,194" fill="#b33411"/>
+    <path d="M715,304 C710,348 650,366 584,366" stroke="#2a5c82"/>
+    <polygon points="587,360 575,366 587,372" fill="#2a5c82"/>
+    <path d="M305,366 C230,366 168,348 163,312" stroke="#2e6f56"/>
+    <polygon points="157,315 162,304 169,315" fill="#2e6f56"/>
+    <path d="M163,206 C168,162 225,138 296,138" stroke="#8a6220"/>
+    <polygon points="293,132 305,138 293,144" fill="#8a6220"/>
+  </g>
+
+  <text x="688" y="148" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="11.5" font-weight="700" fill="#b33411">하행 운동 명령</text>
+  <text x="668" y="382" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="11.5" font-weight="700" fill="#2a5c82">힘·이동·자세 변화</text>
+  <text x="150" y="382" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="11.5" font-weight="700" fill="#2e6f56">자극·지반 반력</text>
+  <text x="122" y="136" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="11.5" font-weight="700" fill="#8a6220">상행 감각 신호</text>
+
+  <rect x="342" y="218" width="196" height="72" rx="6" fill="#fafaf7" stroke="#d7d9d5"/>
+  <text x="440" y="242" text-anchor="middle" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="12" font-weight="700" fill="#1d201f">닫힌 순환(Closed Loop)</text>
+  <text x="440" y="261" text-anchor="middle" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="10.8" fill="#555a58">행동이 곧 다음 감각을 바꾸며</text>
+  <text x="440" y="277" text-anchor="middle" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="10.8" fill="#555a58">적응적 보행·비행이 창발합니다</text>
+</svg>

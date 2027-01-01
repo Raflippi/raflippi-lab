@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 450" width="880" height="450" role="img" aria-labelledby="t2 d2">
+  <title id="t2">커넥톰 제작 과정과 생물별 규모 비교</title>
+  <desc id="d2">전자현미경 촬영부터 3차원 신경세포 복원, 연결 표와 전뇌 배선도 완성까지의 4단계와 선충·초파리·사람 뇌의 신경세포 수 비교를 보여 줍니다.</desc>
+  <rect width="880" height="450" fill="#fafaf7"/>
+  <rect x="14" y="14" width="852" height="422" rx="6" fill="#ffffff" stroke="#d7d9d5" stroke-width="1.2"/>
+  <text x="36" y="48" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="18" font-weight="700" fill="#1d201f">그림 2. 커넥톰(Connectome)이란 무엇인가: 뇌 배선도를 만드는 4단계</text>
+  <text x="36" y="70" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="12.5" fill="#555a58">커넥톰은 뇌 속 모든 신경세포가 누구와 몇 개의 시냅스로 이어졌는지 전부 기록한 연결 지도입니다.</text>
+
+  <g font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <rect x="36" y="96" width="184" height="148" rx="6" fill="#f5f8fb" stroke="#2a5c82" stroke-width="1.5"/>
+    <text x="50" y="120" font-size="12" font-weight="700" fill="#2a5c82">1단계 · 초박편 촬영</text>
+    <g stroke="#2a5c82" stroke-width="1.3" fill="#ffffff">
+      <polygon points="82,148 152,134 178,148 108,162"/>
+      <polygon points="82,162 152,148 178,162 108,176"/>
+      <polygon points="82,176 152,162 178,176 108,190"/>
+    </g>
+    <text x="50" y="214" font-size="11.2" fill="#1d201f">뇌를 나노미터 두께로 잘라</text>
+    <text x="50" y="231" font-size="11.2" fill="#1d201f">전자현미경으로 수천 장 촬영</text>
+
+    <line x1="225" y1="170" x2="246" y2="170" stroke="#555a58" stroke-width="2"/>
+    <polygon points="244,165 254,170 244,175" fill="#555a58"/>
+
+    <rect x="256" y="96" width="184" height="148" rx="6" fill="#f5f8fb" stroke="#2a5c82" stroke-width="1.5"/>
+    <text x="270" y="120" font-size="12" font-weight="700" fill="#2a5c82">2단계 · 3D 복원과 검수</text>
+    <g stroke-width="2.2" fill="none">
+      <path d="M286,184 C308,144 334,158 352,138 C368,154 388,148 410,174" stroke="#b33411"/>
+      <path d="M292,150 C318,166 346,188 402,154" stroke="#2e6f56"/>
+      <circle cx="348" cy="158" r="4" fill="#b33411"/>
+    </g>
+    <text x="270" y="214" font-size="11.2" fill="#1d201f">AI가 세포 윤곽을 추적하고</text>
+    <text x="270" y="231" font-size="11.2" fill="#1d201f">사람 검수자가 오류를 교정</text>
+
+    <line x1="445" y1="170" x2="466" y2="170" stroke="#555a58" stroke-width="2"/>
+    <polygon points="464,165 474,170 464,175" fill="#555a58"/>
+
+    <rect x="476" y="96" width="184" height="148" rx="6" fill="#fbf7f4" stroke="#b33411" stroke-width="1.5"/>
+    <text x="490" y="120" font-size="12" font-weight="700" fill="#b33411">3단계 · 시냅스·전달물질</text>
+    <g transform="translate(524,132)">
+      <rect x="0" y="0" width="84" height="60" fill="#ffffff" stroke="#d7d9d5"/>
+      <rect x="6" y="6" width="14" height="14" fill="#b33411" opacity="0.8"/>
+      <rect x="26" y="6" width="14" height="14" fill="#b33411" opacity="0.25"/>
+      <rect x="46" y="24" width="14" height="14" fill="#2a5c82" opacity="0.7"/>
+      <rect x="64" y="24" width="14" height="14" fill="#2e6f56" opacity="0.65"/>
+      <rect x="26" y="42" width="14" height="14" fill="#b33411" opacity="0.5"/>
+      <rect x="64" y="42" width="14" height="14" fill="#2a5c82" opacity="0.85"/>
+    </g>
+    <text x="490" y="214" font-size="11.2" fill="#1d201f">시냅스 위치·개수(무게)와</text>
+    <text x="490" y="231" font-size="11.2" fill="#1d201f">신경전달물질 종류를 예측</text>
+
+    <line x1="665" y1="170" x2="686" y2="170" stroke="#555a58" stroke-width="2"/>
+    <polygon points="684,165 694,170 684,175" fill="#555a58"/>
+
+    <rect x="696" y="96" width="148" height="148" rx="6" fill="#f3f8f5" stroke="#2e6f56" stroke-width="1.5"/>
+    <text x="710" y="120" font-size="12" font-weight="700" fill="#2e6f56">4단계 · 전뇌 배선도</text>
+    <g stroke="#2e6f56" stroke-width="1.6">
+      <line x1="734" y1="148" x2="774" y2="142"/>
+      <line x1="734" y1="148" x2="764" y2="178"/>
+      <line x1="774" y1="142" x2="808" y2="164"/>
+      <line x1="764" y1="178" x2="808" y2="164"/>
+      <circle cx="734" cy="148" r="6" fill="#2a5c82"/>
+      <circle cx="774" cy="142" r="6" fill="#b33411"/>
+      <circle cx="764" cy="178" r="6" fill="#8a6220"/>
+      <circle cx="808" cy="164" r="6" fill="#2e6f56"/>
+    </g>
+    <text x="710" y="214" font-size="11.2" fill="#1d201f">감각에서 운동까지</text>
+    <text x="710" y="231" font-size="11.2" fill="#1d201f">정보 흐름과 회로 분석</text>
+  </g>
+
+  <line x1="36" y1="266" x2="844" y2="266" stroke="#d7d9d5" stroke-width="1"/>
+  <text x="36" y="294" font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="14.5" font-weight="700" fill="#1d201f">주요 생물 커넥톰 규모 비교 (로그 척도: 한 칸 오른쪽으로 갈수록 약 100배 이상 커집니다)</text>
+
+  <g font-family="'Noto Sans CJK KR', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">
+    <text x="36" y="328" font-weight="700" fill="#1d201f">예쁜꼬마선충 (C. elegans)</text>
+    <rect x="240" y="314" width="110" height="20" rx="3" fill="#2e6f56"/>
+    <text x="360" y="329" fill="#1d201f">신경세포 302개 · 시냅스 약 7,000개 (1986년 최초 완성)</text>
+
+    <text x="36" y="366" font-weight="700" fill="#b33411">성체 초파리 (FlyWire 2024)</text>
+    <rect x="240" y="352" width="285" height="20" rx="3" fill="#b33411"/>
+    <text x="535" y="367" font-weight="700" fill="#b33411">신경세포 139,255개 · 시냅스 5,450만 개 (세포 유형 8,453종)</text>
+
+    <text x="36" y="404" font-weight="700" fill="#555a58">사람 뇌 (참고 · 미완성)</text>
+    <rect x="240" y="390" width="580" height="20" rx="3" fill="#cfd4d0"/>
+    <text x="252" y="405" fill="#1d201f">신경세포 약 860억 개 · 시냅스 약 100조~1,000조 개 (전뇌 커넥톰은 아직 연구 과제)</text>
+  </g>
+</svg>
