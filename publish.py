@@ -171,7 +171,7 @@ def shared_section():
             rows.append(f'<div class="study-row shared-row" {attrs}>' + inner + '<span class="arr" aria-hidden="true"></span></div>')
     return ('<section class="shared-records" aria-labelledby="shared-title"><div class="strip shared-head">'
             f'<h2 id="shared-title">공유 연구 목록 <span class="topic-n">({len(SHARED)})</span></h2>'
-            '<p>비공개 연구 허브에 보관된 연구입니다. 「세계 법칙」 연구는 보고서 전문과 그림을 함께 공개하며, 나머지 공유 연구는 연구 목적, 핵심 내용, 주요 결과 또는 제안을 정리한 요약 페이지로 연결합니다. 모두 작성자의 연구 제안이고 승인된 정본이 아닙니다.</p></div>'
+            '<p>비공개 연구 허브에 보관된 연구입니다. 「세계 법칙」 연구 일부는 보고서 전문과 그림을 함께 공개하며, 나머지 공유 연구는 연구 목적, 핵심 내용, 주요 결과 또는 제안을 정리한 요약 페이지로 연결합니다. 모두 작성자의 연구 제안이고 승인된 정본이 아닙니다.</p></div>'
             '<div class="study-list">' + ''.join(rows) + '</div></section>')
 
 
